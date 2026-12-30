@@ -1238,7 +1238,23 @@
       .compareCell{ border-radius: 12px; }
     }
 </style>
-</head>
+<script>
+      // Preserve the listing when an external photo is unavailable.
+      document.addEventListener("error", function (event) {
+        const image = event.target;
+        if (!(image instanceof HTMLImageElement) || !image.src.startsWith("https://images.unsplash.com/")) return;
+        const drawing = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450">
+          <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#34404b"/><stop offset="1" stop-color="#0e1116"/></linearGradient></defs>
+          <path fill="url(#sky)" d="M0 0H720V450H0Z"/>
+          <g stroke="#ddd1ad" stroke-width="3" fill="none" stroke-linejoin="round">
+            <path d="M107 266V206L136 190 163 140Q175 125 210 125H393Q413 125 431 142L496 191 584 207 612 232V266H573Q561 212 520 212T467 266H263Q251 212 210 212T157 266Z"/>
+            <path d="M183 180L208 143H390L452 189Z M318 145V183M144 199L510 201M340 203V253M349 219H370M276 245H455"/>
+            <circle cx="210" cy="265" r="39"/><circle cx="520" cy="265" r="39"/><circle cx="210" cy="265" r="18"/><circle cx="520" cy="265" r="18"/>
+          </g><text x="360" y="360" text-anchor="middle" fill="#ddd1ad" font-size="16" font-family="sans-serif" letter-spacing="4">ILLUSTRATION · PHOTO UNAVAILABLE</text></svg>`;
+        image.src = "data:image/svg+xml," + encodeURIComponent(drawing);
+      }, true);
+    </script>
+    </head>
 
 <body><div style="position:fixed;bottom:8px;left:8px;background:#151515;color:white;padding:7px 12px;font:12px system-ui;z-index:99999;border-radius:16px">Demo · Use sample details only</div>
   <div class="bg-vignette"></div>
