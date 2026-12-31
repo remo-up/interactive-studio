@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-ZA">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nyamane Protect · Insurance, warranty and tracking</title>
+<meta name="description" content="Website concept by PLG Afrika for Nyamane Protect.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="nyamane-site.css">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+
+<header class="nav" id="nav">
+  <a class="brand" href="nyamane-protect.html" aria-label="Nyamane Protect"><img class="brand-logo" src="nyamane-3.png" alt="Nyamane Protect"></a>
+  <div class="group-switch" role="navigation" aria-label="Nyamane group">
+    <a href="nyamane.html">Motors</a><a href="nyamane-tyres.html">Tyres</a><a class="on" href="nyamane-protect.html" aria-current="page">Protect</a>
+  </div>
+  <nav class="links" aria-label="Main">
+    <a href="#cover">Cover</a><a href="#request">Get quotes</a><a href="nyamane.html#cars">Cars</a>
+  </nav>
+  <a class="btn btn-copper sm" href="#" data-demo="true" target="_blank" rel="noopener">WhatsApp us</a>
+</header>
+
+<main>
+<section class="phero" style="background-image:url(nyamane-2.jpg)">
+  <div class="wrap">
+    <span class="badge"><img src="nyamane-4.png" alt="Nyamane Protect"></span>
+    <h1>Protect the car<br><span>you just bought.</span></h1>
+    <p class="lead">Choose the cover you want to talk about. We connect you with the right partner, and they explain the policies, terms and prices.</p>
+    <div class="chips-row" style="margin-top:28px">
+      <span><b>Insurance</b> · Pineapple</span><span><b>Warranty</b> · VAPSSA</span><span><b>Tracking</b> · Cartrack</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="cover">
+  <div class="wrap">
+    <div class="head"><h2>Three kinds<br><span>of peace of mind.</span></h2><p>Pick one or more. Your choices build a single request at the bottom of the page.</p></div>
+    <div class="cover" id="coverCards">
+      <article class="pcard" data-k="Car insurance" data-p="Pineapple">
+        <div class="pimg"><img src="nyamane-1.jpg" alt="A driver unlocking a white car with the key" loading="lazy"></div>
+        <div class="pbody"><span class="tag">01 · Insurance</span><h3>Car insurance</h3><span class="partner">In partnership with <b>Pineapple</b></span>
+          <p>Explore insurance cover for your car. The provider explains the available policies, exclusions and excesses.</p>
+          <button class="btn btn-line pick" type="button" aria-pressed="false">Add to my request</button></div>
+      </article>
+      <article class="pcard" data-k="Vehicle warranty" data-p="VAPSSA">
+        <div class="pimg"><video muted loop playsinline preload="none" poster="nyamane-7.jpg"><source src="nyamane-3.mp4" type="video/mp4"></video></div>
+        <div class="pbody"><span class="tag">02 · Warranty</span><h3>Vehicle warranty</h3><span class="partner">In partnership with <b>VAPSSA</b></span>
+          <p>Ask about cover for specified mechanical breakdowns. Covered parts and limits depend on the policy you choose.</p>
+          <button class="btn btn-line pick" type="button" aria-pressed="false">Add to my request</button></div>
+      </article>
+      <article class="pcard" data-k="Vehicle tracking" data-p="Cartrack">
+        <div class="pimg"><img src="nyamane-4.jpg" alt="A phone showing a map on a car dashboard" loading="lazy"></div>
+        <div class="pbody"><span class="tag">03 · Tracking</span><h3>Vehicle tracking</h3><span class="partner">In partnership with <b>Cartrack</b></span>
+          <p>Explore vehicle tracking and recovery. The provider confirms installation, features and service terms.</p>
+          <button class="btn btn-line pick" type="button" aria-pressed="false">Add to my request</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="request">
+  <div class="wrap req">
+    <div>
+      <p class="eyebrow">Get quotes</p>
+      <h2>One message.<br><span>Every quote you need.</span></h2>
+      <p class="lead">Tell us about your car and agree to the referral. We pass your request to the partners you picked, and they come back to you.</p>
+      <ol class="next3">
+        <li>Choose the cover and share your car’s details.</li>
+        <li>Agree that we may refer you to the partner.</li>
+        <li>The team follows up, and the partner confirms pricing and terms.</li>
+      </ol>
+      <p class="fine light" style="margin-top:28px">Nyamane refers you to these partners. Cover, terms and pricing are provided by the partner. Sending a request does not activate cover.</p>
+    </div>
+    <div class="req-card">
+      <h3>Your request</h3>
+      <div class="req-chosen" id="chosen"></div>
+      <label>Your car (make, model and year)<input type="text" id="pCar" placeholder="e.g. 2026 Haval Jolion Pro" autocomplete="off"></label>
+      <label class="consent"><input type="checkbox" id="pConsent"><span>I agree that Nyamane may share my name, number and car details with the partners I picked, so they can quote me.</span></label>
+      <a class="btn btn-copper" id="pSend" href="#" target="_blank" rel="noopener" aria-disabled="true">Send on WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><div class="foot-logos"><img src="nyamane-2.png" alt="Nyamane Motors"><img src="nyamane-6.png" alt="Nyamane Tyres"><img src="nyamane-4.png" alt="Nyamane Protect"></div><p>The Nyamane group: Motors, Tyres and Protect.</p></div>
+    <div><h4>Protect</h4><p>Referrals to Pineapple, VAPSSA and Cartrack</p></div>
+    <div><h4>Group</h4><p><a href="nyamane.html">Nyamane Motors</a><br><a href="nyamane-tyres.html">Nyamane Tyres</a></p></div>
+  </div>
+  <p class="wrap foot-legal">© 2026 Nyamane Motors. Website concept by <a href="#" data-demo="true">PLG Afrika</a>.</p>
+</footer>
+
+
+
+<script src="nyamane-autoplay.js"></script>
+<script src="nyamane-division.js"></script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en-ZA">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Grainline Joinery · Kitchens, cupboards and shopfitting, Cape Town</title>
+<meta name="description" content="Concept website by PLG Afrika. Grainline Joinery is a fictional joinery and shopfitting workshop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="grainline-site.css">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#" aria-label="Grainline Joinery home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27C5 15 11 6 27 5M9 27C9 18 14 11 27 10M13 27C13 21 17 15 27 15M17 27c0-4 3-7 10-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Grainline</span></a>
+  <nav class="links" aria-label="Main">
+    <a href="#timber">Kitchens</a>
+    <a href="#process">How we make it</a>
+    <a href="#live">Your project</a>
+    <a href="#shops">Shopfitting</a>
+  </nav>
+  <a class="btn btn-dark small" href="#start">Start a project</a>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-in">
+      <p class="kicker">Joinery and shopfitting · Epping, Cape Town</p>
+      <h1>Made to fit.<br><em>Made to last.</em></h1>
+      <p class="lead">Kitchens, built-in cupboards and shop interiors, drawn for your space and built by hand in our own workshop. You see every stage, from the first cut to the day we fit it.</p>
+      <div class="actions">
+        <a class="btn btn-dark" href="#start">Start a project</a>
+        <a class="link" href="#timber">See the kitchens <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="facts">
+        <li><b>22 years</b>in the same workshop</li>
+        <li><b>9 joiners</b>all on our own payroll</li>
+        <li><b>5-year</b>guarantee on everything we make</li>
+      </ul>
+    </div>
+    <figure class="frame" id="frame">
+      <video autoplay muted loop playsinline poster="grainline-9.jpg"><source src="grainline-2.mp4" type="video/mp4"></video>
+      <span class="dim dim-w" aria-hidden="true"><i></i><b>600</b></span>
+      <span class="dim dim-h" aria-hidden="true"><i></i><b>720</b></span>
+      <figcaption>Hand-finishing a solid oak worktop</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- TIMBER SWITCHER -->
+<section class="timber" id="timber">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Kitchens</p>
+      <h2>Choose the timber. <em>We’ll do the rest.</em></h2>
+    </div>
+    <div class="t-grid">
+      <div class="t-view" id="tView">
+        <img src="grainline-2.jpg" alt="A light oak kitchen with an island and open shelves" class="on" data-k="oak">
+        <img src="grainline-4.jpg" alt="A walnut kitchen with a timber dining table and slatted divider" data-k="walnut" loading="lazy">
+        <img src="grainline-3.jpg" alt="A pale ash kitchen with slatted wall panels and dining table" data-k="ash" loading="lazy">
+        <img src="grainline-1.jpg" alt="A smoked oak and charcoal kitchen with bar stools" data-k="smoked" loading="lazy">
+      </div>
+      <div class="t-side">
+        <div class="woods" role="radiogroup" aria-label="Timber" id="woods">
+          <button type="button" role="radio" aria-checked="true" data-k="oak" style="--w:linear-gradient(100deg,#d9b07a,#c99a62 40%,#dcb683 70%,#c3935a)"><i></i><span>Light oak</span></button>
+          <button type="button" role="radio" aria-checked="false" data-k="walnut" style="--w:linear-gradient(100deg,#6b452c,#56371f 45%,#74502f 70%,#4c301c)"><i></i><span>American walnut</span></button>
+          <button type="button" role="radio" aria-checked="false" data-k="ash" style="--w:linear-gradient(100deg,#e6d6bd,#d8c4a4 40%,#ead9bf 70%,#d3bd9b)"><i></i><span>White ash</span></button>
+          <button type="button" role="radio" aria-checked="false" data-k="smoked" style="--w:linear-gradient(100deg,#8b6a46,#3b3b3b 55%,#2d2d2d)"><i></i><span>Smoked oak and charcoal</span></button>
+        </div>
+        <div class="spec" id="spec" aria-live="polite">
+          <h3 id="sName">Light oak</h3>
+          <p id="sText">Warm and easy to live with. Solid oak doors with an oiled finish that you can sand back and refresh in ten years.</p>
+          <dl>
+            <div><dt>Typical kitchen</dt><dd id="sPrice">from R145,000</dd></div>
+            <div><dt>Made and fitted in</dt><dd id="sTime">6 to 8 weeks</dd></div>
+            <div><dt>Finish</dt><dd id="sFin">Hard-wax oil</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="wrap p-grid">
+    <div class="p-media">
+      <video autoplay muted loop playsinline poster="grainline-8.jpg"><source src="grainline-1.mp4" type="video/mp4"></video>
+      <p class="p-count"><span id="pNow">01</span>/05</p>
+    </div>
+    <div class="p-steps">
+      <p class="kicker">How we make it</p>
+      <h2>From a tape measure <em>to the last hinge.</em></h2>
+      <ol id="pSteps">
+        <li data-n="01"><h3>We measure</h3><p>A joiner, not a salesperson, measures every wall, pipe and plug point. The visit is free.</p></li>
+        <li data-n="02"><h3>You approve the drawings</h3><p>Plans and a 3D view of your room, with a fixed price. Nothing is cut until you’re happy.</p></li>
+        <li data-n="03"><h3>We cut and build</h3><p>Everything is made in our Epping workshop. You get photos as it comes together.</p></li>
+        <li data-n="04"><h3>We finish it</h3><p>Sanded, oiled or sprayed in our own finishing room, then checked twice.</p></li>
+        <li data-n="05"><h3>We fit it</h3><p>Usually two or three days. We clean up properly and come back in a month to adjust the doors.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- YOUR PROJECT, LIVE -->
+<section class="live" id="live">
+  <div class="wrap l-grid">
+    <div>
+      <p class="kicker">Your project</p>
+      <h2>Watch it being made. <em>From your phone.</em></h2>
+      <p class="l-lead">Every client gets a private link. It shows where your job is in the workshop, photos from the bench, the drawings you approved and the date we’re coming to fit it.</p>
+      <ul class="l-list">
+        <li>No “is it ready yet?” calls. The answer is on your link.</li>
+        <li>Approve drawings and changes with one tap.</li>
+        <li>Your guarantee and care guide stay there afterwards.</li>
+      </ul>
+      <p class="built">In the live site this is each client’s own link, kept up to date by the workshop in <b>PLG Operate</b>.</p>
+    </div>
+    <div class="phone" aria-label="Example of a client's project page">
+      <div class="ph-screen">
+        <div class="ph-top"><small>GRAINLINE · YOUR PROJECT</small><b>Kitchen · Pinelands</b></div>
+        <div class="ph-tabs" role="tablist" id="phTabs">
+          <button role="tab" aria-selected="true" data-p="prog">Progress</button>
+          <button role="tab" aria-selected="false" data-p="pics">Photos</button>
+          <button role="tab" aria-selected="false" data-p="draw">Drawings</button>
+        </div>
+        <div class="ph-pane" data-p="prog">
+          <div class="ph-fit"><small>Fitting booked</small><b>Tue 9 Dec · 07:30</b></div>
+          <ol class="ph-steps">
+            <li class="d"><b>Measured</b><span>3 Nov</span></li>
+            <li class="d"><b>Drawings approved</b><span>7 Nov</span></li>
+            <li class="d"><b>Carcasses cut and built</b><span>18 Nov</span></li>
+            <li class="n"><b>Doors in the spray room</b><span>Now</span></li>
+            <li><b>Quality check</b><span>5 Dec</span></li>
+            <li><b>Fitted</b><span>9 Dec</span></li>
+          </ol>
+        </div>
+        <div class="ph-pane" data-p="pics" hidden>
+          <div class="ph-pics">
+            <figure><img src="grainline-7.jpg" alt="Two joiners checking a piece at the bench" loading="lazy"><figcaption>Sizing your island top · 20 Nov</figcaption></figure>
+            <figure><img src="grainline-8.jpg" alt="A joiner cutting timber on the bandsaw" loading="lazy"><figcaption>Cutting the drawer fronts · 19 Nov</figcaption></figure>
+          </div>
+        </div>
+        <div class="ph-pane" data-p="draw" hidden>
+          <div class="ph-draw">
+            <svg viewBox="0 0 240 150" aria-hidden="true"><rect x="10" y="20" width="220" height="70" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M50 20v70M90 20v70M130 20v70M170 20v70M10 55h40M170 55h60" stroke="currentColor" stroke-width="1"/><rect x="60" y="105" width="120" height="34" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 12h220M10 8v8M230 8v8" stroke="#b7793e"/><text x="120" y="8" text-anchor="middle" font-size="8" fill="#b7793e">3 600</text></svg>
+            <p><b>Final drawings · v3</b>Approved by you on 7 Nov</p>
+            <button type="button" class="ph-btn" id="phApprove">Approve the handle change</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOPFITTING -->
+<section class="shops" id="shops">
+  <div class="wrap s-grid">
+    <img src="grainline-5.jpg" alt="A shoe shop with long oak display shelves" class="s-a" loading="lazy">
+    <img src="grainline-6.jpg" alt="A customer browsing timber shelving in a bright shop" class="s-b" loading="lazy">
+    <div class="s-in">
+      <p class="kicker">Shopfitting</p>
+      <h2>Shops that open <em>on the day they said.</em></h2>
+      <p>Counters, display walls, salons, pharmacies and offices. We build in the workshop and fit at night or over a weekend, so you lose as few trading days as possible.</p>
+      <dl class="s-stats"><div><dt>Shops fitted</dt><dd>180+</dd></div><div><dt>Opened late</dt><dd>0</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<!-- START -->
+<section class="start" id="start">
+  <div class="wrap st-grid">
+    <div>
+      <p class="kicker">Start a project</p>
+      <h2>What are we <em>making?</em></h2>
+      <p class="st-lead">Tell us a little and a joiner calls you to book a free measure. Photos of the space help a lot.</p>
+      <figure class="st-img"><img src="grainline-7.jpg" alt="Two joiners talking over a workbench in the workshop" loading="lazy"></figure>
+    </div>
+    <form class="form" id="form" novalidate>
+      <fieldset><legend>It’s for</legend>
+        <div class="chips" id="what">
+          <button type="button" aria-pressed="true">Kitchen</button><button type="button" aria-pressed="false">Built-in cupboards</button><button type="button" aria-pressed="false">Shop or salon</button><button type="button" aria-pressed="false">Office</button><button type="button" aria-pressed="false">Something else</button>
+        </div>
+      </fieldset>
+      <label><span>Rough budget <output id="bOut">R150,000</output></span><input type="range" id="budget" min="30000" max="600000" step="10000" value="150000"></label>
+      <label><span>Suburb</span><input name="suburb" autocomplete="address-level2" required></label>
+      <div class="two">
+        <label><span>Name</span><input name="name" autocomplete="name" required></label>
+        <label><span>Phone or WhatsApp</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+      </div>
+      <button class="btn btn-dark full" type="submit">Book my free measure</button>
+      <p class="f-msg" id="fMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27C5 15 11 6 27 5M9 27C9 18 14 11 27 10M13 27C13 21 17 15 27 15M17 27c0-4 3-7 10-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Grainline</span></a>
+    <p>Joinery and shopfitting, made in Epping, Cape Town.</p>
+    <p class="foot-legal">Grainline Joinery is a fictional company, and the projects, prices and times above are examples. This is a concept website designed and built by <a href="#" data-demo="true">PLG Afrika</a>.</p>
+  </div>
+</footer>
+
+
+
+<script src="grainline-autoplay.js"></script>
+<script src="grainline-site.js"></script>
+</body>
+</html>

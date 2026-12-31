@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Manare5 - 100% Black Woman Owned, Level 1 BEE construction and industrial solutions company in South Africa.">
+    <title>About Us | Manare5</title>
+    <link rel="stylesheet" href="manare-styles.css">
+    <link rel="stylesheet" href="manare-animations.css">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="manare.html" class="nav-logo">
+                <img src="manare-1.png" alt="Manare5 Logo">
+                <span>MANARE5</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="manare.html" class="nav-link">Home</a></li>
+                <li><a href="manare-about.html" class="nav-link active">About Us</a></li>
+                <li><a href="manare-services.html" class="nav-link">Services</a></li>
+                <li><a href="manare-team.html" class="nav-link">Our Team</a></li>
+                <li><a href="manare-projects.html" class="nav-link">Projects</a></li>
+                <li><a href="manare-contact.html" class="nav-link nav-cta">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="page-tag">Our Story</span>
+            <h1 class="page-title">About <span class="gradient-text">Manare5</span></h1>
+            <p class="page-subtitle">Building trust through expertise, integrity, and proven results since 2016</p>
+        </div>
+    </section>
+
+    <!-- About Intro -->
+    <section class="section about-intro">
+        <div class="container">
+            <div class="about-intro-grid">
+                <div class="about-intro-content scroll-reveal">
+                    <h2 class="section-title">Leading Provider of Comprehensive Industrial Solutions</h2>
+                    <p class="about-text">Welcome to Manare5, a leading provider of comprehensive solutions for civil construction, industrial and mechanical equipment supply, animal feed supply, and wholesale petroleum products.</p>
+                    <p class="about-text">With a strong commitment to quality, safety, and customer satisfaction, we have established ourselves as a trusted partner for various industries across South Africa.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-number">2016</div>
+                            <div class="highlight-label">Established</div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-number">R25M+</div>
+                            <div class="highlight-label">Project Portfolio</div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-number">4</div>
+                            <div class="highlight-label">Core Services</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-intro-image scroll-reveal">
+                    <div class="image-placeholder">
+                        <svg width="100%" height="100%" viewBox="0 0 500 400" fill="none">
+                            <rect width="500" height="400" fill="url(#goldGradient)"/>
+                            <text x="250" y="200" font-size="24" fill="white" text-anchor="middle" font-family="Arial">Company Image</text>
+                            <defs>
+                                <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#E5C96F;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#D4A574;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Divisions -->
+    <section class="section divisions-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Our Divisions</h2>
+            </div>
+
+            <div class="divisions-grid">
+                <div class="division-card scroll-reveal">
+                    <div class="division-icon">🏗️</div>
+                    <h3>Civil Construction</h3>
+                    <p>Our Civil Construction division offers a wide range of services, from site preparation to project completion, utilizing cutting-edge technology and techniques to deliver exceptional results.</p>
+                </div>
+
+                <div class="division-card scroll-reveal">
+                    <div class="division-icon">⚙️</div>
+                    <h3>Industrial & Mechanical Equipment</h3>
+                    <p>Our Industrial and Mechanical Equipment Supply division provides top-notch equipment and tools from renowned manufacturers, ensuring optimal performance and efficiency for our clients.</p>
+                </div>
+
+                <div class="division-card scroll-reveal">
+                    <div class="division-icon">🌾</div>
+                    <h3>Animal Feed</h3>
+                    <p>Our Animal Feed division offers premium feed solutions for livestock and poultry, ensuring optimal nutrition and performance for your animals.</p>
+                </div>
+
+                <div class="division-card scroll-reveal">
+                    <div class="division-icon">⛽</div>
+                    <h3>Wholesale Petroleum Products</h3>
+                    <p>Our Wholesale Petroleum Products division supplies high-quality fuels, lubricants, and other petroleum products, catering to diverse needs and applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="section vision-mission">
+        <div class="container">
+            <div class="vm-grid">
+                <div class="vm-card scroll-reveal">
+                    <div class="vm-icon">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>To be recognized as one of the most admired companies in our industry because of our commitments to clients, employees and business partners.</p>
+                </div>
+
+                <div class="vm-card scroll-reveal">
+                    <div class="vm-icon">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>Our short-term objective is to obtain more realizable contracts so as to maximize the optimum usage of our present resources. Our long-term plan is to build a history of success so that Manare5 may be a catalyst to a sustainable economy in South Africa for many decades to come.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Empowerment -->
+    <section class="section empowerment-section">
+        <div class="container">
+            <div class="empowerment-content scroll-reveal">
+                <span class="section-tag">BEE Empowerment</span>
+                <h2 class="section-title">100% Black Woman Owned</h2>
+                <p class="empowerment-text">Manare5 (Pty) Ltd is a 100% black woman-owned and managed company, proudly led by our founder and CEO, Pertunia Makhafola. We are committed to transformation and empowerment in the South African economy.</p>
+                
+                <div class="empowerment-details">
+                    <div class="detail-item">
+                        <div class="detail-icon">✓</div>
+                        <div>
+                            <h4>Level 1 BEE Contributor</h4>
+                            <p>Recognized for our commitment to broad-based black economic empowerment</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-icon">✓</div>
+                        <div>
+                            <h4>100% PDI Ownership</h4>
+                            <p>Fully owned and managed by Previously Disadvantaged Individuals</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-icon">✓</div>
+                        <div>
+                            <h4>Women-Led Business</h4>
+                            <p>Championing gender equality and women's economic participation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ownership-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>PDI</th>
+                                <th>Gender</th>
+                                <th>Shareholding</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pertunia Makhafola</td>
+                                <td>Yes</td>
+                                <td>Female</td>
+                                <td>100%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section certifications-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Certified & Compliant</span>
+                <h2 class="section-title">Our Certifications</h2>
+            </div>
+
+            <div class="certifications-grid">
+                <div class="cert-card scroll-reveal">
+                    <div class="cert-badge-large">CIDB</div>
+                    <h3>CIDB Grading</h3>
+                    <p><strong>4CE PE</strong> - Civil Engineering</p>
+                    <p><strong>1GB</strong> - General Building</p>
+                    <p><strong>1ME</strong> - Mechanical Engineering</p>
+                    <p class="cert-number">CRS Number: 10095537</p>
+                </div>
+
+                <div class="cert-card scroll-reveal">
+                    <div class="cert-badge-large">⛽</div>
+                    <h3>Petroleum License</h3>
+                    <p>Licensed for wholesale distribution of petroleum products</p>
+                    <p class="cert-number">License: W/2023/0039</p>
+                </div>
+
+                <div class="cert-card scroll-reveal">
+                    <div class="cert-badge-large">BEE</div>
+                    <h3>BEE Level 1</h3>
+                    <p>Broad-Based Black Economic Empowerment</p>
+                    <p>100% Black Woman Owned</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2 class="cta-title">Ready to Partner with Us?</h2>
+                <p class="cta-subtitle">Let's discuss how Manare5 can bring excellence to your next project</p>
+                <div class="cta-buttons">
+                    <a href="manare-contact.html" class="btn btn-light">Get In Touch</a>
+                    <a href="manare-services.html" class="btn btn-outline-light">Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="manare-1.png" alt="Manare5 Logo">
+                        <span>MANARE5</span>
+                    </div>
+                    <p class="footer-description">Leading provider of comprehensive solutions for civil construction, industrial equipment, petroleum products, and animal feed.</p>
+                    <div class="footer-certifications">
+                        <span class="cert-badge">CIDB 4CE PE</span>
+                        <span class="cert-badge">Level 1 BEE</span>
+                        <span class="cert-badge">100% BWO</span>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="manare-about.html">About Us</a></li>
+                        <li><a href="manare-services.html">Services</a></li>
+                        <li><a href="manare-team.html">Our Team</a></li>
+                        <li><a href="manare-projects.html">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="manare-services.html#construction">Civil Construction</a></li>
+                        <li><a href="manare-services.html#petroleum">Petroleum Products</a></li>
+                        <li><a href="manare-services.html#equipment">Industrial Equipment</a></li>
+                        <li><a href="manare-services.html#feed">Animal Feed</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Information</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <strong>Address:</strong><br>
+                            Plot 14 Antjie Krogh Street<br>
+                            Staalrus, Vanderbijlpark, 1900
+                        </li>
+                        <li><strong>Phone:</strong> 0000000000</li>
+                        <li><strong>Mobile:</strong> 0000000000</li>
+                        <li><strong>Email:</strong> demo@example.org</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Manare5 (Pty) Ltd. All rights reserved. | Company Registration: 2016/115182/07 | VAT: 4830272987</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="manare-main.js"></script>
+    <script src="manare-animations.js"></script>
+</body>
+</html>

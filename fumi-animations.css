@@ -1,0 +1,256 @@
+/* ================================
+   LIGWA ADVISORY - ANIMATIONS
+   Smooth, professional scroll and load animations
+   ================================ */
+
+/* ========== FADE IN UP ANIMATIONS (Hero Elements) ========== */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.8s ease forwards;
+    animation-play-state: paused; /* Pause until loading screen hides */
+}
+
+/* These delays apply AFTER animation starts */
+.fade-in-up:nth-child(1) { animation-delay: 0.2s; }
+.fade-in-up:nth-child(2) { animation-delay: 0.4s; }
+.fade-in-up:nth-child(3) { animation-delay: 0.6s; }
+.fade-in-up:nth-child(4) { animation-delay: 0.8s; }
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Start animations when loading screen is hidden */
+.loading-screen.hidden ~ * .fade-in-up,
+body:not(:has(.loading-screen:not(.hidden))) .fade-in-up {
+    animation-play-state: running;
+}
+
+/* ========== SCROLL REVEAL ANIMATIONS ========== */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-reveal.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Stagger effect for grid items */
+.services-grid .service-card:nth-child(1).revealed { transition-delay: 0.1s; }
+.services-grid .service-card:nth-child(2).revealed { transition-delay: 0.2s; }
+.services-grid .service-card:nth-child(3).revealed { transition-delay: 0.3s; }
+
+.why-choose-visual .visual-card:nth-child(1).revealed { transition-delay: 0.1s; }
+.why-choose-visual .visual-card:nth-child(2).revealed { transition-delay: 0.2s; }
+.why-choose-visual .visual-card:nth-child(3).revealed { transition-delay: 0.3s; }
+
+/* ========== LOGO LOAD ANIMATION ========== */
+.logo-animation .logo-icon {
+    animation: logoSlideIn 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    opacity: 0;
+    transform: translateY(-50px);
+}
+
+.logo-animation .logo-text {
+    animation: logoSlideIn 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.2s forwards;
+    opacity: 0;
+    transform: translateX(-30px);
+}
+
+.logo-animation .logo-tagline {
+    animation: logoSlideIn 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.4s forwards;
+    opacity: 0;
+    transform: translateX(30px);
+}
+
+@keyframes logoSlideIn {
+    to {
+        opacity: 1;
+        transform: translate(0, 0);
+    }
+}
+
+/* ========== NAVBAR SCROLL ANIMATION ========== */
+.navbar {
+    opacity: 0; /* Start invisible instead of offscreen */
+    transform: translateY(-20px); /* Subtle slide instead of -100% */
+    animation: navbarSlideDown 0.6s cubic-bezier(0.4, 0, 0.2, 1) 2.2s forwards;
+    /* Delay to 2.2s - AFTER loading screen hides (at 2s) */
+}
+
+@keyframes navbarSlideDown {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========== SMOOTH HOVER TRANSITIONS ========== */
+.service-card,
+.visual-card,
+.btn {
+    will-change: transform;
+}
+
+/* ========== LOADING SCREEN FADE OUT ========== */
+.loading-screen {
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.loading-screen.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* ========== PULSE ANIMATION FOR ICONS ========== */
+@keyframes iconPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.service-icon svg {
+    animation: iconPulse 3s ease-in-out infinite;
+}
+
+.service-card:hover .service-icon svg {
+    animation: none;
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+/* ========== FEATURE ITEM SLIDE IN ========== */
+.feature-item {
+    opacity: 0;
+    transform: translateX(-20px);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.why-choose-content.revealed .feature-item {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.why-choose-content.revealed .feature-item:nth-child(1) { transition-delay: 0.1s; }
+.why-choose-content.revealed .feature-item:nth-child(2) { transition-delay: 0.2s; }
+.why-choose-content.revealed .feature-item:nth-child(3) { transition-delay: 0.3s; }
+
+/* ========== BACKGROUND GRADIENT ANIMATION ========== */
+@keyframes gradientShift {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+.hero-background {
+    background-size: 200% 200%;
+    animation: gradientShift 15s ease infinite;
+}
+
+/* ========== BUTTON RIPPLE EFFECT ========== */
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn:active::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* ========== SCROLL INDICATOR BOUNCE ========== */
+.scroll-indicator {
+    animation: scrollBounce 2s infinite;
+}
+
+@keyframes scrollBounce {
+    0%, 100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    50% {
+        transform: translateY(10px);
+        opacity: 0.5;
+    }
+}
+
+/* ========== STAT NUMBER COUNT ANIMATION ========== */
+.stat-number {
+    opacity: 0;
+    transform: scale(0.5);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.visual-card.revealed .stat-number {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ========== SMOOTH PAGE TRANSITIONS ========== */
+@keyframes pageTransitionIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body {
+    animation: pageTransitionIn 0.6s ease;
+}
+
+/* ========== PERFORMANCE OPTIMIZATIONS ========== */
+/* Use GPU acceleration for smooth animations */
+.service-card,
+.visual-card,
+.btn,
+.scroll-reveal {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .scroll-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}

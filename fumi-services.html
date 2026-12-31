@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fumi & Mixo - Comprehensive consulting solutions">
+    <title>Our Services | Fumi & Mixo</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="fumi-style.css">
+    <link rel="stylesheet" href="fumi-animations.css">
+    <link rel="stylesheet" href="fumi-responsive.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="fumi.html">
+                    <span class="nav-logo-text">Fumi & Mixo</span>
+                    <span class="nav-logo-subtitle">Consulting Services</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="fumi.html" class="nav-link">Home</a>
+                <a href="fumi-about.html" class="nav-link">About Us</a>
+                <a href="fumi-services.html" class="nav-link active">Services</a>
+                <a href="fumi-about.html#team" class="nav-link">Our Team</a>
+                <a href="fumi-contact.html" class="nav-link nav-link-cta">Contact Us</a>
+            </div>
+            
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-background"></div>
+        <div class="container">
+            <div class="page-header-content fade-in-up">
+                <span class="page-badge">Our Expertise</span>
+                <h1 class="page-title">Comprehensive Advisory Solutions</h1>
+                <p class="page-subtitle">Specialized services tailored to your complex challenges</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-intro">
+        <div class="container">
+            <div class="intro-content scroll-reveal">
+                <h2>Expert Services Across Multiple Domains</h2>
+                <p>
+                    At Ligwa Advisory Services, we provide specialized forensic and advisory 
+                    solutions designed to address the most complex challenges facing organizations today. 
+                    Our multidisciplinary approach combines technical expertise, industry knowledge, 
+                    and practical experience to deliver actionable insights.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Services -->
+    
+    <!-- Service 1: Forensic Advice and Support -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content scroll-reveal">
+                    <span class="service-number">01</span>
+                    <h2>Forensic Advice & Support</h2>
+                    <p class="service-intro">
+                        Expert guidance through complex forensic matters, from initial assessment 
+                        to final resolution. We provide strategic advice and hands-on support 
+                        throughout the investigative process.
+                    </p>
+                    
+                    <h3>Our Approach</h3>
+                    <ul class="service-features">
+                        <li>Preliminary assessment and scoping</li>
+                        <li>Evidence identification and preservation</li>
+                        <li>Strategic planning and methodology design</li>
+                        <li>Expert witness preparation and testimony</li>
+                        <li>Report writing and presentation</li>
+                    </ul>
+                    
+                    <h3>Typical Engagements</h3>
+                    <p>
+                        Fraud investigations, regulatory compliance matters, internal misconduct 
+                        cases, asset tracing, and corruption inquiries.
+                    </p>
+                    
+                    <a href="fumi-contact.html" class="btn btn-primary">Discuss Your Needs</a>
+                </div>
+                
+                <div class="service-detail-visual scroll-reveal">
+                    <!-- IMAGE PLACEHOLDER -->
+                         <img src="fumi-2.jpeg" alt="Forensic Advisory Services" class="service-image-placeholder">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 2: Dispute Analysis -->
+    <section class="service-detail alt-layout">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-visual scroll-reveal">
+                        <img src="fumi-1.jpeg" alt="Dispute Analysis" class="service-image-placeholder">
+
+                </div>
+                
+                <div class="service-detail-content scroll-reveal">
+                    <span class="service-number">02</span>
+                    <h2>Dispute Analysis & Litigation Support</h2>
+                    <p class="service-intro">
+                        Comprehensive analytical support for commercial disputes, providing 
+                        clarity on complex financial matters and expert assistance throughout 
+                        litigation processes.
+                    </p>
+                    
+                    <h3>Services Provided</h3>
+                    <ul class="service-features">
+                        <li>Quantification of financial damages</li>
+                        <li>Contract analysis and interpretation</li>
+                        <li>Expert witness services</li>
+                        <li>Discovery assistance and document review</li>
+                        <li>Settlement negotiation support</li>
+                    </ul>
+                    
+                    <h3>Dispute Types</h3>
+                    <p>
+                        Breach of contract, shareholder disputes, insurance claims, 
+                        construction claims, professional negligence, and business valuation disputes.
+                    </p>
+                    
+                    <a href="fumi-contact.html" class="btn btn-primary">Request Consultation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 3: Forensic Audit -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content scroll-reveal">
+                    <span class="service-number">03</span>
+                    <h2>Forensic Audit & Investigations</h2>
+                    <p class="service-intro">
+                        In-depth forensic audits designed to uncover irregularities, assess 
+                        financial controls, and provide defensible findings backed by 
+                        meticulous documentation.
+                    </p>
+                    
+                    <h3>Audit Focus Areas</h3>
+                    <ul class="service-features">
+                        <li>Financial statement fraud detection</li>
+                        <li>Asset misappropriation investigations</li>
+                        <li>Procurement and tendering reviews</li>
+                        <li>Revenue and expense analysis</li>
+                        <li>Third-party risk assessment</li>
+                    </ul>
+                    
+                    <h3>Deliverables</h3>
+                    <p>
+                        Detailed audit reports with findings, evidence documentation, 
+                        risk assessments, remediation recommendations, and executive summaries.
+                    </p>
+                    
+                    <a href="fumi-contact.html" class="btn btn-primary">Learn More</a>
+                </div>
+                
+                <div class="service-detail-visual scroll-reveal">
+                        <img src="fumi-3.jpeg" alt="Forensic Audit" class="service-image-placeholder">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 4: Proactive Forensic Assessment -->
+    <section class="service-detail alt-layout">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-visual scroll-reveal">
+                        <img src="fumi-5.jpeg" alt="Risk Assessment" class="service-image-placeholder">
+                </div>
+                
+                <div class="service-detail-content scroll-reveal">
+                    <span class="service-number">04</span>
+                    <h2>Proactive Forensic Assessment</h2>
+                    <p class="service-intro">
+                        Forward-looking assessments that identify vulnerabilities before 
+                        they become problems. We help organizations strengthen controls 
+                        and mitigate fraud risk proactively.
+                    </p>
+                    
+                    <h3>Assessment Components</h3>
+                    <ul class="service-features">
+                        <li>Fraud risk assessment and mapping</li>
+                        <li>Control environment evaluation</li>
+                        <li>Process vulnerability analysis</li>
+                        <li>Data analytics and trend identification</li>
+                        <li>Preventive control recommendations</li>
+                    </ul>
+                    
+                    <h3>Benefits</h3>
+                    <p>
+                        Early detection of risks, improved compliance posture, enhanced 
+                        internal controls, reduced fraud exposure, and stakeholder confidence.
+                    </p>
+                    
+                    <a href="fumi-contact.html" class="btn btn-primary">Schedule Assessment</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 5: Internal Audit Services -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content scroll-reveal">
+                    <span class="service-number">05</span>
+                    <h2>Internal Audit Services</h2>
+                    <p class="service-intro">
+                        Independent, objective assurance and advisory services designed to 
+                        add value and improve organizational operations through systematic 
+                        evaluation of risk management, control, and governance processes.
+                    </p>
+                    
+                    <h3>Service Scope</h3>
+                    <ul class="service-features">
+                        <li>Operational audit and efficiency reviews</li>
+                        <li>Compliance audits (regulatory and internal policy)</li>
+                        <li>IT and cybersecurity audits</li>
+                        <li>Financial control testing</li>
+                        <li>Continuous monitoring programs</li>
+                    </ul>
+                    
+                    <h3>Value Addition</h3>
+                    <p>
+                        Identification of inefficiencies, strengthened governance, 
+                        regulatory compliance assurance, improved risk management, and 
+                        enhanced operational effectiveness.
+                    </p>
+                    
+                    <a href="fumi-contact.html" class="btn btn-primary">Engage Our Team</a>
+                </div>
+                
+                <div class="service-detail-visual scroll-reveal">
+                    <img src="fumi-4.jpeg" alt="Internal Audit" class="service-image-placeholder">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 6: Enterprise Risk Management -->
+    <section class="service-detail alt-layout">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-visual scroll-reveal">
+                        <img src="fumi-6.jpeg" alt="Risk Management" class="service-image-placeholder">
+                </div>
+                
+                <div class="service-detail-content scroll-reveal">
+                    <span class="service-number">06</span>
+                    <h2>Enterprise Risk Management Services</h2>
+                    <p class="service-intro">
+                        Comprehensive risk management solutions that help organizations 
+                        identify, assess, and mitigate risks across all business functions, 
+                        ensuring strategic objectives are achieved.
+                    </p>
+                    
+                    <h3>Core Services</h3>
+                    <ul class="service-features">
+                        <li>Enterprise-wide risk assessment</li>
+                        <li>Risk register development and maintenance</li>
+                        <li>Control environment design</li>
+                        <li>Risk appetite and tolerance framework</li>
+                        <li>Crisis management and business continuity planning</li>
+                    </ul>
+                    
+                    <h3>Outcomes</h3>
+                    <p>
+                        Integrated risk oversight, informed decision-making, improved 
+                        resilience, regulatory compliance, and enhanced stakeholder confidence.
+                    </p>
+                    
+                    <a href="fumi-contact.html" class="btn btn-primary">Explore Solutions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-badge">Our Methodology</span>
+                <h2 class="section-title">How We Work</h2>
+                <p class="section-subtitle">
+                    A structured, proven approach ensuring quality, consistency, and results
+                </p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">1</div>
+                    <h3>Initial Consultation</h3>
+                    <p>Understanding your needs, objectives, and constraints through detailed discussion.</p>
+                </div>
+                
+                <div class="process-arrow">→</div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">2</div>
+                    <h3>Scoping & Planning</h3>
+                    <p>Developing a tailored engagement plan with clear deliverables and timelines.</p>
+                </div>
+                
+                <div class="process-arrow">→</div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">3</div>
+                    <h3>Execution</h3>
+                    <p>Implementing our methodology with rigor, transparency, and continuous communication.</p>
+                </div>
+                
+                <div class="process-arrow">→</div>
+                
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">4</div>
+                    <h3>Reporting</h3>
+                    <p>Delivering comprehensive findings, insights, and actionable recommendations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2>Ready to Address Your Challenges?</h2>
+                <p>Contact us to discuss how our services can support your organization.</p>
+                <a href="fumi-contact.html" class="btn btn-light">Get Started Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <h3>Fumi & Mixo</h3>
+                        <p>Consulting Services</p>
+                    </div>
+                    <p class="footer-description">
+                        Professional consulting services delivered with 
+                        expertise, integrity, and precision.
+                    </p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="fumi.html">Home</a></li>
+                        <li><a href="fumi-about.html">About Us</a></li>
+                        <li><a href="fumi-services.html">Services</a></li>
+                        <li><a href="fumi-contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="fumi-services.html">Forensic Advice</a></li>
+                        <li><a href="fumi-services.html">Dispute Analysis</a></li>
+                        <li><a href="fumi-services.html">Forensic Audits</a></li>
+                        <li><a href="fumi-services.html">Internal Audit</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>1st Flr, Regus - Johannesburg, Dainfern</li>
+                        <li>Maroun Square, Dainfern Square</li>
+                        <li>Dainfern, Johannesburg, 2191</li>
+                        <li>Phone: 0000000000</li>
+                        <li>demo@example.org</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Fumi Mixo Consulting Services. All rights reserved.</p>
+                <p>Professional Forensic & Advisory Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="fumi-main.js"></script>
+    <script src="fumi-animations.js"></script>
+</body>
+</html>

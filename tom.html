@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>T.O.M Membership | A Story of Community</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              ochre: "#B4712E",
+              olive: "#5B633D",
+              cream: "#F9F5F0",
+              maroon: "#5C1D1D",
+              "earth-dark": "#2C2720",
+            },
+            fontFamily: {
+              display: ["Playfair Display", "serif"],
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style type="text/tailwindcss">
+      @layer base {
+        body {
+          @apply bg-cream text-earth-dark font-sans selection:bg-ochre/30;
+        }
+        h1,
+        h2,
+        h3,
+        h4 {
+          @apply font-display;
+        }
+      }
+      .organic-pattern {
+        background-image: radial-gradient(#b4712e 0.5px, transparent 0.5px);
+        background-size: 24px 24px;
+        opacity: 0.1;
+      }
+      .editorial-grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 2rem;
+      }
+      .vignette {
+        box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.05);
+      }
+    </style>
+  </head>
+
+  <body class="overflow-x-hidden"><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+    <!-- Header -->
+    <header
+      class="fixed top-0 z-50 w-full bg-cream/80 backdrop-blur-md border-b border-ochre/10 px-6 py-6"
+    >
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <div class="flex items-center gap-6">
+          <div class="flex flex-col">
+            <span
+              class="text-3xl font-black font-display tracking-tight text-maroon leading-none"
+              >T.O.M</span
+            >
+            <span class="text-[9px] text-ochre font-bold tracking-[0.2em] uppercase"
+              >Tavern Owner Membership</span
+            >
+          </div>
+        </div>
+
+        <nav class="hidden lg:flex items-center gap-12">
+          <a
+            class="text-xs font-bold uppercase tracking-widest hover:text-ochre transition-colors"
+            href="#benefits"
+            >The Benefits</a
+          >
+          <a
+            class="text-xs font-bold uppercase tracking-widest hover:text-ochre transition-colors"
+            href="#objectives"
+            >The Mission</a
+          >
+          <a
+            class="text-xs font-bold uppercase tracking-widest hover:text-ochre transition-colors"
+            href="#membership"
+            >Tiers</a
+          >
+
+          <!-- WA CTA -->
+          <button
+            id="ctaWhatsapp"
+            type="button"
+            class="bg-maroon text-cream text-[10px] font-bold px-8 py-3 rounded-full hover:bg-ochre transition-all tracking-[0.2em]"
+          >
+            JOIN THE MOVEMENT
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative min-h-screen flex items-center pt-24 px-6 lg:px-20 overflow-hidden">
+      <div class="absolute top-0 right-0 w-1/3 h-full bg-olive/5 organic-pattern z-0"></div>
+
+      <div class="max-w-7xl mx-auto editorial-grid relative z-10">
+        <div class="col-span-12 lg:col-span-8">
+          <h2
+            class="text-ochre font-bold tracking-[0.3em] uppercase text-xs mb-8 flex items-center gap-4"
+          >
+            <span class="w-12 h-px bg-ochre"></span>
+            An Industry Reimagined
+          </h2>
+
+          <h1
+            class="text-6xl md:text-8xl lg:text-[110px] leading-[0.9] text-maroon font-black mb-12 italic"
+          >
+            Unlock Your Worth &amp; <br />
+            <span class="not-italic text-earth-dark">Enjoy Your Wealth</span>
+          </h1>
+
+          <p class="text-xl md:text-2xl text-olive/80 max-w-xl font-light leading-relaxed mb-12">
+            Built for Community. Designed for Success. Join South Africa's leading network of
+            professional tavern owners.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-6">
+            <!-- WA CTA -->
+            <button
+              type="button"
+              data-tier="General enquiry"
+              class="px-10 py-5 bg-maroon text-cream font-bold text-sm tracking-widest hover:scale-105 transition-all shadow-xl shadow-maroon/20"
+            >
+              JOIN THE MOVEMENT
+            </button>
+
+            <button
+              type="button"
+              class="px-10 py-5 border border-earth-dark/20 text-earth-dark font-bold text-sm tracking-widest hover:bg-earth-dark hover:text-white transition-all"
+              onclick="document.getElementById('benefits')?.scrollIntoView({behavior:'smooth'})"
+            >
+              OUR STORY
+            </button>
+          </div>
+        </div>
+
+        <div class="hidden lg:block col-span-4 self-center">
+          <div class="aspect-[3/4] bg-olive/10 border border-ochre/20 p-4 relative">
+            <div class="absolute inset-0 organic-pattern opacity-20"></div>
+
+            <img
+              src="tom-1.png"
+              alt="T.O.M Tavern Owner Membership"
+              class="w-full h-full object-cover"
+            />
+
+            <div
+              class="absolute bottom-10 -left-10 bg-cream p-6 shadow-2xl border-l-4 border-ochre max-w-[200px]"
+            >
+              <p class="text-xs font-bold leading-relaxed italic text-maroon">
+                "A legacy built on community, trust, and shared prosperity."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="py-32 px-6 lg:px-20 border-y border-ochre/10 bg-white/50">
+      <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-16">
+        <div class="max-w-md">
+          <h2 class="text-4xl md:text-5xl font-black mb-6 text-earth-dark leading-tight italic">
+            Built for Community. <br /><span class="text-ochre not-italic">Designed for Success.</span>
+          </h2>
+          <div class="h-1.5 w-24 bg-maroon"></div>
+        </div>
+
+        <div class="flex-1 grid grid-cols-1 md:grid-cols-3 gap-12">
+          <div class="flex flex-col">
+            <span class="text-6xl font-display font-black text-maroon mb-2">34,500+</span>
+            <p class="text-[10px] text-olive font-black uppercase tracking-[0.3em]">
+              Licensed Taverns
+            </p>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-6xl font-display font-black text-maroon mb-2">1,000</span>
+            <p class="text-[10px] text-olive font-black uppercase tracking-[0.3em]">Target Members</p>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-6xl font-display font-black text-maroon mb-2">UNITY</span>
+            <p class="text-[10px] text-olive font-black uppercase tracking-[0.3em]">Core Value</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="py-40 px-6 lg:px-20 bg-cream" id="benefits">
+      <div class="max-w-7xl mx-auto">
+        <div class="mb-24 flex flex-col md:flex-row md:items-end justify-between gap-8">
+          <div class="max-w-2xl">
+            <h3 class="text-ochre text-sm font-bold tracking-[0.4em] uppercase mb-4">
+              Unrivaled Support
+            </h3>
+            <h2 class="text-5xl md:text-7xl font-display font-black text-earth-dark">What We Offer</h2>
+          </div>
+          <p class="text-olive/70 max-w-xs text-sm leading-relaxed border-l border-ochre/30 pl-6 italic">
+            Empowering tavern owners with collective bargaining power and professional tools.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+          <div
+            class="group bg-white p-12 hover:bg-maroon transition-all duration-700 shadow-sm hover:shadow-2xl border border-ochre/5"
+          >
+            <div class="text-ochre group-hover:text-cream mb-10 transition-colors">
+              <span class="material-symbols-outlined !text-5xl">shopping_cart</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-6 group-hover:text-cream transition-colors">
+              Bulk Buying
+            </h3>
+            <p class="text-olive/80 group-hover:text-cream/80 leading-relaxed transition-colors">
+              Leverage the power of the crowd to get massive discounts on stock and equipment directly
+              from suppliers.
+            </p>
+          </div>
+
+          <div
+            class="group bg-white p-12 hover:bg-maroon transition-all duration-700 shadow-sm hover:shadow-2xl border border-ochre/5"
+          >
+            <div class="text-ochre group-hover:text-cream mb-10 transition-colors">
+              <span class="material-symbols-outlined !text-5xl">verified_user</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-6 group-hover:text-cream transition-colors">
+              Compliance
+            </h3>
+            <p class="text-olive/80 group-hover:text-cream/80 leading-relaxed transition-colors">
+              Stay legal and fully licensed with our expert guidance and direct links to regulatory
+              bodies.
+            </p>
+          </div>
+
+          <div
+            class="group bg-white p-12 hover:bg-maroon transition-all duration-700 shadow-sm hover:shadow-2xl border border-ochre/5"
+          >
+            <div class="text-ochre group-hover:text-cream mb-10 transition-colors">
+              <span class="material-symbols-outlined !text-5xl">payments</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-6 group-hover:text-cream transition-colors">Finance</h3>
+            <p class="text-olive/80 group-hover:text-cream/80 leading-relaxed transition-colors">
+              Access to business funding, credit lines, and financial management tools tailored for
+              tavern scale.
+            </p>
+          </div>
+
+          <div
+            class="group bg-white p-12 hover:bg-maroon transition-all duration-700 shadow-sm hover:shadow-2xl border border-ochre/5"
+          >
+            <div class="text-ochre group-hover:text-cream mb-10 transition-colors">
+              <span class="material-symbols-outlined !text-5xl">school</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-6 group-hover:text-cream transition-colors">Training</h3>
+            <p class="text-olive/80 group-hover:text-cream/80 leading-relaxed transition-colors">
+              Professional tavern management courses, staff training, and hospitality excellence
+              programs.
+            </p>
+          </div>
+
+          <div
+            class="group bg-white p-12 hover:bg-maroon transition-all duration-700 shadow-sm hover:shadow-2xl border border-ochre/5"
+          >
+            <div class="text-ochre group-hover:text-cream mb-10 transition-colors">
+              <span class="material-symbols-outlined !text-5xl">handshake</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-6 group-hover:text-cream transition-colors">
+              Brand Partnerships
+            </h3>
+            <p class="text-olive/80 group-hover:text-cream/80 leading-relaxed transition-colors">
+              Exclusive deals and marketing support from global beverage and entertainment brands.
+            </p>
+          </div>
+
+          <div
+            class="group bg-white p-12 hover:bg-maroon transition-all duration-700 shadow-sm hover:shadow-2xl border border-ochre/5"
+          >
+            <div class="text-ochre group-hover:text-cream mb-10 transition-colors">
+              <span class="material-symbols-outlined !text-5xl">shield</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-6 group-hover:text-cream transition-colors">Safety</h3>
+            <p class="text-olive/80 group-hover:text-cream/80 leading-relaxed transition-colors">
+              Shared security resources and protocols to secure your business, your patrons, and your
+              community.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Objectives -->
+    <section class="py-40 bg-earth-dark text-cream relative overflow-hidden" id="objectives">
+      <div class="absolute inset-0 organic-pattern opacity-10"></div>
+
+      <div class="max-w-7xl mx-auto px-6 lg:px-20 relative z-10">
+        <div class="editorial-grid mb-24">
+          <div class="col-span-12 lg:col-span-6">
+            <h2 class="text-5xl md:text-7xl font-display italic mb-8">Our Year 1 Commitment</h2>
+            <p class="text-ochre text-xl font-light max-w-md">
+              Aggressive growth targets and transparent objectives to build a stronger tavern industry.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-0 border border-cream/10">
+          <div
+            class="p-16 border-b md:border-b-0 md:border-r border-cream/10 hover:bg-maroon/20 transition-colors"
+          >
+            <span class="text-ochre text-7xl font-display italic block mb-10">01</span>
+            <h4 class="text-2xl font-bold mb-4">Member Growth</h4>
+            <p class="text-cream/60 leading-relaxed">
+              Recruit 1,000 active members across primary urban hubs to ensure bargaining leverage.
+            </p>
+          </div>
+
+          <div
+            class="p-16 border-b md:border-b-0 md:border-r border-cream/10 hover:bg-maroon/20 transition-colors"
+          >
+            <span class="text-ochre text-7xl font-display italic block mb-10">02</span>
+            <h4 class="text-2xl font-bold mb-4">Supplier Networks</h4>
+            <p class="text-cream/60 leading-relaxed">
+              Establish direct trade agreements with 15+ major beverage and food suppliers.
+            </p>
+          </div>
+
+          <div class="p-16 hover:bg-maroon/20 transition-colors">
+            <span class="text-ochre text-7xl font-display italic block mb-10">03</span>
+            <h4 class="text-2xl font-bold mb-4">Digital Portal</h4>
+            <p class="text-cream/60 leading-relaxed">
+              Launch full member portal for easy stock ordering, legal tracking, and financial insights.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership -->
+    <section class="py-40 px-6 lg:px-20 bg-cream" id="membership">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-32">
+          <h2 class="text-5xl md:text-7xl font-display font-black text-earth-dark mb-6 italic">
+            Choose Your Tier
+          </h2>
+          <div class="w-24 h-1 bg-maroon mx-auto mb-8"></div>
+          <p class="text-olive max-w-xl mx-auto text-lg">
+            Scalable membership options designed for every stage of tavern growth.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+          <!-- Basic -->
+          <div class="bg-white p-12 border-t-8 border-ochre/20 shadow-xl relative overflow-hidden">
+            <h3 class="text-sm font-bold tracking-[0.3em] uppercase text-ochre mb-8">Basic</h3>
+
+            <div class="flex items-baseline gap-2 mb-12">
+              <span class="text-5xl font-display font-black text-earth-dark">Free</span>
+              <span class="text-olive/50 font-bold uppercase text-[10px] tracking-widest">/ Month</span>
+            </div>
+
+            <ul class="space-y-6 mb-16">
+              <li class="flex items-start gap-4 text-sm text-olive/80">
+                <span class="material-symbols-outlined text-ochre !text-lg">check</span>
+                Access to WhatsApp community
+              </li>
+              <li class="flex items-start gap-4 text-sm text-olive/80">
+                <span class="material-symbols-outlined text-ochre !text-lg">check</span>
+                Compliance updates
+              </li>
+            </ul>
+
+            <button
+              type="button"
+              data-tier="Basic (Free)"
+              class="w-full py-5 border border-maroon text-maroon font-black text-[10px] tracking-widest uppercase hover:bg-maroon hover:text-cream transition-all"
+            >
+              JOIN BASIC
+            </button>
+          </div>
+
+          <!-- Standard -->
+          <div
+            class="bg-maroon p-16 border-t-8 border-ochre text-cream shadow-[0_40px_100px_-20px_rgba(92,29,29,0.3)] transform lg:-translate-y-8 z-20 relative"
+          >
+            <div
+              class="absolute top-8 right-8 text-[9px] font-black tracking-[0.4em] uppercase opacity-40"
+            >
+              Featured
+            </div>
+
+            <h3 class="text-sm font-bold tracking-[0.3em] uppercase text-ochre mb-8">Standard</h3>
+
+            <div class="flex items-baseline gap-2 mb-12">
+              <span class="text-6xl font-display font-black">R150</span>
+              <span class="text-cream/40 font-bold uppercase text-[10px] tracking-widest">/ Month</span>
+            </div>
+
+            <ul class="space-y-6 mb-16">
+              <li class="flex items-start gap-4 text-sm">
+                <span class="material-symbols-outlined text-ochre !text-lg">verified</span>
+                Discounts
+              </li>
+              <li class="flex items-start gap-4 text-sm">
+                <span class="material-symbols-outlined text-ochre !text-lg">verified</span>
+                Supplier deals
+              </li>
+              <li class="flex items-start gap-4 text-sm">
+                <span class="material-symbols-outlined text-ochre !text-lg">verified</span>
+                Compliance support
+              </li>
+            </ul>
+
+            <button
+              type="button"
+              data-tier="Standard (R150/month)"
+              class="w-full py-6 bg-ochre text-cream font-black text-[10px] tracking-widest uppercase hover:bg-white hover:text-maroon transition-all"
+            >
+              JOIN STANDARD
+            </button>
+          </div>
+
+          <!-- Premium -->
+          <div class="bg-white p-12 border-t-8 border-ochre/20 shadow-xl">
+            <h3 class="text-sm font-bold tracking-[0.3em] uppercase text-ochre mb-8">Premium</h3>
+
+            <div class="flex items-baseline gap-2 mb-12">
+              <span class="text-5xl font-display font-black text-earth-dark">R300</span>
+              <span class="text-olive/50 font-bold uppercase text-[10px] tracking-widest">/ Month</span>
+            </div>
+
+            <ul class="space-y-6 mb-16">
+              <li class="flex items-start gap-4 text-sm text-olive/80">
+                <span class="material-symbols-outlined text-ochre !text-lg">check</span>
+                All Standard benefits
+              </li>
+              <li class="flex items-start gap-4 text-sm text-olive/80">
+                <span class="material-symbols-outlined text-ochre !text-lg">check</span>
+                Access to finance
+              </li>
+              <li class="flex items-start gap-4 text-sm text-olive/80">
+                <span class="material-symbols-outlined text-ochre !text-lg">check</span>
+                Loyalty program
+              </li>
+              <li class="flex items-start gap-4 text-sm text-olive/80">
+                <span class="material-symbols-outlined text-ochre !text-lg">check</span>
+                Brand activations
+              </li>
+            </ul>
+
+            <button
+              type="button"
+              data-tier="Premium (R300/month)"
+              class="w-full py-5 border border-maroon text-maroon font-black text-[10px] tracking-widest uppercase hover:bg-maroon hover:text-cream transition-all"
+            >
+              GO PREMIUM
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="py-40 px-6 lg:px-20 bg-olive text-cream relative" id="contact">
+      <div class="absolute right-0 bottom-0 w-1/2 h-full organic-pattern opacity-10"></div>
+
+      <div class="max-w-4xl mx-auto text-center relative z-10">
+        <h2 class="text-5xl md:text-8xl font-display italic mb-10 leading-[0.9]">
+          Ready to <br /><span class="not-italic text-ochre">Build Together?</span>
+        </h2>
+
+        <p class="text-cream/70 text-lg md:text-xl mb-16 max-w-2xl mx-auto font-light leading-relaxed">
+          Connect with our team to learn more about how T.O.M can transform your tavern business into
+          a wealth-generating asset.
+        </p>
+
+        <div class="flex flex-col sm:flex-row justify-center gap-8">
+          <!-- WA CTA -->
+          <button
+            type="button"
+            data-tier="General enquiry"
+            class="bg-maroon text-cream font-black text-[10px] tracking-[0.3em] px-16 py-6 hover:bg-ochre transition-all shadow-2xl"
+          >
+            CONTACT US TODAY
+          </button>
+
+          <!-- ✅ FIXED: View locations button -->
+          <button
+            type="button"
+            class="border border-cream/30 text-cream font-black text-[10px] tracking-[0.3em] px-16 py-6 hover:bg-cream hover:text-olive transition-all"
+            
+          >
+            VIEW LOCATIONS
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-earth-dark text-cream/40 px-6 lg:px-20 py-32" id="footerLocation">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-20">
+          <div class="md:col-span-4">
+            <div class="flex flex-col mb-8">
+              <span class="text-4xl font-display font-black text-cream tracking-tight mb-2">T.O.M</span>
+              <span class="text-[9px] text-ochre font-bold tracking-[0.4em] uppercase"
+                >Tavern Owner Membership</span
+              >
+            </div>
+
+            <p class="text-sm leading-relaxed mb-6 text-cream/60">
+              Unlocking worth and ensuring long-term wealth for tavern owners across South Africa
+              through unity and scale.
+            </p>
+
+            <!-- Location -->
+            <p class="text-xs text-cream/60 leading-relaxed mb-10">
+              <span class="text-ochre font-bold tracking-[0.2em] uppercase text-[9px] block mb-2"
+                >Location</span
+              >
+              92 Korana Avenue, Building 2
+            </p>
+
+            <div class="flex gap-6">
+              <a
+                class="w-10 h-10 border border-cream/10 rounded-full flex items-center justify-center hover:border-ochre transition-all text-cream/60 hover:text-ochre"
+                href="#"
+                aria-label="Website"
+              >
+                <span class="material-symbols-outlined !text-sm">public</span>
+              </a>
+              <a
+                class="w-10 h-10 border border-cream/10 rounded-full flex items-center justify-center hover:border-ochre transition-all text-cream/60 hover:text-ochre"
+                href="#"
+                aria-label="Email"
+              >
+                <span class="material-symbols-outlined !text-sm">alternate_email</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="md:col-span-2">
+            <h4 class="text-cream font-bold text-xs uppercase tracking-[0.3em] mb-10">Quick Links</h4>
+            <ul class="space-y-4 text-sm">
+              <li><a class="hover:text-ochre transition-colors" href="#">About Us</a></li>
+              <li><a class="hover:text-ochre transition-colors" href="#benefits">Our Benefits</a></li>
+              <li>
+                <a class="hover:text-ochre transition-colors" href="#membership">Membership Tiers</a>
+              </li>
+              <li><a class="hover:text-ochre transition-colors" href="#contact">Contact Support</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-2">
+            <h4 class="text-cream font-bold text-xs uppercase tracking-[0.3em] mb-10">Legal</h4>
+            <ul class="space-y-4 text-sm">
+              <li><a class="hover:text-ochre transition-colors" href="#">Privacy Policy</a></li>
+              <li><a class="hover:text-ochre transition-colors" href="#">Terms of Service</a></li>
+              <li><a class="hover:text-ochre transition-colors" href="#">Compliance Hub</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4">
+            <h4 class="text-cream font-bold text-xs uppercase tracking-[0.3em] mb-10">The Chronicle</h4>
+            <p class="text-xs mb-8 italic">Get the latest industry updates and discount news.</p>
+
+            <form id="newsletterForm" class="space-y-4">
+              <input
+                name="email"
+                class="w-full bg-white/5 border-none border-b border-cream/10 px-0 py-4 text-sm focus:ring-0 focus:border-ochre text-cream placeholder:text-cream/20"
+                placeholder="Email Address"
+                type="email"
+                required
+              />
+              <button
+                type="submit"
+                class="text-[9px] font-black uppercase tracking-[0.4em] text-ochre hover:text-cream transition-colors"
+              >
+                Join Mailing List →
+              </button>
+              <p id="formMsg" class="text-xs text-cream/60 min-h-[18px]"></p>
+            </form>
+          </div>
+        </div>
+
+        <div
+          class="mt-40 pt-10 border-t border-cream/10 flex flex-col md:flex-row justify-between items-center gap-6"
+        >
+          <p class="text-[10px] uppercase tracking-widest font-bold">
+            © 2024 Tavern Owner Membership. All rights reserved.
+          </p>
+          <p class="text-[10px] uppercase tracking-widest font-bold text-maroon italic">
+            Built for Excellence in South Africa
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Buttons + WhatsApp logic -->
+    <script>
+      (function () {
+        "use strict";
+
+        // WhatsApp number (no +, no spaces)
+        const WA_NUMBER = "0000000000";
+
+        function openWhatsApp(tier) {
+          const msg = encodeURIComponent(
+            `Hi! I'm interested in joining T.O.M (${tier}). Please share the next steps and membership details.`
+          );
+          const url = `#demo-${WA_NUMBER}?text=${msg}`;
+          alert("Demo only. Nothing sent.");
+        }
+
+        // Tier buttons + any CTA with data-tier
+        document.querySelectorAll("[data-tier]").forEach((btn) => {
+          btn.addEventListener("click", (e) => {
+            e.preventDefault();
+            const tier = btn.getAttribute("data-tier") || "General enquiry";
+            openWhatsApp(tier);
+          });
+        });
+
+        // Header CTA
+        const whatsappCta = document.getElementById("ctaWhatsapp");
+        if (whatsappCta) {
+          whatsappCta.addEventListener("click", (e) => {
+            e.preventDefault();
+            openWhatsApp("General enquiry");
+          });
+        }
+
+        // Newsletter form (demo only)
+        const newsletterForm = document.getElementById("newsletterForm");
+        const formMsg = document.getElementById("formMsg");
+
+        if (newsletterForm) {
+          newsletterForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const email = newsletterForm.email.value.trim();
+
+            if (!email || !email.includes("@")) {
+              if (formMsg) formMsg.textContent = "Please enter a valid email address.";
+              return;
+            }
+
+            if (formMsg) formMsg.textContent = "Thanks! You’re on the list.";
+            newsletterForm.reset();
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,840 @@
+/* ================================
+   LIGWA ADVISORY - RESPONSIVE STYLES
+   Mobile-first responsive design
+   ================================ */
+
+/* ========== TABLET (768px and below) ========== */
+@media screen and (max-width: 768px) {
+    
+    /* Typography adjustments */
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    h3 { font-size: 1.5rem; }
+    p { font-size: 1rem; }
+    
+    /* Spacing */
+    :root {
+        --spacing-xl: 4rem;
+        --spacing-lg: 3rem;
+    }
+    
+    /* Navigation */
+    .nav-container {
+        padding: 1rem;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background-color: var(--color-white);
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 2rem;
+        transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: var(--shadow-lg);
+        gap: 1rem;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .nav-link {
+        width: 100%;
+        padding: 1rem;
+        text-align: center;
+        font-size: 1.125rem;
+    }
+    
+    .nav-link-cta {
+        margin-top: 1rem;
+    }
+    
+    .nav-toggle {
+        display: flex;
+    }
+    
+    .nav-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(6px, 6px);
+    }
+    
+    .nav-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .nav-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(6px, -6px);
+    }
+    
+    /* Hero */
+    .hero {
+        min-height: 90vh;
+        padding-top: 100px;
+    }
+    
+    .hero-content {
+        padding: 0 1.5rem;
+    }
+    
+    .hero-badge {
+        font-size: 0.75rem;
+        padding: 0.4rem 1rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.125rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+    }
+    
+    /* Services Grid */
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .service-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    /* Why Choose Section */
+    .why-choose-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+    
+    .why-choose-visual {
+        order: -1;
+    }
+    
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .footer-column {
+        text-align: center;
+    }
+    
+    /* Sections */
+    section {
+        padding: 3rem 0;
+    }
+}
+
+/* ========== MOBILE (480px and below) ========== */
+@media screen and (max-width: 480px) {
+    
+    /* Typography */
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+    h3 { font-size: 1.25rem; }
+    
+    /* Container */
+    .container {
+        width: 95%;
+        padding: 0 0.75rem;
+    }
+    
+    /* Navigation */
+    .nav-logo-text {
+        font-size: 1.25rem;
+    }
+    
+    .nav-logo-subtitle {
+        font-size: 0.625rem;
+    }
+    
+    /* Hero */
+    .hero-title {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .btn {
+        padding: 0.875rem 1.5rem;
+        font-size: 0.9375rem;
+    }
+    
+    /* Service Cards */
+    .service-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .service-icon svg {
+        width: 40px;
+        height: 40px;
+    }
+    
+    /* Stats */
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    .stat-label {
+        font-size: 0.875rem;
+    }
+    
+    /* Loading Screen */
+    .logo-icon svg {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .logo-text {
+        font-size: 1.5rem;
+    }
+    
+    .logo-tagline {
+        font-size: 0.875rem;
+    }
+    
+    /* Feature Items */
+    .feature-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 0.875rem;
+    }
+    
+    /* Section Headers */
+    .section-badge {
+        font-size: 0.75rem;
+        padding: 0.4rem 1rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+    }
+}
+
+/* ========== LARGE DESKTOP (1440px and above) ========== */
+@media screen and (min-width: 1440px) {
+    
+    .container {
+        max-width: 1400px;
+    }
+    
+    .nav-container {
+        max-width: 1400px;
+    }
+    
+    .hero-content {
+        max-width: 1000px;
+    }
+    
+    .services-grid {
+        gap: 3rem;
+    }
+    
+    .service-card {
+        padding: 3rem;
+    }
+}
+
+/* ========== LANDSCAPE MOBILE ========== */
+@media screen and (max-height: 600px) and (orientation: landscape) {
+    
+    .hero {
+        min-height: auto;
+        padding: 120px 0 80px;
+    }
+    
+    .hero-scroll {
+        display: none;
+    }
+    
+    .nav-menu {
+        height: auto;
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
+    }
+}
+
+/* ========== TOUCH DEVICE OPTIMIZATIONS ========== */
+@media (hover: none) and (pointer: coarse) {
+    
+    /* Larger touch targets */
+    .nav-link {
+        padding: 1rem;
+        min-height: 44px;
+    }
+    
+    .btn {
+        min-height: 48px;
+        padding: 1rem 2rem;
+    }
+    
+    /* Remove hover effects on touch devices */
+    .service-card:hover {
+        transform: none;
+    }
+    
+    .visual-card:hover {
+        transform: none;
+    }
+    
+    /* Tap highlight removal */
+    * {
+        -webkit-tap-highlight-color: transparent;
+    }
+}
+
+/* ========== PRINT STYLES ========== */
+@media print {
+    
+    .navbar,
+    .nav-toggle,
+    .hero-scroll,
+    .loading-screen,
+    .cta-section {
+        display: none;
+    }
+    
+    body {
+        background-color: white;
+        color: black;
+    }
+    
+    .hero {
+        min-height: auto;
+        padding: 2rem 0;
+    }
+    
+    section {
+        page-break-inside: avoid;
+    }
+}
+
+/* ========== ACCESSIBILITY - HIGH CONTRAST MODE ========== */
+@media (prefers-contrast: high) {
+    
+    :root {
+        --color-text-primary: #000000;
+        --color-text-secondary: #333333;
+    }
+    
+    .btn {
+        border: 2px solid currentColor;
+    }
+    
+    .service-card,
+    .visual-card {
+        border: 2px solid var(--color-primary);
+    }
+}
+
+/* ========== DARK MODE SUPPORT (Optional) ========== */
+@media (prefers-color-scheme: dark) {
+    
+    /* Uncomment to enable dark mode */
+    /*
+    :root {
+        --color-bg: #1A1A1A;
+        --color-text-primary: #FAFAF8;
+        --color-text-secondary: #B8B8B8;
+        --color-white: #2A2A2A;
+    }
+    
+    .navbar {
+        background-color: rgba(26, 26, 26, 0.95);
+    }
+    
+    .service-card,
+    .visual-card {
+        background-color: #2A2A2A;
+    }
+    */
+}
+
+/* ================================
+   LIGWA ADVISORY - RESPONSIVE STYLES
+   Mobile-first responsive design
+   ================================ */
+
+/* ========== TABLET (768px and below) ========== */
+@media screen and (max-width: 768px) {
+    
+    /* Typography adjustments */
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    h3 { font-size: 1.5rem; }
+    p { font-size: 1rem; }
+    
+    /* Spacing */
+    :root {
+        --spacing-xl: 4rem;
+        --spacing-lg: 3rem;
+    }
+    
+    /* Navigation */
+    .nav-container {
+        padding: 1rem;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background-color: var(--color-white);
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 2rem;
+        transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: var(--shadow-lg);
+        gap: 1rem;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .nav-link {
+        width: 100%;
+        padding: 1rem;
+        text-align: center;
+        font-size: 1.125rem;
+    }
+    
+    .nav-link-cta {
+        margin-top: 1rem;
+    }
+    
+    .nav-toggle {
+        display: flex;
+    }
+    
+    .nav-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(6px, 6px);
+    }
+    
+    .nav-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .nav-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(6px, -6px);
+    }
+    
+    /* Hero */
+    .hero {
+        min-height: 90vh;
+        padding-top: 100px;
+    }
+    
+    .hero-content {
+        padding: 0 1.5rem;
+    }
+    
+    .hero-badge {
+        font-size: 0.75rem;
+        padding: 0.4rem 1rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.125rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+    }
+    
+    /* Services Grid */
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .service-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    /* Why Choose Section */
+    .why-choose-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+    
+    .why-choose-visual {
+        order: -1;
+    }
+    
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .footer-column {
+        text-align: center;
+    }
+    
+    /* Sections */
+    section {
+        padding: 3rem 0;
+    }
+}
+
+/* ========== MOBILE (480px and below) ========== */
+@media screen and (max-width: 480px) {
+    
+    /* Typography */
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+    h3 { font-size: 1.25rem; }
+    
+    /* Container */
+    .container {
+        width: 95%;
+        padding: 0 0.75rem;
+    }
+    
+    /* Navigation */
+    .nav-logo-text {
+        font-size: 1.25rem;
+    }
+    
+    .nav-logo-subtitle {
+        font-size: 0.625rem;
+    }
+    
+    /* Hero */
+    .hero-title {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .btn {
+        padding: 0.875rem 1.5rem;
+        font-size: 0.9375rem;
+    }
+    
+    /* Service Cards */
+    .service-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .service-icon svg {
+        width: 40px;
+        height: 40px;
+    }
+    
+    /* Stats */
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    .stat-label {
+        font-size: 0.875rem;
+    }
+    
+    /* Loading Screen */
+    .logo-icon svg {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .logo-text {
+        font-size: 1.5rem;
+    }
+    
+    .logo-tagline {
+        font-size: 0.875rem;
+    }
+    
+    /* Feature Items */
+    .feature-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 0.875rem;
+    }
+    
+    /* Section Headers */
+    .section-badge {
+        font-size: 0.75rem;
+        padding: 0.4rem 1rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+    }
+}
+
+/* ========== LARGE DESKTOP (1440px and above) ========== */
+@media screen and (min-width: 1440px) {
+    
+    .container {
+        max-width: 1400px;
+    }
+    
+    .nav-container {
+        max-width: 1400px;
+    }
+    
+    .hero-content {
+        max-width: 1000px;
+    }
+    
+    .services-grid {
+        gap: 3rem;
+    }
+    
+    .service-card {
+        padding: 3rem;
+    }
+}
+
+/* ========== LANDSCAPE MOBILE ========== */
+@media screen and (max-height: 600px) and (orientation: landscape) {
+    
+    .hero {
+        min-height: auto;
+        padding: 120px 0 80px;
+    }
+    
+    .hero-scroll {
+        display: none;
+    }
+    
+    .nav-menu {
+        height: auto;
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
+    }
+}
+
+/* ========== TOUCH DEVICE OPTIMIZATIONS ========== */
+@media (hover: none) and (pointer: coarse) {
+    
+    /* Larger touch targets */
+    .nav-link {
+        padding: 1rem;
+        min-height: 44px;
+    }
+    
+    .btn {
+        min-height: 48px;
+        padding: 1rem 2rem;
+    }
+    
+    /* Remove hover effects on touch devices */
+    .service-card:hover {
+        transform: none;
+    }
+    
+    .visual-card:hover {
+        transform: none;
+    }
+    
+    /* Tap highlight removal */
+    * {
+        -webkit-tap-highlight-color: transparent;
+    }
+}
+
+/* ========== PRINT STYLES ========== */
+@media print {
+    
+    .navbar,
+    .nav-toggle,
+    .hero-scroll,
+    .loading-screen,
+    .cta-section {
+        display: none;
+    }
+    
+    body {
+        background-color: white;
+        color: black;
+    }
+    
+    .hero {
+        min-height: auto;
+        padding: 2rem 0;
+    }
+    
+    section {
+        page-break-inside: avoid;
+    }
+}
+
+/* ========== ACCESSIBILITY - HIGH CONTRAST MODE ========== */
+@media (prefers-contrast: high) {
+    
+    :root {
+        --color-text-primary: #000000;
+        --color-text-secondary: #333333;
+    }
+    
+    .btn {
+        border: 2px solid currentColor;
+    }
+    
+    .service-card,
+    .visual-card {
+        border: 2px solid var(--color-primary);
+    }
+}
+
+/* ========== DARK MODE SUPPORT (Optional) ========== */
+@media (prefers-color-scheme: dark) {
+    
+    /* Uncomment to enable dark mode */
+    /*
+    :root {
+        --color-bg: #1A1A1A;
+        --color-text-primary: #FAFAF8;
+        --color-text-secondary: #B8B8B8;
+        --color-white: #2A2A2A;
+    }
+    
+    .navbar {
+        background-color: rgba(26, 26, 26, 0.95);
+    }
+    
+    .service-card,
+    .visual-card {
+        background-color: #2A2A2A;
+    }
+    */
+}
+
+/* ========== ADDITIONAL PAGE RESPONSIVE STYLES ========== */
+
+@media screen and (max-width: 768px) {
+    
+    /* About Page */
+    .overview-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .overview-visual {
+        order: -1;
+    }
+    
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .certifications-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    /* Services Page */
+    .service-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .alt-layout .service-detail-grid {
+        direction: ltr;
+    }
+    
+    .service-detail-visual {
+        order: -1;
+    }
+    
+    .service-number {
+        font-size: 3rem;
+    }
+    
+    .process-steps {
+        flex-direction: column;
+    }
+    
+    .process-arrow {
+        transform: rotate(90deg);
+        margin: 1rem 0;
+    }
+    
+    /* Contact Page */
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .contact-form {
+        padding: 1.5rem;
+    }
+    
+    .faq-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    
+    /* Page Headers */
+    .page-header {
+        padding: 120px 0 80px;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+    
+    .page-subtitle {
+        font-size: 1rem;
+    }
+    
+    /* Values Grid */
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Certifications */
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Service Details */
+    .service-number {
+        font-size: 2.5rem;
+    }
+    
+    .service-intro {
+        font-size: 1rem;
+    }
+    
+    /* Contact Form */
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 0.75rem;
+        font-size: 0.9375rem;
+    }
+}

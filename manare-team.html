@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet the Manare5 team - experienced professionals in construction, project management, and industrial solutions.">
+    <title>Our Team | Manare5</title>
+    <link rel="stylesheet" href="manare-styles.css">
+    <link rel="stylesheet" href="manare-animations.css">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="manare.html" class="nav-logo">
+                <img src="manare-1.png" alt="Manare5 Logo">
+                <span>MANARE5</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="manare.html" class="nav-link">Home</a></li>
+                <li><a href="manare-about.html" class="nav-link">About Us</a></li>
+                <li><a href="manare-services.html" class="nav-link">Services</a></li>
+                <li><a href="manare-team.html" class="nav-link active">Our Team</a></li>
+                <li><a href="manare-projects.html" class="nav-link">Projects</a></li>
+                <li><a href="manare-contact.html" class="nav-link nav-cta">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="page-tag">Leadership & Expertise</span>
+            <h1 class="page-title">Meet Our <span class="gradient-text">Team</span></h1>
+            <p class="page-subtitle">Experienced professionals dedicated to delivering excellence in every project</p>
+        </div>
+    </section>
+
+    <!-- Team Intro -->
+    <section class="section team-intro">
+        <div class="container">
+            <div class="team-intro-content scroll-reveal">
+                <h2 class="section-title">Expert Leadership, Proven Results</h2>
+                <p class="team-intro-text">Our team brings together decades of combined experience in construction, project management, finance, and occupational health and safety. Each member is committed to delivering excellence and maintaining the highest standards of professionalism.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Members -->
+    <section class="section team-members">
+        <div class="container">
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-card scroll-reveal">
+                    <div class="team-photo">
+                        <svg width="100%" height="100%" viewBox="0 0 300 300">
+                            <circle cx="150" cy="150" r="150" fill="url(#teamGrad1)"/>
+                            <text x="150" y="155" font-size="16" fill="white" text-anchor="middle" font-family="Arial">Photo</text>
+                            <defs>
+                                <linearGradient id="teamGrad1">
+                                    <stop offset="0%" style="stop-color:#E5C96F"/>
+                                    <stop offset="100%" style="stop-color:#D4A574"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Pertunia Makhafola</h3>
+                        <p class="team-role">Founder & CEO</p>
+                        <p class="team-bio">Top management professional with over 18 years cumulative experience in Project management, Internal Auditing, Risk Management and Operational management within the Government and Private sectors.</p>
+                        <div class="team-credentials">
+                            <div class="credential-item">
+                                <span class="credential-icon">🎓</span>
+                                <span>National Diploma in Internal Auditing, University of Vaal Triangle</span>
+                            </div>
+                            <div class="credential-item">
+                                <span class="credential-icon">📜</span>
+                                <span>Certificate in Risk Management, University of Johannesburg</span>
+                            </div>
+                        </div>
+                        <div class="team-expertise">
+                            <span class="expertise-tag">Project Management</span>
+                            <span class="expertise-tag">Risk Management</span>
+                            <span class="expertise-tag">Leadership</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-card scroll-reveal">
+                    <div class="team-photo">
+                        <svg width="100%" height="100%" viewBox="0 0 300 300">
+                            <circle cx="150" cy="150" r="150" fill="url(#teamGrad2)"/>
+                            <text x="150" y="155" font-size="16" fill="white" text-anchor="middle" font-family="Arial">Photo</text>
+                            <defs>
+                                <linearGradient id="teamGrad2">
+                                    <stop offset="0%" style="stop-color:#D4A574"/>
+                                    <stop offset="100%" style="stop-color:#C9A961"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Leah Maluleke</h3>
+                        <p class="team-role">Finance and Operations Manager</p>
+                        <p class="team-bio">Aids the director in formulating and administering company policies. Handles Accounts Receivables, Accounts Payables, cash flow planning, month-end reports and coordinates with accountants on daily basis.</p>
+                        <div class="team-credentials">
+                            <div class="credential-item">
+                                <span class="credential-icon">🎓</span>
+                                <span>Diploma in Cost and Management Accounting</span>
+                            </div>
+                            <div class="credential-item">
+                                <span class="credential-icon">📜</span>
+                                <span>Traffic Management Certification</span>
+                            </div>
+                        </div>
+                        <div class="team-expertise">
+                            <span class="expertise-tag">Financial Management</span>
+                            <span class="expertise-tag">Operations</span>
+                            <span class="expertise-tag">Logistics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="team-card scroll-reveal">
+                    <div class="team-photo">
+                        <svg width="100%" height="100%" viewBox="0 0 300 300">
+                            <circle cx="150" cy="150" r="150" fill="url(#teamGrad3)"/>
+                            <text x="150" y="155" font-size="16" fill="white" text-anchor="middle" font-family="Arial">Photo</text>
+                            <defs>
+                                <linearGradient id="teamGrad3">
+                                    <stop offset="0%" style="stop-color:#C9A961"/>
+                                    <stop offset="100%" style="stop-color:#B8860B"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Nyelisani Mugogovhali</h3>
+                        <p class="team-role">Project Advisor</p>
+                        <p class="team-bio">Over 21 years' experience and expertise in building and civil engineering construction. Extensive experience in building and civil engineering supervision at all stages from setting out to finishes.</p>
+                        <div class="team-credentials">
+                            <div class="credential-item">
+                                <span class="credential-icon">⚒️</span>
+                                <span>21+ Years Construction Experience</span>
+                            </div>
+                            <div class="credential-item">
+                                <span class="credential-icon">🏗️</span>
+                                <span>Site Management & Structural Survey</span>
+                            </div>
+                            <div class="credential-item">
+                                <span class="credential-icon">🦺</span>
+                                <span>OHS Officer Certified</span>
+                            </div>
+                        </div>
+                        <div class="team-expertise">
+                            <span class="expertise-tag">Construction Management</span>
+                            <span class="expertise-tag">Site Supervision</span>
+                            <span class="expertise-tag">Quality Control</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="team-card scroll-reveal">
+                    <div class="team-photo">
+                        <svg width="100%" height="100%" viewBox="0 0 300 300">
+                            <circle cx="150" cy="150" r="150" fill="url(#teamGrad4)"/>
+                            <text x="150" y="155" font-size="16" fill="white" text-anchor="middle" font-family="Arial">Photo</text>
+                            <defs>
+                                <linearGradient id="teamGrad4">
+                                    <stop offset="0%" style="stop-color:#B8860B"/>
+                                    <stop offset="100%" style="stop-color:#D4A574"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Mantsho Mokhoantle</h3>
+                        <p class="team-role">Safety Officer</p>
+                        <p class="team-bio">With over 5 years' experience in Occupational Health and Safety and Environmental Management, Mantsho is responsible for ensuring a safe and healthy workplace environment while minimizing environmental impact.</p>
+                        <div class="team-credentials">
+                            <div class="credential-item">
+                                <span class="credential-icon">🦺</span>
+                                <span>5+ Years OHS Experience</span>
+                            </div>
+                            <div class="credential-item">
+                                <span class="credential-icon">🌱</span>
+                                <span>Environmental Management Specialist</span>
+                            </div>
+                        </div>
+                        <div class="team-expertise">
+                            <span class="expertise-tag">Health & Safety</span>
+                            <span class="expertise-tag">Environmental Management</span>
+                            <span class="expertise-tag">Compliance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Stats -->
+    <section class="section team-stats">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Combined Team Experience</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card scroll-reveal">
+                    <div class="stat-number">45+</div>
+                    <div class="stat-label">Years Combined Experience</div>
+                </div>
+                <div class="stat-card scroll-reveal">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Professional Certified</div>
+                </div>
+                <div class="stat-card scroll-reveal">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Core Disciplines</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2 class="cta-title">Work With Our Expert Team</h2>
+                <p class="cta-subtitle">Partner with professionals who are committed to your project's success</p>
+                <div class="cta-buttons">
+                    <a href="manare-contact.html" class="btn btn-light">Get In Touch</a>
+                    <a href="manare-projects.html" class="btn btn-outline-light">View Our Projects</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="manare-1.png" alt="Manare5 Logo">
+                        <span>MANARE5</span>
+                    </div>
+                    <p class="footer-description">Leading provider of comprehensive solutions for civil construction, industrial equipment, petroleum products, and animal feed.</p>
+                    <div class="footer-certifications">
+                        <span class="cert-badge">CIDB 4CE PE</span>
+                        <span class="cert-badge">Level 1 BEE</span>
+                        <span class="cert-badge">100% BWO</span>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="manare-about.html">About Us</a></li>
+                        <li><a href="manare-services.html">Services</a></li>
+                        <li><a href="manare-team.html">Our Team</a></li>
+                        <li><a href="manare-projects.html">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="manare-services.html#construction">Civil Construction</a></li>
+                        <li><a href="manare-services.html#petroleum">Petroleum Products</a></li>
+                        <li><a href="manare-services.html#equipment">Industrial Equipment</a></li>
+                        <li><a href="manare-services.html#feed">Animal Feed</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Information</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <strong>Address:</strong><br>
+                            Plot 14 Antjie Krogh Street<br>
+                            Staalrus, Vanderbijlpark, 1900
+                        </li>
+                        <li><strong>Phone:</strong> 0000000000</li>
+                        <li><strong>Mobile:</strong> 0000000000</li>
+                        <li><strong>Email:</strong> demo@example.org</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Manare5 (Pty) Ltd. All rights reserved. | Company Registration: 2016/115182/07 | VAT: 4830272987</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="manare-main.js"></script>
+    <script src="manare-animations.js"></script>
+</body>
+</html>

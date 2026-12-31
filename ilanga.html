@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en-ZA">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ilanga Solar · Pretoria and Johannesburg</title>
+<meta name="description" content="Concept website by PLG Afrika. Ilanga Solar is a fictional solar installer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ilanga-site.css">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sun" viewBox="0 0 64 64"><circle cx="32" cy="40" r="13" fill="currentColor"/><g stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M32 8v8M12.2 20.2l5.6 5.6M51.8 20.2l-5.6 5.6M4 40h8M52 40h8"/></g><path d="M2 56h60" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#" aria-label="Ilanga Solar home"><svg><use href="#sun"/></svg><span>Ilanga</span></a>
+  <nav class="links" aria-label="Main">
+    <a href="#lights">Load-shedding</a>
+    <a href="#savings">Savings</a>
+    <a href="#packages">Packages</a>
+    <a href="#install">Install day</a>
+  </nav>
+  <a class="btn btn-sun small" href="#quote">Free quote</a>
+</header>
+
+<main>
+
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline poster="ilanga-3.jpg"><source src="ilanga-1.mp4" type="video/mp4"></video>
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <svg class="hero-sun"><use href="#sun"/></svg>
+    <p class="hero-name">Ilanga Solar</p>
+    <p class="hero-where">Pretoria · Johannesburg</p>
+    <h1>Keep the lights on.<br><span>Pay less for them.</span></h1>
+    <div class="hero-actions">
+      <a class="btn btn-sun" href="#quote">Get my free quote</a>
+      <a class="btn btn-line" href="#savings">See what I’d save</a>
+    </div>
+  </div>
+  <ul class="hero-strip">
+    <li><b>1,240</b> homes installed</li>
+    <li><b>2 days</b> average install</li>
+    <li><b>10-year</b> workmanship warranty</li>
+    <li><b>SSEG</b> registered with your municipality</li>
+  </ul>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="lights" id="lights">
+  <div class="wrap">
+    <div class="head">
+      <h2>Same lounge.<br><span>Same Stage 6 evening.</span></h2>
+      <p>Drag the line. On the left, 19:00 on a load-shedding night. On the right, the same room with an Ilanga battery behind the wall.</p>
+    </div>
+    <div class="compare" id="compare" style="--x:50%">
+      <img src="ilanga-2.jpg" alt="A couple playing cards in a warmly lit lounge" class="c-after">
+      <img src="ilanga-1.jpg" alt="The same lounge in darkness during load-shedding" class="c-before">
+      <span class="c-tag t-before">Stage 6 · 19:00</span>
+      <span class="c-tag t-after">With Ilanga · 19:00</span>
+      <div class="c-line"><button class="c-handle" id="cHandle" aria-label="Drag to compare. Use the arrow keys." role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- SAVINGS -->
+<section class="savings" id="savings">
+  <div class="wrap sav-grid">
+    <div class="sav-in">
+      <h2>What would solar<br><span>save you?</span></h2>
+      <p>Move the slider to your average monthly electricity bill. We’ll size a system for a home like yours.</p>
+      <label class="bill" for="bill"><span>My monthly bill</span><output id="billOut">R2,800</output></label>
+      <input type="range" id="bill" min="800" max="8000" step="100" value="2800">
+      <div class="bill-scale"><span>R800</span><span>R8,000</span></div>
+    </div>
+    <div class="sav-card" aria-live="polite">
+      <p class="sc-label">You’d save about</p>
+      <p class="sc-big"><span id="save">R2,240</span><small>/month</small></p>
+      <dl class="sc-grid">
+        <div><dt>Solar panels</dt><dd id="kw">6.6 kW</dd></div>
+        <div><dt>Battery</dt><dd id="kwh">10 kWh</dd></div>
+        <div><dt>Lights, Wi-Fi and TV through load-shedding</dt><dd id="hrs">12 hours</dd></div>
+        <div><dt>Pays for itself in</dt><dd id="pay">5.9 years</dd></div>
+      </dl>
+      <p class="sc-pack">About <b id="price">R164,000</b> installed · closest package <b id="pack">Hybrid</b></p>
+      <a class="btn btn-sun full" href="#quote" id="calcCta">Get an exact quote for this</a>
+      <p class="sc-note">An estimate for a typical Gauteng home. Your exact quote comes after a free roof check.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="packages" id="packages">
+  <div class="wrap">
+    <div class="head center">
+      <h2>Three packages.<br><span>Fixed prices.</span></h2>
+      <p>Every price includes the installation, the paperwork with your municipality, and our 10-year workmanship warranty.</p>
+    </div>
+    <div class="packs">
+      <article class="pack">
+        <h3>Backup</h3>
+        <p class="pk-for">For getting through load-shedding</p>
+        <p class="pk-price"><small>from</small>R58,900</p>
+        <ul><li>5 kW inverter</li><li>5 kWh lithium battery</li><li>Lights, Wi-Fi, TV and fridge</li><li>Add panels later</li></ul>
+        <a class="btn btn-ink full" href="#quote" data-pack="Backup">Choose Backup</a>
+      </article>
+      <article class="pack pop">
+        <p class="pk-badge">Most homes pick this</p>
+        <h3>Hybrid</h3>
+        <p class="pk-for">For a smaller bill and no load-shedding</p>
+        <p class="pk-price"><small>from</small>R164,000</p>
+        <ul><li>8 kW inverter</li><li>10 kWh lithium battery</li><li>12 panels (6.6 kW)</li><li>Geyser and pool pump on solar</li></ul>
+        <a class="btn btn-sun full" href="#quote" data-pack="Hybrid">Choose Hybrid</a>
+      </article>
+      <article class="pack">
+        <h3>Whole home</h3>
+        <p class="pk-for">For running almost everything on the sun</p>
+        <p class="pk-price"><small>from</small>R268,000</p>
+        <ul><li>12 kW inverter</li><li>15 kWh lithium battery</li><li>20 panels (11 kW)</li><li>Stoves, aircons, EV charging</li></ul>
+        <a class="btn btn-ink full" href="#quote" data-pack="Whole home">Choose Whole home</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- INSTALL DAY -->
+<section class="install" id="install">
+  <video class="install-video" autoplay muted loop playsinline poster="ilanga-4.jpg"><source src="ilanga-2.mp4" type="video/mp4"></video>
+  <div class="install-shade"></div>
+  <div class="wrap install-in">
+    <h2>From first call<br><span>to first sunny day.</span></h2>
+    <ol class="timeline">
+      <li><b>Day 1</b><h3>Free roof check</h3><p>We look at your roof, your board and your bill. Thirty minutes, no obligation.</p></li>
+      <li><b>Day 3</b><h3>Fixed quote</h3><p>A drawing of where every panel goes and one price that won’t change.</p></li>
+      <li><b>Install</b><h3>One or two days</h3><p>Our own team, never subcontractors. Power is off for about three hours.</p></li>
+      <li><b>After</b><h3>On your phone</h3><p>See what your panels made today, and follow any service visit on your own link.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <div class="wrap">
+    <div class="rev-grid">
+      <figure><blockquote>“Stage 6 came back in winter and we only noticed because the neighbours’ lights went off.”</blockquote><figcaption>Nomsa K. · Centurion</figcaption></figure>
+      <figure><blockquote>“Our City Power bill went from R3,900 to R640. They were on the roof at seven and gone by four.”</blockquote><figcaption>Pieter V. · Garsfontein</figcaption></figure>
+      <figure><blockquote>“They sent a photo of every panel and every cable. Best tradespeople we’ve ever had in the house.”</blockquote><figcaption>Ayesha M. · Randburg</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ + QUOTE -->
+<section class="quote-sec" id="quote">
+  <div class="wrap q-grid">
+    <div>
+      <h2>Get your<br><span>free quote.</span></h2>
+      <p class="q-lead">Leave your details and an installer will WhatsApp you within one working day to book your free roof check.</p>
+      <div class="faq">
+        <details><summary>Will it work on my roof?</summary><p>Almost always. Tile, IBR and flat roofs all work. Facing north is best, but east and west roofs still make good power.</p></details>
+        <details><summary>Can I start small?</summary><p>Yes. Many clients start with Backup and add panels the next year. We size the inverter so nothing gets wasted.</p></details>
+        <details><summary>Do you do the municipal paperwork?</summary><p>Yes. We register your system with Tshwane, City Power or Eskom, and give you the certificate of compliance.</p></details>
+        <details><summary>Is there finance?</summary><p>We can split the cost over 12 to 60 months through a bank partner, subject to approval.</p></details>
+      </div>
+    </div>
+    <form class="q-form" id="qForm" novalidate>
+      <label><span>Name</span><input name="name" autocomplete="name" required></label>
+      <label><span>WhatsApp number</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+      <label><span>Suburb</span><input name="suburb" autocomplete="address-level2" required></label>
+      <label><span>Monthly bill</span><input name="bill" id="qBill" value="R2,800"></label>
+      <fieldset class="q-pack"><legend>Package</legend>
+        <label><input type="radio" name="pack" value="Not sure" checked><span>Not sure</span></label>
+        <label><input type="radio" name="pack" value="Backup"><span>Backup</span></label>
+        <label><input type="radio" name="pack" value="Hybrid"><span>Hybrid</span></label>
+        <label><input type="radio" name="pack" value="Whole home"><span>Whole home</span></label>
+      </fieldset>
+      <button class="btn btn-sun full big" type="submit">Book my free roof check</button>
+      <p class="q-small">After your install you get a link to follow every service visit and your warranty.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#"><svg><use href="#sun"/></svg><span>Ilanga</span></a>
+    <p>Solar and backup power for homes in Pretoria and Johannesburg.</p>
+    <p class="foot-legal">Ilanga Solar is a fictional company and the reviews above are examples. This is a concept website designed and built by <a href="#" data-demo="true">PLG Afrika</a>.</p>
+  </div>
+</footer>
+
+
+
+<script src="ilanga-autoplay.js"></script>
+<script src="ilanga-site.js"></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en-ZA">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Volume Signs & Print · Johannesburg</title>
+<meta name="description" content="Concept website by PLG Afrika. Volume Signs & Print is a fictional sign and print shop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="volume-site.css">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#" aria-label="Volume Signs and Print home"><span class="cmyk" aria-hidden="true"><i></i><i></i><i></i><i></i></span>VOLUME</a>
+  <nav class="links" aria-label="Main">
+    <a href="#builder">Design a sign</a>
+    <a href="#board">Order board</a>
+    <a href="#what">What we make</a>
+  </nav>
+  <a class="btn btn-y small" href="#quote">Get a quote</a>
+</header>
+
+<main>
+
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline poster="volume-3.jpg"><source src="volume-1.mp4" type="video/mp4"></video>
+  <div class="knock" aria-hidden="true"><span>Turn your</span><span>shop up.</span></div>
+  <h1 class="sr">Turn your shop up. Volume Signs and Print, Johannesburg.</h1>
+  <div class="hero-foot">
+    <p>Shopfront signs, vehicle branding, banners and print for Joburg businesses. <b>Proof by tomorrow. Fitted by Friday.</b></p>
+    <div class="actions">
+      <a class="btn btn-y" href="#builder">Design my sign</a>
+      <a class="btn btn-line" href="#quote">Get a quote</a>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="tk-in">
+  <span>Shopfront signs</span><i class="c"></i><span>Lightboxes</span><i class="m"></i><span>3D letters</span><i class="y"></i><span>Vehicle wraps</span><i class="k"></i><span>Banners</span><i class="c"></i><span>Pull-up stands</span><i class="m"></i><span>Window vinyl</span><i class="y"></i><span>Business cards</span><i class="k"></i>
+  <span>Shopfront signs</span><i class="c"></i><span>Lightboxes</span><i class="m"></i><span>3D letters</span><i class="y"></i><span>Vehicle wraps</span><i class="k"></i><span>Banners</span><i class="c"></i><span>Pull-up stands</span><i class="m"></i><span>Window vinyl</span><i class="y"></i><span>Business cards</span><i class="k"></i>
+</div></div>
+
+<!-- SIGN BUILDER -->
+<section class="builder" id="builder">
+  <div class="wrap">
+    <div class="head">
+      <h2>See your sign<br><span class="hl-m">before we print it.</span></h2>
+      <p>Type your shop’s name, pick a sign and a size. The price is for design, print and fitting anywhere in Gauteng.</p>
+    </div>
+    <div class="b-grid">
+      <div class="facade" id="facade">
+        <div class="sky"></div>
+        <div class="wall">
+          <div class="sign" id="sign" data-type="light"><span id="signText">MAMA’S KOTA</span><small id="signSub">EST. 2019 · SOWETO</small></div>
+          <div class="front"><div class="win"><span class="open">OPEN</span></div><div class="door"></div><div class="win"></div></div>
+        </div>
+        <div class="pave"></div>
+        <p class="f-tag" id="fTag">Lightbox · 3.0 m wide</p>
+      </div>
+      <form class="controls" id="controls" onsubmit="return false">
+        <label class="ctl"><span>Shop name</span><input id="name" maxlength="22" value="Mama’s Kota" autocomplete="off"></label>
+        <label class="ctl"><span>Second line <i>optional</i></span><input id="sub" maxlength="30" value="Est. 2019 · Soweto" autocomplete="off"></label>
+        <fieldset class="ctl"><legend>Type of sign</legend>
+          <div class="types" id="types">
+            <button type="button" data-t="board" aria-pressed="false"><b>Board</b><small>Chromadek, printed</small></button>
+            <button type="button" data-t="light" aria-pressed="true"><b>Lightbox</b><small>Lit from inside</small></button>
+            <button type="button" data-t="letters" aria-pressed="false"><b>3D letters</b><small>Cut and lit</small></button>
+            <button type="button" data-t="vinyl" aria-pressed="false"><b>Window vinyl</b><small>On the glass</small></button>
+          </div>
+        </fieldset>
+        <fieldset class="ctl"><legend>Colour</legend>
+          <div class="swatches" id="swatches">
+            <button type="button" style="--c:#ffd400;--i:#0b0b0b" aria-label="Yellow" aria-pressed="true"></button>
+            <button type="button" style="--c:#ff2e88;--i:#fff" aria-label="Magenta" aria-pressed="false"></button>
+            <button type="button" style="--c:#00a8e8;--i:#fff" aria-label="Cyan" aria-pressed="false"></button>
+            <button type="button" style="--c:#0b0b0b;--i:#ffd400" aria-label="Black" aria-pressed="false"></button>
+            <button type="button" style="--c:#f4f1ea;--i:#0b0b0b" aria-label="White" aria-pressed="false"></button>
+          </div>
+        </fieldset>
+        <label class="ctl"><span>Width <output id="wOut">3.0 m</output></span><input type="range" id="w" min="1" max="8" step=".5" value="3"></label>
+        <div class="price"><div><small>Designed, printed and fitted</small><b id="price">R18,000</b></div><button class="btn btn-y" type="button" id="proofBtn">Send me this proof</button></div>
+        <p class="p-note" id="pNote">A designer redraws it properly and sends you a proof by tomorrow, 10:00.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER BOARD -->
+<section class="board" id="board">
+  <div class="wrap">
+    <div class="head">
+      <h2>Every job on one board.<br><span class="hl-c">You see yours.</span></h2>
+      <p>This is our workshop right now. When you order, you get a link to your own card, so you know if it’s in design, waiting for your OK, printing or on its way to you.</p>
+    </div>
+    <div class="cols" id="cols"></div>
+    <p class="built">The live site shows each client their own card, kept up to date by the team in <b>PLG Operate</b>.</p>
+  </div>
+</section>
+
+<!-- WHAT WE MAKE -->
+<section class="what" id="what">
+  <div class="wrap">
+    <div class="head">
+      <h2>What we<br><span class="hl-y">make.</span></h2>
+      <p>Everything is designed, printed and fitted by our own team in City Deep. No middlemen, so we can promise a date and keep it.</p>
+    </div>
+    <div class="tiles">
+      <article class="tile t-img"><img src="volume-2.jpg" alt="A craftsman working on a print press in a workshop" loading="lazy"><div><h3>Shopfront signs</h3><p>Boards, lightboxes and 3D letters, made to your council’s rules.</p></div></article>
+      <article class="tile t-m"><h3>Vehicle branding</h3><p>From two magnetic door panels to a full wrap on your fleet.</p><b>from R2,400</b></article>
+      <article class="tile t-c"><h3>Banners and flags</h3><p>PVC banners, telescopic flags and pull-up stands for events.</p><b>from R650</b></article>
+      <article class="tile t-img"><img src="volume-1.jpg" alt="A printer checking an order next to rolls of coloured vinyl" loading="lazy"><div><h3>Window and wall vinyl</h3><p>Frosted glass, opening hours and full wall wraps.</p></div></article>
+      <article class="tile t-y"><h3>Business print</h3><p>Cards, flyers, menus, stickers and letterheads, printed overnight.</p><b>500 cards R390</b></article>
+      <article class="tile t-k"><h3>Safety signs</h3><p>SANS 1186 signs for sites, factories and offices.</p><b>from R120</b></article>
+    </div>
+  </div>
+</section>
+
+<!-- PROMISE with video -->
+<section class="promise">
+  <video class="p-video" autoplay muted loop playsinline poster="volume-4.jpg"><source src="volume-2.mp4" type="video/mp4"></video>
+  <div class="p-shade"></div>
+  <ol class="wrap p-steps">
+    <li><b>Tomorrow 10:00</b><span>Your proof on WhatsApp</span></li>
+    <li><b>48 hours</b><span>Printed after you say yes</span></li>
+    <li><b>5 working days</b><span>Fitted at your shop</span></li>
+  </ol>
+</section>
+
+<!-- QUOTE -->
+<section class="quote" id="quote">
+  <div class="wrap q-grid">
+    <div>
+      <h2>Get a<br><span class="hl-m">quote.</span></h2>
+      <p class="q-lead">Tell us what you need. We reply within two working hours with a price, and a proof by tomorrow if you go ahead.</p>
+      <ul class="q-facts">
+        <li><b>Workshop</b>City Deep, Johannesburg</li>
+        <li><b>Open</b>Mon to Fri 07:30 to 17:00 · Sat 08:00 to 12:00</li>
+      </ul>
+    </div>
+    <form class="q-form" id="qForm" novalidate>
+      <label><span>What do you need?</span><select name="what"><option>Shopfront sign</option><option>Vehicle branding</option><option>Banners or flags</option><option>Window or wall vinyl</option><option>Business print</option><option>Something else</option></select></label>
+      <label><span>Needed by</span><input name="when" type="date"></label>
+      <div class="two">
+        <label><span>Name</span><input name="name" autocomplete="name" required></label>
+        <label><span>WhatsApp</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+      </div>
+      <label class="drop"><input type="file" id="logo" accept="image/*,.pdf,.ai,.svg"><span id="dropText"><b>Add your logo</b> or a photo of your shopfront</span></label>
+      <button class="btn btn-y full" type="submit">Send for a quote</button>
+      <p class="f-msg" id="fMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#"><span class="cmyk" aria-hidden="true"><i></i><i></i><i></i><i></i></span>VOLUME</a>
+    <p>Signs and print, loud enough to be seen.</p>
+    <p class="foot-legal">Volume Signs & Print is a fictional company, and the jobs, prices and times above are examples. This is a concept website designed and built by <a href="#" data-demo="true">PLG Afrika</a>.</p>
+  </div>
+</footer>
+
+
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="volume-autoplay.js"></script>
+<script src="volume-site.js"></script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manare5 - Leading provider of construction, petroleum products, and industrial equipment in South Africa. 100% Black Woman Owned, Level 1 BEE.">
+    
+    <title>Manare5 | Construction, Petroleum & Industrial Solutions</title>
+    
+    <!-- FIXED PATHS: CSS files in css folder -->
+    <link rel="stylesheet" href="manare-styles.css">
+    <link rel="stylesheet" href="manare-animations.css">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+    <!-- REMOVED: Landing overlay causing blank page -->
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="manare.html" class="nav-logo">
+                <img src="manare-1.png" alt="Manare5 Logo">
+                <span>MANARE5</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="manare.html" class="nav-link active">Home</a></li>
+                <li><a href="manare-about.html" class="nav-link">About Us</a></li>
+                <li><a href="manare-services.html" class="nav-link">Services</a></li>
+                <li><a href="manare-team.html" class="nav-link">Our Team</a></li>
+                <li><a href="manare-projects.html" class="nav-link">Projects</a></li>
+                <li><a href="manare-contact.html" class="nav-link nav-cta">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container hero-content">
+            <div class="hero-logo-animate">
+                <img src="manare-1.png" alt="Manare5 Logo" class="hero-logo">
+            </div>
+            <h1 class="hero-title">MANARE5</h1>
+            <span class="hero-badge">Building Excellence Since 2016</span>
+            <h2 class="hero-subtitle-main">Premium Solutions in Construction & Industry</h2>
+            <p class="hero-subtitle">Delivering comprehensive civil construction, industrial equipment, petroleum products, and animal feed solutions with uncompromising quality and integrity.</p>
+            <div class="hero-buttons">
+                <a href="manare-services.html" class="btn btn-primary">Explore Our Services</a>
+                <a href="manare-contact.html" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card scroll-reveal">
+                    <div class="stat-number">R25M+</div>
+                    <div class="stat-label">Project Value</div>
+                </div>
+                <div class="stat-card scroll-reveal">
+                    <div class="stat-number">100<span>%</span></div>
+                    <div class="stat-label">Black Woman Owned</div>
+                </div>
+                <div class="stat-card scroll-reveal">
+                    <div class="stat-number">Level 1</div>
+                    <div class="stat-label">BEE Contributor</div>
+                </div>
+                <div class="stat-card scroll-reveal">
+                    <div class="stat-number">CIDB 4CE</div>
+                    <div class="stat-label">Certified Grading</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="section services-overview">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Comprehensive Industry Solutions</h2>
+                <p class="section-subtitle">Specialized expertise across multiple domains, delivering excellence in every project</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="14" width="7" height="7"></rect>
+                            <rect x="3" y="14" width="7" height="7"></rect>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Civil Construction</h3>
+                    <p class="service-description">CIDB PE 4CE certified. General building, renovations, reinforced concrete, and civil engineering works.</p>
+                    <a href="manare-services.html#construction" class="service-link">Learn more →</a>
+                </div>
+
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                            <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                            <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Petroleum Products</h3>
+                    <p class="service-description">Licensed wholesale distribution of petrol, diesel, paraffin, LPG, jet fuel, and lubricants.</p>
+                    <a href="manare-services.html#petroleum" class="service-link">Learn more →</a>
+                </div>
+
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="2" x2="12" y2="6"></line>
+                            <line x1="12" y1="18" x2="12" y2="22"></line>
+                            <line x1="4.93" y1="4.93" x2="7.76" y2="7.76"></line>
+                            <line x1="16.24" y1="16.24" x2="19.07" y2="19.07"></line>
+                            <line x1="2" y1="12" x2="6" y2="12"></line>
+                            <line x1="18" y1="12" x2="22" y2="12"></line>
+                            <line x1="4.93" y1="19.07" x2="7.76" y2="16.24"></line>
+                            <line x1="16.24" y1="7.76" x2="19.07" y2="4.93"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Industrial Equipment</h3>
+                    <p class="service-description">Supply of electrical switchgear, transformers, components, and consumables from top manufacturers.</p>
+                    <a href="manare-services.html#equipment" class="service-link">Learn more →</a>
+                </div>
+
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Animal Feed Supply</h3>
+                    <p class="service-description">Premium feed solutions for livestock and poultry, ensuring optimal nutrition and performance.</p>
+                    <a href="manare-services.html#feed" class="service-link">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section why-choose">
+        <div class="container">
+            <div class="why-choose-grid">
+                <div class="why-choose-content">
+                    <span class="section-tag">Why Manare5</span>
+                    <h2 class="section-title">Trusted Excellence, Proven Results</h2>
+                    <p class="why-description">With a strong commitment to quality, safety, and customer satisfaction, we have established ourselves as a trusted partner across multiple industries.</p>
+                    
+                    <div class="why-features">
+                        <div class="why-feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Certified Expertise</h4>
+                                <p>CIDB PE 4CE, 1GB, 1ME certified with licensed petroleum distribution</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Empowerment Partner</h4>
+                                <p>100% Black Woman Owned, Level 1 BEE Contributor</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Proven Track Record</h4>
+                                <p>Successfully delivered projects for Eskom, ArcelorMittal, and major hospitals</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="manare-about.html" class="btn btn-primary">About Our Company</a>
+                </div>
+
+                <div class="why-choose-stats">
+                    <div class="stat-highlight">
+                        <div class="stat-highlight-number">R25M+</div>
+                        <div class="stat-highlight-label">Combined Project Value</div>
+                    </div>
+                    <div class="stat-highlight">
+                        <div class="stat-highlight-number">18+</div>
+                        <div class="stat-highlight-label">Years Leadership Experience</div>
+                    </div>
+                    <div class="stat-highlight">
+                        <div class="stat-highlight-number">21+</div>
+                        <div class="stat-highlight-label">Years Construction Expertise</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section class="section clients-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Trusted By Industry Leaders</span>
+                <h2 class="section-title">Our Valued Clients</h2>
+            </div>
+            
+            <div class="clients-grid">
+                <div class="client-card scroll-reveal">Eskom</div>
+                <div class="client-card scroll-reveal">ArcelorMittal</div>
+                <div class="client-card scroll-reveal">Free State Department of Health</div>
+                <div class="client-card scroll-reveal">Bloemfontein National Hospital</div>
+                <div class="client-card scroll-reveal">Fezile Dabi District Hospital</div>
+                <div class="client-card scroll-reveal">Tutuka Power Station</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Build Something Exceptional?</h2>
+                <p class="cta-subtitle">Let's discuss how Manare5 can bring excellence to your next project</p>
+                <div class="cta-buttons">
+                    <a href="manare-contact.html" class="btn btn-light">Start a Conversation</a>
+                    <a href="manare-projects.html" class="btn btn-outline-light">View Our Projects</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="manare-1.png" alt="Manare5 Logo">
+                        <span>MANARE5</span>
+                    </div>
+                    <p class="footer-description">Leading provider of comprehensive solutions for civil construction, industrial equipment, petroleum products, and animal feed.</p>
+                    <div class="footer-certifications">
+                        <span class="cert-badge">CIDB 4CE PE</span>
+                        <span class="cert-badge">Level 1 BEE</span>
+                        <span class="cert-badge">100% BWO</span>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="manare-about.html">About Us</a></li>
+                        <li><a href="manare-services.html">Services</a></li>
+                        <li><a href="manare-team.html">Our Team</a></li>
+                        <li><a href="manare-projects.html">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="manare-services.html#construction">Civil Construction</a></li>
+                        <li><a href="manare-services.html#petroleum">Petroleum Products</a></li>
+                        <li><a href="manare-services.html#equipment">Industrial Equipment</a></li>
+                        <li><a href="manare-services.html#feed">Animal Feed</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Information</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <strong>Address:</strong><br>
+                            Plot 14 Antjie Krogh Street<br>
+                            Staalrus, Vanderbijlpark, 1900
+                        </li>
+                        <li><strong>Phone:</strong> 0000000000</li>
+                        <li><strong>Mobile:</strong> 0000000000</li>
+                        <li><strong>Email:</strong> demo@example.org</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Manare5 (Pty) Ltd. All rights reserved. | Company Registration: 2016/115182/07 | VAT: 4830272987</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FIXED PATHS: JS files in js folder -->
+    <script src="manare-main.js"></script>
+    <script src="manare-animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ligwa Advisory Services - Professional Forensic and Advisory Services">
+    <title>Fumi & Mixo | Consulting Services</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="fumi-style.css">
+    <link rel="stylesheet" href="fumi-animations.css">
+    <link rel="stylesheet" href="fumi-responsive.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+    
+    <!-- Loading Screen with Logo Animation -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="logo-animation">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="40" cy="40" r="35" stroke="#8B4513" stroke-width="2"/>
+                        <path d="M40 20 L40 60 M25 40 L55 40" stroke="#4A90A4" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h1 class="logo-text">Fumi & Mixo</h1>
+                <p class="logo-tagline">Consulting Services</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="fumi.html">
+                    <span class="nav-logo-text">Fumi & Mixo</span>
+                    <span class="nav-logo-subtitle">Consulting Services</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="fumi.html" class="nav-link active">Home</a>
+                <a href="fumi-about.html" class="nav-link">About Us</a>
+                <a href="fumi-services.html" class="nav-link">Services</a>
+                <a href="#team" class="nav-link">Our Team</a>
+                <a href="fumi-contact.html" class="nav-link nav-link-cta">Contact Us</a>
+            </div>
+            
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge fade-in-up">Professional Advisory Excellence</div>
+            <h1 class="hero-title fade-in-up">
+                Expert Forensic &<br>
+                <span class="highlight">Advisory Services</span>
+            </h1>
+            <p class="hero-subtitle fade-in-up">
+                Delivering comprehensive forensic investigations, dispute analysis, 
+                and strategic advisory solutions with precision and integrity.
+            </p>
+            <div class="hero-buttons fade-in-up">
+                <a href="fumi-services.html" class="btn btn-primary">Explore Services</a>
+                <a href="fumi-contact.html" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <span>Scroll to explore</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-badge">What We Offer</span>
+                <h2 class="section-title">Comprehensive Advisory Services</h2>
+                <p class="section-subtitle">
+                    Specialized expertise across multiple domains of forensic and advisory practice
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="12" width="32" height="28" rx="2" stroke="#8B4513" stroke-width="2"/>
+                            <path d="M16 8 L16 16 M24 8 L24 16 M32 8 L32 16" stroke="#4A90A4" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Forensic Advice & Support</h3>
+                    <p>Expert guidance through complex forensic investigations with meticulous attention to detail and evidence preservation.</p>
+                    <a href="fumi-services.html" class="service-link">Learn more →</a>
+                </div>
+                
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M24 8 L24 40 M12 24 L36 24" stroke="#8B4513" stroke-width="2"/>
+                            <circle cx="24" cy="24" r="16" stroke="#4A90A4" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Dispute Analysis & Litigation</h3>
+                    <p>Strategic support for dispute resolution with comprehensive analysis and expert testimony preparation.</p>
+                    <a href="fumi-services.html" class="service-link">Learn more →</a>
+                </div>
+                
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect x="10" y="10" width="28" height="28" rx="4" stroke="#8B4513" stroke-width="2"/>
+                            <path d="M18 24 L22 28 L30 20" stroke="#4A90A4" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Forensic Audit & Investigations</h3>
+                    <p>Thorough investigative audits uncovering irregularities and providing actionable insights for remediation.</p>
+                    <a href="fumi-services.html" class="service-link">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-section">
+        <div class="container">
+            <div class="why-choose-grid">
+                <div class="why-choose-content scroll-reveal">
+                    <span class="section-badge">Why Ligwa</span>
+                    <h2 class="section-title">Trusted Expertise, Proven Results</h2>
+                    <p class="why-choose-text">
+                        With years of specialized experience in forensic advisory, we deliver 
+                        solutions that are thorough, defensible, and strategically sound. Our 
+                        commitment to excellence ensures your matters are handled with the 
+                        highest level of professionalism.
+                    </p>
+                    
+                    <div class="why-choose-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Expert Team</h4>
+                                <p>Certified professionals with extensive field experience</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Proven Methodology</h4>
+                                <p>Rigorous processes ensuring accuracy and compliance</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Client-Focused</h4>
+                                <p>Tailored solutions aligned with your objectives</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="fumi-about.html" class="btn btn-primary">About Our Firm</a>
+                </div>
+                
+<div class="why-choose-visual scroll-reveal">
+    <div class="visual-card scroll-reveal">
+        <div class="stat-number">15+</div>
+        <div class="stat-label">Years Combined Experience</div>
+    </div>
+    <div class="visual-card scroll-reveal">
+        <div class="stat-number">200+</div>
+        <div class="stat-label">Successful Cases</div>
+    </div>
+    <div class="visual-card scroll-reveal">
+        <div class="stat-number">98%</div>
+        <div class="stat-label">Client Satisfaction</div>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2>Ready to Work With Us?</h2>
+                <p>Let's discuss how our forensic and advisory expertise can support your needs.</p>
+                <a href="fumi-contact.html" class="btn btn-light">Schedule a Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <h3>Fumi & Mixo</h3>
+                        <p>Consulting Services</p>
+                    </div>
+                    <p class="footer-description">
+                        Professional consulting services delivered with 
+                        expertise, integrity, and precision.
+                    </p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="fumi.html">Home</a></li>
+                        <li><a href="fumi-about.html">About Us</a></li>
+                        <li><a href="fumi-services.html">Services</a></li>
+                        <li><a href="fumi-contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="fumi-services.html">Forensic Advice</a></li>
+                        <li><a href="fumi-services.html">Dispute Analysis</a></li>
+                        <li><a href="fumi-services.html">Forensic Audits</a></li>
+                        <li><a href="fumi-services.html">Internal Audit</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>1st Flr, Regus - Johannesburg, Dainfern</li>
+                        <li>Maroun Square, Dainfern Square</li>
+                        <li>Dainfern, Johannesburg, 2191</li>
+                        <li>Phone: 0000000000</li>
+                        <li>demo@example.org</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Fumi Mixo Consulting Services. All rights reserved.</p>
+                <p>Professional Forensic & Advisory Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="fumi-main.js"></script>
+    <script src="fumi-animations.js"></script>
+</body>
+</html>

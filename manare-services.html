@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manare5 Services - Civil Construction, Petroleum Products, Industrial Equipment, and Animal Feed Supply in South Africa.">
+    <title>Our Services | Manare5</title>
+    <link rel="stylesheet" href="manare-styles.css">
+    <link rel="stylesheet" href="manare-animations.css">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="manare.html" class="nav-logo">
+                <img src="manare-1.png" alt="Manare5 Logo">
+                <span>MANARE5</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="manare.html" class="nav-link">Home</a></li>
+                <li><a href="manare-about.html" class="nav-link">About Us</a></li>
+                <li><a href="manare-services.html" class="nav-link active">Services</a></li>
+                <li><a href="manare-team.html" class="nav-link">Our Team</a></li>
+                <li><a href="manare-projects.html" class="nav-link">Projects</a></li>
+                <li><a href="manare-contact.html" class="nav-link nav-cta">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="page-tag">What We Offer</span>
+            <h1 class="page-title">Our <span class="gradient-text">Services</span></h1>
+            <p class="page-subtitle">Comprehensive solutions across multiple industries, delivered with excellence and integrity</p>
+        </div>
+    </section>
+
+    <!-- Construction Service -->
+    <section id="construction" class="section service-detail">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content scroll-reveal">
+                    <span class="service-badge">CIDB PE 4CE, 1GB, 1ME</span>
+                    <h2 class="service-detail-title">Civil Construction</h2>
+                    <p class="service-detail-intro">Our Civil Construction division offers comprehensive building and civil engineering services, utilizing cutting-edge technology and techniques to deliver exceptional results on time and within budget.</p>
+                    
+                    <h3>What We Offer:</h3>
+                    <ul class="service-list">
+                        <li><strong>General Building Contracting</strong> - New buildings, commercial and residential structures</li>
+                        <li><strong>Renovations & Extensions</strong> - Modernization and expansion of existing structures</li>
+                        <li><strong>Reinforced Concrete Construction</strong> - Specialized concrete works for durability</li>
+                        <li><strong>Civil Engineering Works</strong> - Infrastructure and site development</li>
+                        <li><strong>Construction Project Management</strong> - End-to-end project oversight</li>
+                        <li><strong>Building Maintenance Services</strong> - Ongoing facility care and upkeep</li>
+                    </ul>
+
+                    <div class="service-certifications">
+                        <div class="cert-item">
+                            <div class="cert-label">CIDB Registration:</div>
+                            <div class="cert-value">CRS 10095537</div>
+                        </div>
+                        <div class="cert-item">
+                            <div class="cert-label">Grading:</div>
+                            <div class="cert-value">4CE PE, 1GB, 1ME</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail-image scroll-reveal">
+                    <div class="image-placeholder">
+                        <svg width="100%" height="100%" viewBox="0 0 500 400">
+                            <rect width="500" height="400" fill="url(#constructionGrad)"/>
+                            <text x="250" y="200" font-size="20" fill="white" text-anchor="middle">Construction Image</text>
+                            <defs>
+                                <linearGradient id="constructionGrad">
+                                    <stop offset="0%" style="stop-color:#E5C96F"/>
+                                    <stop offset="100%" style="stop-color:#D4A574"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Petroleum Service -->
+    <section id="petroleum" class="section service-detail alt-bg">
+        <div class="container">
+            <div class="service-detail-grid reverse">
+                <div class="service-detail-image scroll-reveal">
+                    <div class="image-placeholder">
+                        <svg width="100%" height="100%" viewBox="0 0 500 400">
+                            <rect width="500" height="400" fill="url(#petroleumGrad)"/>
+                            <text x="250" y="200" font-size="20" fill="white" text-anchor="middle">Petroleum Image</text>
+                            <defs>
+                                <linearGradient id="petroleumGrad">
+                                    <stop offset="0%" style="stop-color:#D4A574"/>
+                                    <stop offset="100%" style="stop-color:#C9A961"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="service-detail-content scroll-reveal">
+                    <span class="service-badge">Licensed W/2023/0039</span>
+                    <h2 class="service-detail-title">Wholesale Petroleum Products</h2>
+                    <p class="service-detail-intro">Our Wholesale Petroleum Products division supplies high-quality fuels, lubricants, and other petroleum products, catering to diverse industrial, commercial, and agricultural needs.</p>
+                    
+                    <h3>Products We Supply:</h3>
+                    <ul class="service-list">
+                        <li><strong>Petrol</strong> - Premium and regular unleaded fuel</li>
+                        <li><strong>Diesel</strong> - Industrial and automotive diesel</li>
+                        <li><strong>Paraffin</strong> - Heating and lighting solutions</li>
+                        <li><strong>LPG (Liquid Petroleum Gas)</strong> - Clean energy solutions</li>
+                        <li><strong>Jet Fuel</strong> - Aviation fuel supply</li>
+                        <li><strong>Lubricants</strong> - High-performance oils and greases</li>
+                    </ul>
+
+                    <div class="service-certifications">
+                        <div class="cert-item">
+                            <div class="cert-label">License Number:</div>
+                            <div class="cert-value">W/2023/0039</div>
+                        </div>
+                        <div class="cert-item">
+                            <div class="cert-label">Distribution:</div>
+                            <div class="cert-value">Nationwide Wholesale</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Service -->
+    <section id="equipment" class="section service-detail">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content scroll-reveal">
+                    <span class="service-badge">Top Manufacturers</span>
+                    <h2 class="service-detail-title">Industrial & Mechanical Equipment</h2>
+                    <p class="service-detail-intro">Our Industrial and Mechanical Equipment Supply division provides top-notch equipment and tools from renowned manufacturers, ensuring optimal performance and efficiency for your operations.</p>
+                    
+                    <h3>Equipment Categories:</h3>
+                    <ul class="service-list">
+                        <li><strong>Electrical Switchgear</strong> - Power distribution and control systems</li>
+                        <li><strong>Transformers</strong> - Power transformation equipment</li>
+                        <li><strong>Electrical Components</strong> - Complete range of electrical parts</li>
+                        <li><strong>Electrical Consumables</strong> - Cables, wires, and accessories</li>
+                    </ul>
+
+                    <div class="service-features">
+                        <div class="feature-box">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Quality Assured</h4>
+                                <p>Products from trusted global manufacturers</p>
+                            </div>
+                        </div>
+                        <div class="feature-box">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Technical Support</h4>
+                                <p>Expert guidance and after-sales service</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail-image scroll-reveal">
+                    <div class="image-placeholder">
+                        <svg width="100%" height="100%" viewBox="0 0 500 400">
+                            <rect width="500" height="400" fill="url(#equipmentGrad)"/>
+                            <text x="250" y="200" font-size="20" fill="white" text-anchor="middle">Equipment Image</text>
+                            <defs>
+                                <linearGradient id="equipmentGrad">
+                                    <stop offset="0%" style="stop-color:#C9A961"/>
+                                    <stop offset="100%" style="stop-color:#B8860B"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animal Feed Service -->
+    <section id="feed" class="section service-detail alt-bg">
+        <div class="container">
+            <div class="service-detail-grid reverse">
+                <div class="service-detail-image scroll-reveal">
+                    <div class="image-placeholder">
+                        <svg width="100%" height="100%" viewBox="0 0 500 400">
+                            <rect width="500" height="400" fill="url(#feedGrad)"/>
+                            <text x="250" y="200" font-size="20" fill="white" text-anchor="middle">Animal Feed Image</text>
+                            <defs>
+                                <linearGradient id="feedGrad">
+                                    <stop offset="0%" style="stop-color:#B8860B"/>
+                                    <stop offset="100%" style="stop-color:#D4A574"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="service-detail-content scroll-reveal">
+                    <span class="service-badge">Premium Quality</span>
+                    <h2 class="service-detail-title">Animal Feed Supply</h2>
+                    <p class="service-detail-intro">Our Animal Feed division offers premium feed solutions for livestock and poultry, ensuring optimal nutrition, performance, and animal welfare.</p>
+                    
+                    <h3>Feed Solutions:</h3>
+                    <ul class="service-list">
+                        <li><strong>Livestock Feed</strong> - Cattle, sheep, and goat nutrition</li>
+                        <li><strong>Poultry Feed</strong> - Layers, broilers, and specialized feeds</li>
+                        <li><strong>Nutritional Supplements</strong> - Vitamins and minerals</li>
+                        <li><strong>Custom Formulations</strong> - Tailored to specific needs</li>
+                    </ul>
+
+                    <div class="service-features">
+                        <div class="feature-box">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Optimal Nutrition</h4>
+                                <p>Scientifically formulated for best results</p>
+                            </div>
+                        </div>
+                        <div class="feature-box">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Reliable Supply</h4>
+                                <p>Consistent delivery and stock availability</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2 class="cta-title">Need Our Services?</h2>
+                <p class="cta-subtitle">Get in touch with our team to discuss your project requirements</p>
+                <div class="cta-buttons">
+                    <a href="manare-contact.html" class="btn btn-light">Request a Quote</a>
+                    <a href="manare-projects.html" class="btn btn-outline-light">View Our Work</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="manare-1.png" alt="Manare5 Logo">
+                        <span>MANARE5</span>
+                    </div>
+                    <p class="footer-description">Leading provider of comprehensive solutions for civil construction, industrial equipment, petroleum products, and animal feed.</p>
+                    <div class="footer-certifications">
+                        <span class="cert-badge">CIDB 4CE PE</span>
+                        <span class="cert-badge">Level 1 BEE</span>
+                        <span class="cert-badge">100% BWO</span>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="manare-about.html">About Us</a></li>
+                        <li><a href="manare-services.html">Services</a></li>
+                        <li><a href="manare-team.html">Our Team</a></li>
+                        <li><a href="manare-projects.html">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#construction">Civil Construction</a></li>
+                        <li><a href="#petroleum">Petroleum Products</a></li>
+                        <li><a href="#equipment">Industrial Equipment</a></li>
+                        <li><a href="#feed">Animal Feed</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Information</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <strong>Address:</strong><br>
+                            Plot 14 Antjie Krogh Street<br>
+                            Staalrus, Vanderbijlpark, 1900
+                        </li>
+                        <li><strong>Phone:</strong> 0000000000</li>
+                        <li><strong>Mobile:</strong> 0000000000</li>
+                        <li><strong>Email:</strong> demo@example.org</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Manare5 (Pty) Ltd. All rights reserved. | Company Registration: 2016/115182/07 | VAT: 4830272987</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="manare-main.js"></script>
+    <script src="manare-animations.js"></script>
+</body>
+</html>

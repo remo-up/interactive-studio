@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Manare5 for construction, petroleum, and industrial solutions. Get in touch with our expert team.">
+    <title>Contact Us | Manare5</title>
+    <link rel="stylesheet" href="manare-styles.css">
+    <link rel="stylesheet" href="manare-animations.css">
+    <link rel="stylesheet" href="manare-contact.css">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="manare.html" class="nav-logo">
+                <img src="manare-1.png" alt="Manare5 Logo">
+                <span>MANARE5</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="manare.html" class="nav-link">Home</a></li>
+                <li><a href="manare-about.html" class="nav-link">About Us</a></li>
+                <li><a href="manare-services.html" class="nav-link">Services</a></li>
+                <li><a href="manare-team.html" class="nav-link">Our Team</a></li>
+                <li><a href="manare-projects.html" class="nav-link">Projects</a></li>
+                <li><a href="manare-contact.html" class="nav-link nav-cta active">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="page-tag">Get In Touch</span>
+            <h1 class="page-title">Contact <span class="gradient-text">Manare5</span></h1>
+            <p class="page-subtitle">Partner with us for your next project. Our expert team is ready to bring your vision to life.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper scroll-reveal">
+                    <h2 class="contact-title">Send Us a Message</h2>
+                    <p class="contact-description">Share your inquiry and we'll respond promptly to discuss how we can assist you.</p>
+                    
+                    <form class="contact-form" data-form="contact" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input 
+                                    type="text" 
+                                    id="fullName" 
+                                    name="fullName" 
+                                    required 
+                                    maxlength="100"
+                                    placeholder="John Doe"
+                                    autocomplete="name"
+                                >
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="company">Company / Organization</label>
+                                <input 
+                                    type="text" 
+                                    id="company" 
+                                    name="company" 
+                                    maxlength="150"
+                                    placeholder="Your Company Name"
+                                    autocomplete="organization"
+                                >
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    required 
+                                    maxlength="254"
+                                    placeholder="demo@example.org"
+                                    autocomplete="email"
+                                >
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone" 
+                                    required 
+                                    maxlength="20"
+                                    placeholder="0000000000"
+                                    autocomplete="tel"
+                                >
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service of Interest *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service...</option>
+                                <option value="construction">Civil Construction</option>
+                                <option value="petroleum">Petroleum Products</option>
+                                <option value="equipment">Industrial Equipment</option>
+                                <option value="feed">Animal Feed Supply</option>
+                                <option value="other">Other / General Inquiry</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                rows="6" 
+                                required 
+                                maxlength="2000"
+                                placeholder="Please describe your inquiry or project requirements..."
+                            ></textarea>
+                            <span class="char-count"><span id="charCount">0</span>/2000</span>
+                        </div>
+                        
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <label for="privacy">I agree to the privacy policy and consent to be contacted by Manare5 *</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Submit Inquiry
+                        </button>
+                        
+                        <p class="form-note">* Required fields. Your information is secure and will not be shared with third parties.</p>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-wrapper scroll-reveal">
+                    <div class="contact-info-card">
+                        <h3>Get In Touch</h3>
+                        <p>We're available to discuss your needs and provide expert guidance.</p>
+                        
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Physical Address</h4>
+                                    <p>Plot 14 Antjie Krogh Street<br>Staalrus, Vanderbijlpark<br>1900, South Africa</p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>Office: <a href="#" data-demo="true">0000000000</a><br>Mobile: <a href="#" data-demo="true">0000000000</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p><a href="#" data-demo="true">demo@example.org</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Business Hours</h4>
+                                    <p>Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday: By Appointment<br>Sunday: Closed</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <h3>Company Information</h3>
+                        <div class="company-details">
+                            <div class="detail-row">
+                                <span class="detail-label">Registration:</span>
+                                <span class="detail-value">2016/115182/07</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">VAT Number:</span>
+                                <span class="detail-value">4830272987</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">CIDB Grading:</span>
+                                <span class="detail-value">4CE PE, 1GB, 1ME</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">BEE Status:</span>
+                                <span class="detail-value">Level 1 Contributor</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Ownership:</span>
+                                <span class="detail-value">100% Black Woman Owned</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="manare-1.png" alt="Manare5 Logo">
+                        <span>MANARE5</span>
+                    </div>
+                    <p class="footer-description">Leading provider of comprehensive solutions for civil construction, industrial equipment, petroleum products, and animal feed.</p>
+                    <div class="footer-certifications">
+                        <span class="cert-badge">CIDB 4CE PE</span>
+                        <span class="cert-badge">Level 1 BEE</span>
+                        <span class="cert-badge">100% BWO</span>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="manare-about.html">About Us</a></li>
+                        <li><a href="manare-services.html">Services</a></li>
+                        <li><a href="manare-team.html">Our Team</a></li>
+                        <li><a href="manare-projects.html">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="manare-services.html#construction">Civil Construction</a></li>
+                        <li><a href="manare-services.html#petroleum">Petroleum Products</a></li>
+                        <li><a href="manare-services.html#equipment">Industrial Equipment</a></li>
+                        <li><a href="manare-services.html#feed">Animal Feed</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Information</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <strong>Address:</strong><br>
+                            Plot 14 Antjie Krogh Street<br>
+                            Staalrus, Vanderbijlpark, 1900
+                        </li>
+                        <li><strong>Phone:</strong> 0000000000</li>
+                        <li><strong>Mobile:</strong> 0000000000</li>
+                        <li><strong>Email:</strong> demo@example.org</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Manare5 (Pty) Ltd. All rights reserved. | Company Registration: 2016/115182/07 | VAT: 4830272987</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="manare-main.js"></script>
+    <script src="manare-animations.js"></script>
+    <script src="manare-contact.js"></script>
+</body>
+</html>

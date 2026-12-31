@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manare5 Projects Portfolio - Showcasing our completed construction projects for Eskom, ArcelorMittal, and major hospitals.">
+    <title>Our Projects | Manare5</title>
+    <link rel="stylesheet" href="manare-styles.css">
+    <link rel="stylesheet" href="manare-animations.css">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="manare.html" class="nav-logo">
+                <img src="manare-1.png" alt="Manare5 Logo">
+                <span>MANARE5</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="manare.html" class="nav-link">Home</a></li>
+                <li><a href="manare-about.html" class="nav-link">About Us</a></li>
+                <li><a href="manare-services.html" class="nav-link">Services</a></li>
+                <li><a href="manare-team.html" class="nav-link">Our Team</a></li>
+                <li><a href="manare-projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="manare-contact.html" class="nav-link nav-cta">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="page-tag">Our Work</span>
+            <h1 class="page-title">Project <span class="gradient-text">Portfolio</span></h1>
+            <p class="page-subtitle">A showcase of our completed projects and successful partnerships</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Stats -->
+    <section class="section portfolio-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card scroll-reveal">
+                    <div class="stat-number">R25M+</div>
+                    <div class="stat-label">Total Project Value</div>
+                </div>
+                <div class="stat-card scroll-reveal">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Major Projects Completed</div>
+                </div>
+                <div class="stat-card scroll-reveal">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="section projects-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">Construction Projects Completed</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <svg width="100%" height="100%" viewBox="0 0 500 350">
+                            <rect width="500" height="350" fill="url(#proj1)"/>
+                            <text x="250" y="180" font-size="18" fill="white" text-anchor="middle">Project Image</text>
+                            <defs>
+                                <linearGradient id="proj1">
+                                    <stop offset="0%" style="stop-color:#E5C96F"/>
+                                    <stop offset="100%" style="stop-color:#D4A574"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-date">November 2023</span>
+                            <span class="project-value">R2,200,000.00</span>
+                        </div>
+                        <h3 class="project-title">Tutuka Power Station</h3>
+                        <p class="project-description">Structural Concrete Repair at Tutuka Power Station - Comprehensive concrete restoration and reinforcement works for critical infrastructure.</p>
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="detail-label">Client:</span>
+                                <span class="detail-value">Eskom</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="detail-label">Scope:</span>
+                                <span class="detail-value">Structural Repairs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="detail-label">Status:</span>
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <svg width="100%" height="100%" viewBox="0 0 500 350">
+                            <rect width="500" height="350" fill="url(#proj2)"/>
+                            <text x="250" y="180" font-size="18" fill="white" text-anchor="middle">Project Image</text>
+                            <defs>
+                                <linearGradient id="proj2">
+                                    <stop offset="0%" style="stop-color:#D4A574"/>
+                                    <stop offset="100%" style="stop-color:#C9A961"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-date">March 2022</span>
+                            <span class="project-value">R2,607,760.06</span>
+                        </div>
+                        <h3 class="project-title">Bloemfontein National Hospital</h3>
+                        <p class="project-description">Comprehensive renovation including paintwork, ceiling installations, plastering, and plumbing systems upgrade for improved patient care facilities.</p>
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="detail-label">Client:</span>
+                                <span class="detail-value">Free State Dept of Health</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="detail-label">Scope:</span>
+                                <span class="detail-value">Renovations & Upgrades</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="detail-label">Status:</span>
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <svg width="100%" height="100%" viewBox="0 0 500 350">
+                            <rect width="500" height="350" fill="url(#proj3)"/>
+                            <text x="250" y="180" font-size="18" fill="white" text-anchor="middle">Project Image</text>
+                            <defs>
+                                <linearGradient id="proj3">
+                                    <stop offset="0%" style="stop-color:#C9A961"/>
+                                    <stop offset="100%" style="stop-color:#B8860B"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-date">November 2021</span>
+                            <span class="project-value">R2,401,021.09</span>
+                        </div>
+                        <h3 class="project-title">Fezile Dabi District Hospital</h3>
+                        <p class="project-description">Complete facility upgrade including paintwork, ceiling installations, plastering, and plumbing renovations to enhance hospital infrastructure.</p>
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="detail-label">Client:</span>
+                                <span class="detail-value">Free State Dept of Health</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="detail-label">Scope:</span>
+                                <span class="detail-value">Hospital Renovations</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="detail-label">Status:</span>
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <svg width="100%" height="100%" viewBox="0 0 500 350">
+                            <rect width="500" height="350" fill="url(#proj4)"/>
+                            <text x="250" y="180" font-size="18" fill="white" text-anchor="middle">Project Image</text>
+                            <defs>
+                                <linearGradient id="proj4">
+                                    <stop offset="0%" style="stop-color:#B8860B"/>
+                                    <stop offset="100%" style="stop-color:#E5C96F"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-date">May 2024</span>
+                            <span class="project-value">R20,700.00</span>
+                        </div>
+                        <h3 class="project-title">ArcelorMittal Vanderbijlpark Incubation Hub</h3>
+                        <p class="project-description">Foundation work including 25MPA concrete, ceiling repairs and painting, construction of 3 pillars, and installation of new lintels.</p>
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="detail-label">Client:</span>
+                                <span class="detail-value">ArcelorMittal</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="detail-label">Scope:</span>
+                                <span class="detail-value">Foundation & Structure</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="detail-label">Status:</span>
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Showcase -->
+    <section class="section clients-showcase">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">Trusted Partnerships</span>
+                <h2 class="section-title">Our Valued Clients</h2>
+                <p class="section-subtitle">Building lasting relationships with industry leaders</p>
+            </div>
+            
+            <div class="clients-grid">
+                <div class="client-card scroll-reveal">Eskom</div>
+                <div class="client-card scroll-reveal">ArcelorMittal</div>
+                <div class="client-card scroll-reveal">Free State Department of Health</div>
+                <div class="client-card scroll-reveal">Bloemfontein National Hospital</div>
+                <div class="client-card scroll-reveal">Fezile Dabi District Hospital</div>
+                <div class="client-card scroll-reveal">Tutuka Power Station</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <h2 class="cta-title">Ready to Start Your Next Project?</h2>
+                <p class="cta-subtitle">Let's discuss how we can deliver excellence for your project</p>
+                <div class="cta-buttons">
+                    <a href="manare-contact.html" class="btn btn-light">Get A Quote</a>
+                    <a href="manare-services.html" class="btn btn-outline-light">View Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="manare-1.png" alt="Manare5 Logo">
+                        <span>MANARE5</span>
+                    </div>
+                    <p class="footer-description">Leading provider of comprehensive solutions for civil construction, industrial equipment, petroleum products, and animal feed.</p>
+                    <div class="footer-certifications">
+                        <span class="cert-badge">CIDB 4CE PE</span>
+                        <span class="cert-badge">Level 1 BEE</span>
+                        <span class="cert-badge">100% BWO</span>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="manare-about.html">About Us</a></li>
+                        <li><a href="manare-services.html">Services</a></li>
+                        <li><a href="manare-team.html">Our Team</a></li>
+                        <li><a href="manare-projects.html">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="manare-services.html#construction">Civil Construction</a></li>
+                        <li><a href="manare-services.html#petroleum">Petroleum Products</a></li>
+                        <li><a href="manare-services.html#equipment">Industrial Equipment</a></li>
+                        <li><a href="manare-services.html#feed">Animal Feed</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Information</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <strong>Address:</strong><br>
+                            Plot 14 Antjie Krogh Street<br>
+                            Staalrus, Vanderbijlpark, 1900
+                        </li>
+                        <li><strong>Phone:</strong> 0000000000</li>
+                        <li><strong>Mobile:</strong> 0000000000</li>
+                        <li><strong>Email:</strong> demo@example.org</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Manare5 (Pty) Ltd. All rights reserved. | Company Registration: 2016/115182/07 | VAT: 4830272987</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="manare-main.js"></script>
+    <script src="manare-animations.js"></script>
+</body>
+</html>

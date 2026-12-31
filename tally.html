@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-ZA">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tally House Accountants · Durban</title>
+<meta name="description" content="Concept website by PLG Afrika. Tally House Accountants is a fictional accounting and bookkeeping firm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tally-site.css">
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#" aria-label="Tally House Accountants home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Tally House<small>Accountants</small></span></a>
+  <nav class="links" aria-label="Main">
+    <a href="#month">Your month</a>
+    <a href="#portal">Your portal</a>
+    <a href="#fees">Fees</a>
+    <a href="#switch">Switch to us</a>
+  </nav>
+  <a class="btn btn-green small" href="#switch">Talk to us</a>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-in">
+      <p class="eyebrow">Accountants for small businesses · Umhlanga, Durban</p>
+      <h1>Your books, done every month. <em>Before you have to ask.</em></h1>
+      <p class="lead">Bookkeeping, payroll, VAT and tax for owner-run businesses, at one fixed monthly fee. We send the reminders, chase the slips and handle SARS, so the end of the year is just another month.</p>
+      <div class="actions">
+        <a class="btn btn-green" href="#fees">See what it costs</a>
+        <a class="link" href="#month">How a month works <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="dial-card" aria-label="This month's deadlines">
+      <div class="dial-head"><small>This month with us</small><b id="dMonth">December</b></div>
+      <svg class="dial" id="dial" viewBox="0 0 300 300" aria-hidden="true"></svg>
+      <ol class="next" id="next"></ol>
+      <p class="d-note">A general guide for a business with a February year-end. SARS can move dates; we watch them for you.</p>
+    </div>
+  </div>
+  <ul class="wrap trust">
+    <li><b>340</b> businesses, every month</li>
+    <li><b>0</b> SARS penalties for our clients last year</li>
+    <li><b>Fixed fee</b> no surprise invoices</li>
+    <li><b>SAIPA</b> registered accountants</li>
+  </ul>
+</section>
+
+<!-- MONTH -->
+<section class="month" id="month">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">How a month works</p>
+      <h2>The same rhythm, <em>every single month.</em></h2>
+    </div>
+    <ol class="weeks">
+      <li><span class="days">Days 1 to 3</span><h3>We collect</h3><p>Your bank feed comes in by itself. Your portal reminds you about slips and invoices we still need.</p><p class="you"><b>You:</b> snap slips on your phone</p></li>
+      <li><span class="days">By the 7th</span><h3>Payroll taxes</h3><p>PAYE, UIF and SDL worked out, submitted on your EMP201 and the payment amount sent to you.</p><p class="you"><b>You:</b> approve and pay</p></li>
+      <li><span class="days">By the 15th</span><h3>Your numbers</h3><p>Last month closed off. A one-page report: what came in, what went out, and what’s owed to you.</p><p class="you"><b>You:</b> read one page</p></li>
+      <li><span class="days">By the 25th</span><h3>VAT and payslips</h3><p>VAT201 done in your VAT months. Payroll run and payslips sent to your staff before payday.</p><p class="you"><b>You:</b> nothing</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PORTAL -->
+<section class="portal" id="portal">
+  <div class="wrap p-grid">
+    <div>
+      <p class="eyebrow light">Your portal</p>
+      <h2>Everything we need from you, <em>on one page.</em></h2>
+      <p class="p-lead">No more long email threads asking for “that one slip from March”. Your portal shows what we have, what’s missing and when it’s due. Try it.</p>
+      <p class="built">In the live site each client signs in to their own portal, run by our team in <b>PLG Operate</b>.</p>
+    </div>
+    <div class="app" id="app">
+      <header class="app-top">
+        <div><small>Ndlovu Building Supplies (Pty) Ltd</small><b id="appMonth">Last month’s books</b></div>
+        <div class="ring" id="ring" style="--p:62"><span id="ringN">62%</span></div>
+      </header>
+      <ul class="tasks" id="tasks">
+        <li class="done" data-w="20"><span class="tk"></span><div><b>Bank statements</b><small>Came in by bank feed · 1 {C}</small></div></li>
+        <li class="done" data-w="20"><span class="tk"></span><div><b>Sales invoices</b><small>48 invoices from your system</small></div></li>
+        <li data-w="14"><span class="tk"></span><div><b>3 fuel slips missing</b><small>Card payments on 4, 11 and 19 {P}</small></div><button type="button" data-act="Upload">Upload</button></li>
+        <li data-w="12"><span class="tk"></span><div><b>Any payroll changes?</b><small>New staff, leave or overtime before the 20th</small></div><button type="button" data-act="No changes">No changes</button></li>
+        <li class="done" data-w="22"><span class="tk"></span><div><b>EMP201 for {P}</b><small>Submitted 6 {C} · R18,240 paid</small></div></li>
+        <li data-w="12"><span class="tk"></span><div><b>Approve your VAT201</b><small>R6,912 payable · due by the end of {C}</small></div><button type="button" data-act="Approve">Approve</button></li>
+      </ul>
+      <p class="app-msg" id="appMsg" aria-live="polite">Your accountant: <b>Priya Naidoo</b> · replies within one working day</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEES -->
+<section class="fees" id="fees">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Fees</p>
+      <h2>One fixed fee. <em>Every month.</em></h2>
+    </div>
+    <div class="f-grid">
+      <form class="f-ctl" onsubmit="return false">
+        <fieldset><legend>Yearly turnover</legend>
+          <div class="seg" id="turn">
+            <button type="button" aria-pressed="false" data-v="1650">Under R1m</button>
+            <button type="button" aria-pressed="true" data-v="2950">R1m to R5m</button>
+            <button type="button" aria-pressed="false" data-v="5400">R5m to R20m</button>
+          </div>
+        </fieldset>
+        <label><span>People on payroll <output id="staffOut">8</output></span><input type="range" id="staff" min="0" max="60" value="8"></label>
+        <div class="tog-row"><span>Registered for VAT</span><button type="button" class="tog" id="vat" role="switch" aria-checked="true" aria-label="Registered for VAT"></button></div>
+        <div class="tog-row"><span>A monthly meeting with your accountant</span><button type="button" class="tog" id="meet" role="switch" aria-checked="false" aria-label="Monthly meeting"></button></div>
+      </form>
+      <div class="f-out">
+        <small>Your monthly fee</small>
+        <p class="fee"><span id="fee">R4,310</span><i>/month</i></p>
+        <ul id="incl"></ul>
+        <a class="btn btn-green full" href="#switch">Start with this</a>
+        <p class="f-note">Includes your annual tax return. Annual financial statements are done once a year, from R4,500.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO -->
+<section class="who">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Who we work with</p>
+      <h2>Owners who’d rather be <em>running the business.</em></h2>
+    </div>
+    <div class="people">
+      <figure><img src="tally-3.jpg" alt="A furniture maker checking his laptop in his workshop" loading="lazy"><figcaption><b>Trades and workshops</b>Builders, joiners, electricians and engineers.</figcaption></figure>
+      <figure><img src="tally-1.jpg" alt="An online shop owner packing orders at her desk" loading="lazy"><figcaption><b>Online and retail</b>Shops with stock, card machines and couriers.</figcaption></figure>
+      <figure><img src="tally-2.jpg" alt="A consultant smiling at her laptop in a bright office" loading="lazy"><figcaption><b>Consultants and agencies</b>Service businesses with staff and projects.</figcaption></figure>
+    </div>
+    <blockquote class="quote">“I used to dread February. Now I don’t even notice it, because Tally House did it all along.”<cite>Sipho Ndlovu · Ndlovu Building Supplies, Pinetown</cite></blockquote>
+  </div>
+</section>
+
+<!-- VIDEO BAND -->
+<section class="band">
+  <video autoplay muted loop playsinline poster="tally-4.jpg"><source src="tally-1.mp4" type="video/mp4"></video>
+  <div class="band-in wrap"><p>No year-end panic.<br><em>Just twelve calm months.</em></p></div>
+</section>
+
+<!-- SWITCH -->
+<section class="switch" id="switch">
+  <div class="wrap s-grid">
+    <div>
+      <p class="eyebrow">Switch to us</p>
+      <h2>Switching is easier <em>than you think.</em></h2>
+      <ol class="s-steps">
+        <li><b>We talk for 20 minutes</b>about your business and agree a fixed fee.</li>
+        <li><b>We write to your old accountant</b>and collect your records and SARS details.</li>
+        <li><b>Your portal is ready</b>in about a week, with your first month already started.</li>
+      </ol>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label><span>Business name</span><input name="biz" autocomplete="organization" required></label>
+      <label><span>Type of business</span><select name="type"><option>Company (Pty) Ltd</option><option>Sole proprietor</option><option>Close corporation</option><option>Non-profit</option></select></label>
+      <div class="two">
+        <label><span>Your name</span><input name="name" autocomplete="name" required></label>
+        <label><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+      </div>
+      <label><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+      <button class="btn btn-green full" type="submit">Book a 20-minute call</button>
+      <p class="f-msg" id="fMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Tally House<small>Accountants</small></span></a>
+    <p>Bookkeeping, payroll and tax for small businesses in KwaZulu-Natal.</p>
+    <p class="foot-legal">Tally House Accountants is a fictional firm, and the clients, fees and figures above are examples. Deadlines shown are a general guide, not tax advice. This is a concept website designed and built by <a href="#" data-demo="true">PLG Afrika</a>.</p>
+  </div>
+</footer>
+
+
+
+<script src="tally-autoplay.js"></script>
+<script src="tally-site.js"></script>
+</body>
+</html>

@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en-ZA"><head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Accounting, tax and advisory support for South African businesses. Clear records, practical compliance support and a plan for growth."/>
+<meta property="og:title" content="Zenkosi Advisory | Accounting, Taxation &amp; Advisory"/>
+<meta property="og:description" content="Accounting, tax and advisory support for South African businesses. Clear records, practical compliance support and a plan for growth."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="zenkosi.html"/>
+<meta property="og:image" content="zenkosi-3.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Zenkosi Accounting Taxation Advisory logo"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="zenkosi-3.png"/>
+
+<link rel="icon" type="image/png" href="zenkosi-1.png"/>
+<link href="zenkosi-styles.css" rel="stylesheet"/>
+<title>Zenkosi Advisory | Accounting, Taxation &amp; Advisory</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&amp;family=Montserrat:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="zenkosi-tailwind-config.js"></script>
+
+</head>
+<body class="font-body-md text-body-md"><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- Site Header -->
+<header class="site-header top-0 sticky z-50">
+<nav class="flex justify-between items-center gap-md w-full px-gutter max-w-container-max mx-auto h-20" aria-label="Main navigation">
+<a href="zenkosi.html" class="logo-link flex items-center shrink-0" aria-label="Zenkosi Accounting Taxation Advisory home">
+<img src="zenkosi-2.png" alt="Zenkosi Accounting Taxation Advisory: Customised Customer Solutions" width="1000" height="219" class="h-11 min-[400px]:h-[54px] lg:h-12 xl:h-14 w-auto"/>
+</a>
+<div class="hidden lg:flex gap-md items-center">
+<a class="nav-link" href="zenkosi.html" aria-current="page">Home</a>
+<div class="nav-dropdown"><button class="nav-dropdown__btn" type="button" aria-expanded="false" aria-controls="services-menu" aria-haspopup="true">Services <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button></div>
+<a class="nav-link" href="zenkosi-engagements-fees.html">Engagements & Fees</a>
+<a class="nav-link" href="zenkosi-about.html">About Us</a>
+<a class="nav-link" href="zenkosi-3c-model.html">The 3C Framework</a>
+<a class="nav-link" href="zenkosi.html#faq">FAQs</a>
+</div>
+<div class="flex items-center gap-sm">
+<a href="zenkosi-contact.html" class="nav-cta hidden sm:inline-flex lg:hidden xl:inline-flex" aria-label="Let's talk: contact Zenkosi Advisory">Let's talk <span aria-hidden="true"><svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9L9 3M4 3h5v5"/></svg></span></a>
+<button id="mobile-menu-toggle" class="header-menu-btn lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" type="button">
+<span class="material-symbols-outlined" aria-hidden="true">menu</span>
+</button>
+</div>
+</nav>
+<div id="services-menu" class="mega-menu" aria-label="Services"><div class="max-w-container-max mx-auto px-gutter"><div class="mega-menu__grid"><div><div class="mega-group"><a class="mega-heading" href="zenkosi-services.html#bookkeeping-accounting">Bookkeeping &amp; accounting</a><div class="mega-links"><a href="zenkosi-services.html#bookkeeping-accounting">Transaction processing and bank reconciliations</a><a href="zenkosi-services.html#bookkeeping-accounting">Management accounts</a><a href="zenkosi-services.html#bookkeeping-accounting">Budgeting and forecasting</a></div></div><div class="mega-group"><a class="mega-heading" href="zenkosi-services.html#annual-financial-statements">Annual financial statements</a><div class="mega-links"><a href="zenkosi-services.html#annual-financial-statements">Year-end accounting and reconciliations</a><a href="zenkosi-services.html#annual-financial-statements">Annual financial statement preparation</a><a href="zenkosi-services.html#annual-financial-statements">Information for banks, funders and stakeholders</a></div></div></div><div><div class="mega-group"><a class="mega-heading" href="zenkosi-services.html#tax-compliance">Tax &amp; compliance</a><div class="mega-links"><a href="zenkosi-services.html#tax-compliance">Income tax and provisional tax returns</a><a href="zenkosi-services.html#tax-compliance">VAT returns and tax planning</a><a href="zenkosi-services.html#tax-compliance">SARS administration and compliance support</a><a href="zenkosi-services.html#tax-compliance">Public Benefit Organisation (PBO) registration</a></div></div><div class="mega-group"><a class="mega-heading" href="zenkosi-services.html#cipc-governance">CIPC &amp; governance</a><div class="mega-links"><a href="zenkosi-services.html#cipc-governance">Company registration and CIPC filing support</a><a href="zenkosi-services.html#cipc-governance">Beneficial ownership and annual return support</a><a href="zenkosi-services.html#cipc-governance">Internal controls and governance guidance</a><a href="zenkosi-services.html#cipc-governance">King V Compliance Advisory</a></div></div></div><div><div class="mega-group"><a class="mega-heading" href="zenkosi-services.html#payroll">Payroll &amp; payroll taxes</a><div class="mega-links"><a href="zenkosi-services.html#payroll">Payroll processing and payslips</a><a href="zenkosi-services.html#payroll">PAYE, UIF and SDL support</a><a href="zenkosi-services.html#payroll">Employer reconciliations</a></div></div><div class="mega-group"><a class="mega-heading" href="zenkosi-services.html#corporate-training">Corporate Training</a><div class="mega-links"><a href="zenkosi-services.html#corporate-training">AI Adoption in the workplace</a><a href="zenkosi-services.html#corporate-training">Microsoft Copilot</a><a href="zenkosi-services.html#corporate-training">Accounting and Taxation technical training</a></div></div></div><div><div class="mega-group"><a class="mega-heading" href="zenkosi-services.html#cashflow-growth-advisory">Cashflow &amp; growth advisory</a><div class="mega-links"><a href="zenkosi-services.html#cashflow-growth-advisory">3C diagnostic reporting and growth support</a><a href="zenkosi-services.html#cashflow-growth-advisory">Cashflow planning and financial forecasts</a><a href="zenkosi-services.html#cashflow-growth-advisory">Cost, pricing and performance analysis</a><a href="zenkosi-services.html#cashflow-growth-advisory">CSD Support</a></div></div><div class="mega-group"><p class="text-sm text-on-surface-variant" style="margin:0 0 .5rem">Not sure which service you need?</p><a class="btn-solid" href="zenkosi-contact.html?service=Not%20sure%20%E2%80%94%20let%27s%20discuss#enquiry">Tell us where you are stuck <span aria-hidden="true"><svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9L9 3M4 3h5v5"/></svg></span></a></div></div></div><div class="mega-footer"><span>Seven service areas, one accountable team.</span><a href="zenkosi-services.html">View all services <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></a></div></div></div>
+</header>
+<div id="mobile-menu-overlay" class="hidden fixed inset-0 bg-black/50 z-40 lg:hidden" aria-hidden="true"></div>
+<div id="mobile-menu" class="mobile-menu fixed top-0 right-0 h-full w-[min(340px,88vw)] z-50 shadow-2xl lg:hidden overflow-y-auto" role="dialog" aria-label="Mobile navigation">
+<div class="flex justify-between items-center p-gutter" style="border-bottom:1px solid rgba(231,207,155,.2)">
+<span class="font-headline-md text-headline-md font-bold" style="color:#e7cf9b">Menu</span>
+<button id="mobile-menu-close" class="header-menu-btn" aria-label="Close menu" type="button">
+<span class="material-symbols-outlined" aria-hidden="true">close</span>
+</button>
+</div>
+<nav class="p-gutter" aria-label="Mobile navigation">
+<a class="drawer-link" href="zenkosi.html" aria-current="page">Home</a>
+<button class="drawer-link flex justify-between items-center" type="button" data-accordion="drawer-services" aria-expanded="false">Services <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+<div id="drawer-services" class="drawer-sub" hidden>
+<a href="zenkosi-services.html">All services</a>
+<a href="zenkosi-services.html#bookkeeping-accounting">Bookkeeping &amp; accounting</a><a href="zenkosi-services.html#tax-compliance">Tax &amp; compliance</a><a href="zenkosi-services.html#payroll">Payroll &amp; payroll taxes</a><a href="zenkosi-services.html#annual-financial-statements">Annual financial statements</a><a href="zenkosi-services.html#cashflow-growth-advisory">Cashflow &amp; growth advisory</a><a href="zenkosi-services.html#cipc-governance">CIPC &amp; governance</a><a href="zenkosi-services.html#corporate-training">Corporate Training</a>
+</div>
+<a class="drawer-link" href="zenkosi-engagements-fees.html">Engagements &amp; Fees</a>
+<a class="drawer-link" href="zenkosi-about.html">About Us</a>
+<a class="drawer-link" href="zenkosi-3c-model.html">The 3C Framework</a>
+<a class="drawer-link" href="zenkosi.html#faq">FAQs</a>
+<a href="zenkosi-contact.html" class="block mt-md bg-[#C5A059] text-center px-md py-sm rounded-lg font-button text-button">Let's talk <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9L9 3M4 3h5v5"/></svg></a>
+</nav>
+</div>
+
+<main id="main">
+<!-- Hero -->
+<section class="hero-centered">
+<div class="hero-watermark" aria-hidden="true">
+<div class="gear-pair">
+<img class="gear gear-large" src="zenkosi-1.svg" alt="" width="410" height="410"/>
+<img class="gear gear-small" src="zenkosi-2.svg" alt="" width="265" height="265"/>
+</div>
+</div>
+<div class="hero-inner max-w-container-max mx-auto px-gutter py-xl md:py-32">
+<p class="eyebrow-light mb-md">Accounting. Taxation. Advisory.</p>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-white leading-tight max-w-4xl mx-auto mb-md">
+Our Customised Customer Solutions<br/><span class="text-[#e7cf9b]">help you build a business that runs like a well-oiled machine.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-white max-w-2xl mx-auto mb-sm">Accounting, tax and advisory support that connects your numbers, compliance and growth.</p>
+<p class="font-body-md text-body-md text-on-primary-container max-w-2xl mx-auto">From keeping your books in order to planning your next stage of growth, we bring practical support to the decisions that matter.</p>
+<div class="flex flex-wrap items-center justify-center gap-md pt-lg mobile-stack-actions">
+<a href="zenkosi-contact.html#enquiry" class="inline-block bg-[#C5A059] px-lg py-md rounded-lg font-button text-button hover:brightness-110 transition-all">Discuss your business <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9L9 3M4 3h5v5"/></svg></a>
+<a href="#services" class="inline-block border border-[#e7cf9b]/60 text-[#e7cf9b] px-lg py-md rounded-lg font-button text-button hover:bg-[#e7cf9b]/10 transition-all">Find the support you need <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 2v8M2.5 6.5L6 10l3.5-3.5"/></svg></a>
+</div>
+<p class="mt-lg font-label-md text-label-md text-on-primary-container flex items-center justify-center gap-xs"><span style="height:5px;width:5px;border-radius:50%;background:#C5A059;display:inline-block"></span> Founder-led. South African. Built around your business.</p>
+<button class="motion-toggle" type="button" aria-pressed="false">Pause motion</button>
+</div>
+</section>
+<div class="ribbon"><div class="max-w-container-max mx-auto px-gutter ribbon-inner"><span>Clarity in your numbers</span><i><span class="diamond" aria-hidden="true"></span></i><span>Confidence in your compliance</span><i><span class="diamond" aria-hidden="true"></span></i><span>Direction for your growth</span></div></div>
+
+<!-- Trust Intro -->
+<section class="py-xl bg-surface">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center max-w-3xl mx-auto mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-md">From reactive admin to structured business growth</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Many growing businesses do not fail because they lack potential. They struggle because their records, compliance, reporting, and financial systems are not ready for growth. Zenkosi helps business owners build stronger foundations for sound decision-making, funding readiness, tender opportunities, and long-term sustainability.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="p-lg bg-white rounded-[24px] shadow-sm border border-outline-variant/30 hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl mb-md" aria-hidden="true">payments</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-sm">Cashflow Clarity</h3>
+<p class="text-on-surface-variant">Understand how money moves through your business with detailed records, monthly visibility, and practical reporting support.</p>
+</div>
+<div class="p-lg bg-white rounded-[24px] shadow-sm border border-outline-variant/30 hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl mb-md" aria-hidden="true">rule</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-sm">Compliance Readiness</h3>
+<p class="text-on-surface-variant">Be prepared for SARS, statutory requirements, tenders, funding applications, and governance expectations.</p>
+</div>
+<div class="p-lg bg-white rounded-[24px] shadow-sm border border-outline-variant/30 hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl mb-md" aria-hidden="true">trending_up</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-sm">Competitive Growth</h3>
+<p class="text-on-surface-variant">Build a credible and structured business that is ready for opportunities, partnerships, and sustainable growth.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-xl bg-surface-container-low" style="scroll-margin-top:96px">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between md:items-end gap-md mb-lg">
+<div>
+<p class="eyebrow-dark">How we help</p>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-xs">Start with what your business needs.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-sm max-w-xl">You do not need to know the accounting terminology. Choose the challenge you want to solve, and we will help you take the next step.</p>
+</div>
+<a href="zenkosi-services.html" class="text-primary font-button border-b border-primary pb-xs hover:text-secondary hover:border-secondary transition-all w-fit">View all services</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-md">
+<a class="svc-mini" href="zenkosi-services.html#bookkeeping-accounting">
+<span class="num">01</span>
+<h3>Bookkeeping &amp; accounting</h3>
+<p>Know where your business stands, with organised records and reporting you can use.</p>
+<span class="svc-cta">Explore bookkeeping &amp; accounting <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></span>
+</a><a class="svc-mini" href="zenkosi-services.html#tax-compliance">
+<span class="num">02</span>
+<h3>Tax &amp; compliance</h3>
+<p>Understand what needs to be submitted, and get support with your tax obligations.</p>
+<span class="svc-cta">Explore tax &amp; compliance <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></span>
+</a><a class="svc-mini" href="zenkosi-services.html#payroll">
+<span class="num">03</span>
+<h3>Payroll &amp; payroll taxes</h3>
+<p>Bring structure to employee payments and the submissions that come with them.</p>
+<span class="svc-cta">Explore payroll &amp; payroll taxes <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></span>
+</a><a class="svc-mini" href="zenkosi-services.html#annual-financial-statements">
+<span class="num">04</span>
+<h3>Annual financial statements</h3>
+<p>Bring your year-end records together for reporting and stakeholder requirements.</p>
+<span class="svc-cta">Explore annual financial statements <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></span>
+</a><a class="svc-mini" href="zenkosi-services.html#cashflow-growth-advisory">
+<span class="num">05</span>
+<h3>Cashflow &amp; growth advisory</h3>
+<p>Turn your financial information into a practical plan for your next stage.</p>
+<span class="svc-cta">Explore cashflow &amp; growth advisory <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></span>
+</a><a class="svc-mini" href="zenkosi-services.html#cipc-governance">
+<span class="num">06</span>
+<h3>CIPC &amp; governance</h3>
+<p>Strengthen the administrative foundations and controls behind your business.</p>
+<span class="svc-cta">Explore cipc &amp; governance <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></span>
+</a><a class="svc-mini" href="zenkosi-services.html#corporate-training">
+<span class="num">07</span>
+<h3>Corporate Training</h3>
+<p>Equip your team with practical skills for the modern workplace.</p>
+<span class="svc-cta">Explore corporate training <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></span>
+</a><a class="svc-mini" href="zenkosi-contact.html#enquiry" style="background:#371933;border-color:#371933">
+<span class="num" style="color:#e7cf9b">+</span>
+<h3 style="color:#fff">Not sure what you need?</h3>
+<p style="color:#e1d5eb">Tell us where you are stuck, what is due, or what you want to build.</p>
+<span class="svc-cta" style="color:#e7cf9b">Let's talk <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- Works With Your Software -->
+<section class="py-xl bg-white">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-xl items-center">
+<div>
+<p class="eyebrow-dark">Software agnostic</p>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-xs mb-md">Whatever financial package you use, we can support you</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-md">Zenkosi Advisory works within the accounting software your business already runs. Where your team is struggling with a package, we step in to resolve the specific areas where you are stuck.</p>
+<ul class="space-y-sm">
+<li class="flex items-start gap-sm text-on-surface"><span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">check_circle</span><span>Set-up, clean-up and correction of your chart of accounts, bank feeds and reconciliations</span></li>
+<li class="flex items-start gap-sm text-on-surface"><span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">check_circle</span><span>Practical training for your team on the features your business actually uses</span></li>
+<li class="flex items-start gap-sm text-on-surface"><span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">check_circle</span><span>Reporting that turns the data in your package into decisions</span></li>
+</ul>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<div class="software-chip"><span class="material-symbols-outlined text-secondary" aria-hidden="true">cloud</span><span>Xero</span></div>
+<div class="software-chip"><span class="material-symbols-outlined text-secondary" aria-hidden="true">account_balance_wallet</span><span>Sage Pastel</span></div>
+<div class="software-chip"><span class="material-symbols-outlined text-secondary" aria-hidden="true">hub</span><span>SAP Business One</span></div>
+<div class="software-chip"><span class="material-symbols-outlined text-secondary" aria-hidden="true">more_horiz</span><span>And other packages</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 3C -->
+<section class="py-xl bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row items-center gap-xl">
+<div class="md:w-1/2 order-2 md:order-1">
+<div class="space-y-md">
+<div class="flex gap-md"><div class="w-1 bg-[#C5A059]"></div><div>
+<h3 class="font-headline-md text-headline-md text-primary mb-xs">Cashflow</h3>
+<p class="text-on-surface-variant">The lifeblood of any SMME. We implement proprietary tools to plan, track and manage liquidity cycles and effectively predict deviations.</p>
+</div></div>
+<div class="flex gap-md"><div class="w-1 bg-[#3B1E3B]"></div><div>
+<h3 class="font-headline-md text-headline-md text-primary mb-xs">Compliance</h3>
+<p class="text-on-surface-variant">Beyond ticking boxes. We build a culture of governance that adds intrinsic value to your business entity.</p>
+</div></div>
+<div class="flex gap-md"><div class="w-1 bg-secondary"></div><div>
+<h3 class="font-headline-md text-headline-md text-primary mb-xs">Competition</h3>
+<p class="text-on-surface-variant">Using financial intelligence to outperform competitors through optimised cost structures and investment timing.</p>
+</div></div>
+<div class="pt-md"><a href="zenkosi-3c-model.html" class="inline-block bg-[#C5A059] px-lg py-md rounded-lg font-button text-button hover:shadow-lg transition-all">Discover the 3C Framework</a></div>
+</div>
+</div>
+<div class="md:w-1/2 order-1 md:order-2 text-center md:text-left">
+<p class="eyebrow-dark">Our framework</p>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-xs mb-md">The 3C Framework: Cashflow, Compliance and Competition</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Our proprietary 3C Framework provides SMMEs with a practical structure for building financial discipline, meeting compliance requirements, and improving business readiness for growth opportunities.</p>
+<div class="relative inline-block mt-lg" aria-hidden="true">
+<div class="w-64 h-64 border-4 border-dashed border-[#C5A059]/40 rounded-full flex items-center justify-center animate-[spin_30s_linear_infinite]">
+<div class="w-48 h-48 border-4 border-[#3B1E3B]/10 rounded-full flex items-center justify-center">
+<div class="w-32 h-32 bg-primary rounded-full flex items-center justify-center shadow-2xl"><span class="text-white font-bold text-3xl">3C</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Engagements & fees teaser -->
+<section class="py-xl bg-white">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between md:items-end gap-md mb-lg">
+<div>
+<p class="eyebrow-dark">Engagements &amp; fees</p>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-xs">The right scope. A clear fee.</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Choose how you want to work with us. We review your requirements and agree the deliverables, responsibilities and fees before work begins.</p>
+</div>
+<div class="fee-grid"><article class="fee-card">
+<span class="tag">A specific requirement</span>
+<h3>Once-off support</h3>
+<p>For a defined task, a deadline or a backlog that needs attention.</p>
+
+<div class="price"><small>Starting from</small><strong>R650</strong></div>
+<a class="btn-outline" href="zenkosi-contact.html?service=Once-off%20support#enquiry">Request a once-off quote <span aria-hidden="true"><svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9L9 3M4 3h5v5"/></svg></span></a>
+</article><article class="fee-card featured">
+<span class="tag">Ongoing financial support</span>
+<h3>Monthly partnership</h3>
+<p>For business owners who want consistent records, reporting and support.</p>
+
+<div class="price"><small>Starting from</small><strong>R1750</strong></div>
+<a class="btn-solid" href="zenkosi-contact.html?service=Monthly%20partnership#enquiry">Discuss monthly support <span aria-hidden="true"><svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9L9 3M4 3h5v5"/></svg></span></a>
+</article><article class="fee-card">
+<span class="tag">A decision or growth plan</span>
+<h3>Strategic advisory</h3>
+<p>For businesses that need a clearer understanding of what to improve next.</p>
+
+<div class="price"><small>Starting from</small><strong>R1500</strong></div>
+<a class="btn-outline" href="zenkosi-contact.html?service=Strategic%20advisory#enquiry">Discuss an advisory brief <span aria-hidden="true"><svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9L9 3M4 3h5v5"/></svg></span></a>
+</article></div>
+<p class="mt-md"><a class="text-secondary font-semibold hover:underline" href="zenkosi-engagements-fees.html">See what each engagement includes <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></a></p>
+</div>
+</section>
+
+<!-- AI for Finance -->
+<section class="py-xl bg-primary relative overflow-hidden">
+<div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-secondary/20 blur-[120px]"></div>
+<div class="max-w-container-max mx-auto px-gutter relative z-10">
+<div class="max-w-3xl mb-xl">
+<p class="eyebrow-light">AI for finance</p>
+<h2 class="font-headline-lg text-headline-lg text-white mt-xs mb-md">Artificial intelligence, applied to your financial management</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container">We help SMMEs introduce AI-assisted tools into their finance function, with human oversight from our advisors at every step. The result is less manual capture, earlier warning of problems and faster, better-informed decisions.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<div class="ai-card"><span class="material-symbols-outlined text-[#C5A059] text-4xl mb-md" aria-hidden="true">receipt_long</span><h3 class="font-headline-md text-white mb-xs ai-title">Automated Capture</h3><p class="text-on-primary-container">Transactions are read, categorised and matched to your records with minimal manual input.</p></div>
+<div class="ai-card"><span class="material-symbols-outlined text-[#C5A059] text-4xl mb-md" aria-hidden="true">query_stats</span><h3 class="font-headline-md text-white mb-xs ai-title">Cashflow Forecasting</h3><p class="text-on-primary-container">Forward-looking projections of liquidity, built from your own trading patterns.</p></div>
+<div class="ai-card"><span class="material-symbols-outlined text-[#C5A059] text-4xl mb-md" aria-hidden="true">notification_important</span><h3 class="font-headline-md text-white mb-xs ai-title">Deviation Alerts</h3><p class="text-on-primary-container">Unusual movements and compliance risks are flagged early, before they become costly.</p></div>
+<div class="ai-card"><span class="material-symbols-outlined text-[#C5A059] text-4xl mb-md" aria-hidden="true">forum</span><h3 class="font-headline-md text-white mb-xs ai-title">Plain-Language Insight</h3><p class="text-on-primary-container">We explain what your numbers mean in everyday language, so you know exactly what to do next.</p></div>
+</div>
+<p class="mt-lg"><a class="text-[#e7cf9b] font-semibold hover:underline" href="zenkosi-services.html#corporate-training">Train your team on AI adoption and Microsoft Copilot <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></a></p>
+</div>
+</section>
+
+<!-- Founder -->
+<section class="py-xl bg-surface-bright">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-center">
+<div class="lg:col-span-4">
+<div class="relative max-w-sm mx-auto lg:max-w-none">
+<div class="aspect-[4/5] rounded-[32px] overflow-hidden shadow-xl">
+<img loading="lazy" alt="Phindile Xaba, founder of Zenkosi Advisory" class="w-full h-full object-cover object-top" src="zenkosi-1.jpg" width="932" height="1400"/>
+</div>
+<div class="absolute left-md right-md -bottom-base px-md py-sm rounded-xl shadow-lg" style="background:#371933;color:#fff">
+<p class="font-button text-button" style="letter-spacing:.06em">PHINDILE XABA</p>
+<p class="font-label-md text-label-md" style="color:#e6d9ef">Founder &amp; Managing Director</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-8">
+<p class="eyebrow-dark">Why Zenkosi Advisory</p>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-xs mb-md">Founder-led advisory that makes your business funding&#8209;ready and tender&#8209;ready</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-md">Most SMMEs are held back by one challenge: records, tax status and reporting that are not in the condition funders, banks and procurers require when the opportunity arrives. Zenkosi Advisory is built to remove that barrier, month after month.</p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-md">
+<div class="why-pillar"><span class="material-symbols-outlined text-secondary text-3xl" aria-hidden="true">construction</span><h3 class="font-headline-md text-primary">Proprietary Toolkit</h3><p class="text-on-surface-variant">Our proprietary toolkit and 3C Framework structure every engagement.</p></div>
+<div class="why-pillar"><span class="material-symbols-outlined text-secondary text-3xl" aria-hidden="true">auto_awesome</span><h3 class="font-headline-md text-primary">AI-Enabled Finance</h3><p class="text-on-surface-variant">AI-assisted tools bring speed and foresight to your numbers.</p></div>
+<div class="why-pillar"><span class="material-symbols-outlined text-secondary text-3xl" aria-hidden="true">verified</span><h3 class="font-headline-md text-primary">Readiness Focus</h3><p class="text-on-surface-variant">Compliance and reporting kept in a state ready for funders and tenders.</p></div>
+</div>
+<p class="mt-lg"><a class="text-secondary font-semibold hover:underline" href="zenkosi-about.html">Meet the person behind the practice <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6h8M6.5 2.5L10 6l-3.5 3.5"/></svg></a></p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="faq" class="py-xl bg-white" style="scroll-margin-top:96px">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<div class="lg:col-span-4">
+<p class="eyebrow-dark mb-md">A few useful answers</p>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-md">Before we talk.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Still have a question? <a class="text-secondary font-semibold hover:underline" href="zenkosi-contact.html#enquiry">Send us your enquiry</a> or <a class="text-secondary font-semibold hover:underline" href="#" data-demo="true" target="_blank" rel="noopener noreferrer">WhatsApp us</a>.</p>
+</div>
+<div class="lg:col-span-8">
+<details class="faq-item"><summary>Can you help if my bookkeeping is behind?</summary><p>Yes. We can review the period outstanding, the records available and the work needed. Catch-up work is scoped separately so you know what is included.</p></details><details class="faq-item"><summary>Do I need to change my accounting software?</summary><p>Tell us which system you use. We will review whether we can support your current setup and discuss any changes before recommending a move.</p></details><details class="faq-item"><summary>Can I request just one service?</summary><p>Yes. You can request a single tax return, financial statements, bookkeeping clean-up or a defined advisory engagement without taking a monthly package.</p></details><details class="faq-item"><summary>Can you help me prepare for funding or tenders?</summary><p>We can help organise financial records, reporting and relevant compliance information. Requirements depend on the funder or procurer; approval remains their decision.</p></details><details class="faq-item"><summary>Do you work with businesses outside your area?</summary><p>Yes. We work remotely with businesses across South Africa. Share your location and requirements when you enquire.</p></details><details class="faq-item"><summary>What do your engagements cost?</summary><p>Once-off support starts from R650, a monthly partnership from R1750 and strategic advisory from R1500. Your written quote confirms the inclusions, exclusions and applicable VAT before work begins.</p></details><details class="faq-item"><summary>Do you offer training for our team?</summary><p>Yes. Our Corporate Training covers AI adoption in the workplace, Microsoft Copilot, and accounting and taxation technical training.</p></details>
+</div>
+</div>
+</section>
+
+<section class="py-xl bg-primary-container relative">
+<div class="max-w-container-max mx-auto px-gutter text-center relative z-10">
+<h2 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-white mb-md">Ready to build a more structured and compliant business?</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container mb-lg max-w-2xl mx-auto">Speak to Zenkosi Advisory about accounting, tax, compliance, and business support tailored to your growth stage.</p>
+<a href="zenkosi-contact.html#enquiry" class="inline-block bg-[#C5A059] px-xl py-md rounded-lg font-button text-button text-lg hover:scale-105 transition-transform">Let's talk <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9L9 3M4 3h5v5"/></svg></a>
+</div>
+</section>
+</main>
+<!-- Site Footer -->
+<footer class="site-footer">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg px-gutter py-xl max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<a href="zenkosi.html" class="inline-block mb-md" aria-label="Zenkosi Accounting Taxation Advisory home">
+<img loading="lazy" src="zenkosi-2.png" alt="Zenkosi Accounting Taxation Advisory: Customised Customer Solutions" width="1000" height="219" class="w-full max-w-[300px] h-auto"/>
+</a>
+<p class="max-w-xs" style="font-size:.9rem">Customised Customer Solutions.<br/>Cashflow. Compliance. Competition.</p>
+<p class="mt-md"><a class="inline-flex items-center gap-xs" href="https://www.linkedin.com/company/zenkosi-accounting-taxation-advisory/" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">link</span> LinkedIn</a></p>
+</div>
+<div>
+<h5>Explore</h5>
+<ul>
+<li><a href="zenkosi.html">Home</a></li>
+<li><a href="zenkosi-services.html">Services</a></li>
+<li><a href="zenkosi-engagements-fees.html">Engagements &amp; Fees</a></li>
+<li><a href="zenkosi-about.html">About Us</a></li>
+<li><a href="zenkosi-3c-model.html">The 3C Framework</a></li>
+<li><a href="zenkosi.html#faq">FAQs</a></li>
+<li><a href="zenkosi-contact.html">Let's talk</a></li>
+</ul>
+</div>
+<div>
+<h5>Services</h5>
+<ul>
+<li><a href="zenkosi-services.html#bookkeeping-accounting">Bookkeeping &amp; accounting</a></li><li><a href="zenkosi-services.html#tax-compliance">Tax &amp; compliance</a></li><li><a href="zenkosi-services.html#payroll">Payroll &amp; payroll taxes</a></li><li><a href="zenkosi-services.html#annual-financial-statements">Annual financial statements</a></li><li><a href="zenkosi-services.html#cashflow-growth-advisory">Cashflow &amp; growth advisory</a></li><li><a href="zenkosi-services.html#cipc-governance">CIPC &amp; governance</a></li><li><a href="zenkosi-services.html#corporate-training">Corporate Training</a></li>
+</ul>
+</div>
+<div>
+<h5>Contact</h5>
+<ul>
+<li><a href="#" data-demo="true">demo@example.org</a></li>
+<li><a href="#" data-demo="true">0000000000</a></li>
+<li><a href="#" data-demo="true" target="_blank" rel="noopener noreferrer">WhatsApp us <svg class="ico-arrow" viewBox="0 0 12 12" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9L9 3M4 3h5v5"/></svg></a></li>
+<li>Supporting businesses across South Africa</li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="max-w-container-max mx-auto px-gutter py-md flex flex-col sm:flex-row justify-between items-center gap-sm">
+<span>© 2026 Zenkosi Accounting, Taxation and Advisory. All rights reserved.</span>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="hover:underline" href="zenkosi-privacy.html">Privacy Policy</a>
+<a class="hover:underline" href="zenkosi-terms.html">Terms of Use</a>
+<a class="plg-credit" data-plg-credit href="https://github.com/remo-up/interactive-studio" target="_blank" rel="noopener">Made by <span>PLG AFRIKA</span></a>
+</div>
+</div>
+</div>
+</footer>
+
+<script src="zenkosi-main.js"></script>
+</body></html>

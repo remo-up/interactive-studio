@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-ZA">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nyamane Tyres · Tyres and workshop in Zamdela, Sasolburg</title>
+<meta name="description" content="Website concept by PLG Afrika for Nyamane Tyres.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="nyamane-site.css">
+</head>
+<body data-wa="0000000000"><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+
+<header class="nav" id="nav">
+  <a class="brand" href="nyamane-tyres.html" aria-label="Nyamane Tyres"><img class="brand-logo" src="nyamane-5.png" alt="Nyamane Tyres"></a>
+  <div class="group-switch" role="navigation" aria-label="Nyamane group">
+    <a href="nyamane.html">Motors</a><a class="on" href="nyamane-tyres.html" aria-current="page">Tyres</a><a href="nyamane-protect.html">Protect</a>
+  </div>
+  <nav class="links" aria-label="Main">
+    <a href="#size">Tyre size</a><a href="#estimate">Workshop estimate</a><a href="#visit">Visit</a><a href="#faq">Questions</a>
+  </nav>
+  <a class="btn btn-copper sm" href="#" data-demo="true" target="_blank" rel="noopener">WhatsApp Tyres</a>
+</header>
+
+<main>
+<section class="dhero">
+  <div class="wrap dhero-grid">
+    <div>
+      <img class="dlogo" src="nyamane-6.png" alt="Nyamane Tyres">
+      <p class="eyebrow">Nyamane Tyres · Zamdela, Sasolburg</p>
+      <h1>Tyres &amp; workshop.<br><span>Care for every kilometre.</span></h1>
+      <p class="lead">New and second-hand tyres, fitting and balancing, brakes, suspension and minor services. Build your estimate here and send it to us on WhatsApp.</p>
+      <div class="actions">
+        <a class="btn btn-copper" href="#estimate">Build my estimate</a>
+        <a class="btn btn-line" href="#size">Find my tyre size</a>
+      </div>
+      <div class="chips-row">
+        <span><b>Mon–Fri</b> 08:00–17:00</span><span><b>Sat</b> 08:00–12:00</span><span>3255 Taylorpark, Zamdela</span>
+      </div>
+    </div>
+    <div class="dmedia">
+      <video autoplay muted loop playsinline poster="nyamane-6.jpg"><source src="nyamane-2.mp4" type="video/mp4"></video>
+      <div class="float"><div><b>R150</b>Fitting and balancing</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="deal">
+  <div class="wrap">
+    <p>Buy two second-hand tyres: get a discount, plus free fitting and balancing.<small>Second-hand tyres only. Stock changes, so ask the team what fits your car today.</small></p>
+    <a class="btn" href="#" data-demo="true" target="_blank" rel="noopener">Ask about the deal</a>
+  </div>
+</section>
+
+<!-- TYRE SIZE DECODER -->
+<section class="sec dark" id="size">
+  <div class="wrap decoder">
+    <div>
+      <p class="eyebrow">Know your size</p>
+      <h2>Read your tyre<br><span>in five seconds.</span></h2>
+      <p class="lead">Look on the side of your tyre for numbers like 205/65R16 and type them in. We’ll tell you what they mean, and add them to your request.</p>
+      <div class="size-in"><input id="tsize" value="205/65R16" maxlength="10" aria-label="Tyre size, for example 205/65R16" autocomplete="off" spellcheck="false"></div>
+      <dl class="size-out">
+        <div data-k="w"><dt>Width</dt><dd id="oW">205 mm</dd></div>
+        <div data-k="p"><dt>Sidewall</dt><dd id="oP">133 mm</dd></div>
+        <div data-k="r"><dt>Rim</dt><dd id="oR">16 inch</dd></div>
+      </dl>
+      <p class="size-note" id="sNote"></p>
+    </div>
+    <svg class="tyre-svg" viewBox="0 0 600 600" aria-hidden="true">
+      <defs><path id="arcT" d="M 120 300 A 180 180 0 0 1 480 300"/></defs>
+      <circle cx="300" cy="300" r="280" fill="#2a2622"/>
+      <circle cx="300" cy="300" r="280" fill="none" stroke="#3a342e" stroke-width="40" stroke-dasharray="6 14"/>
+      <circle class="seg" data-k="p" cx="300" cy="300" r="230" fill="#352f29"/>
+      <circle class="seg" data-k="r" cx="300" cy="300" r="140" fill="#4a423a"/>
+      <circle cx="300" cy="300" r="120" fill="#1d1a17"/>
+      <g fill="#6a6157">
+        <circle cx="300" cy="235" r="14"/><circle cx="362" cy="280" r="14"/><circle cx="338" cy="352" r="14"/><circle cx="262" cy="352" r="14"/><circle cx="238" cy="280" r="14"/>
+      </g>
+      <circle cx="300" cy="300" r="34" fill="#9c4a1f"/>
+      <text><textPath href="#arcT" startOffset="50%" text-anchor="middle" id="arcLabel">205/65R16</textPath></text>
+      <rect class="seg" data-k="w" x="285" y="10" width="30" height="44" rx="6" fill="#4a423a"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ESTIMATE -->
+<section class="sec" id="estimate">
+  <div class="wrap">
+    <div class="head">
+      <h2>Build your<br><span>workshop estimate.</span></h2>
+      <p>Pick only what you need and see the labour estimate as you go. Then send it to the team on WhatsApp to confirm.</p>
+    </div>
+    <div class="builder">
+      <div id="groups"></div>
+      <aside class="summary" aria-live="polite">
+        <h3>Your estimate</h3>
+        <ul class="sum-list" id="sumList"></ul>
+        <div class="sum-total"><span id="sumLabel">Labour estimate</span><b id="sumTotal">R0</b></div>
+        <small>Labour estimate only. Tyres, parts and extras are confirmed by the team. Items marked “from” or “quote” need an inspection. No booking or payment is made here.</small>
+        <a class="btn btn-copper" id="sendEst" href="#" target="_blank" rel="noopener" aria-disabled="true">Send on WhatsApp</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="sec alt" id="visit">
+  <div class="wrap">
+    <div class="head"><h2>Find us in<br><span>Zamdela, Sasolburg.</span></h2><p>Walk-ins depend on the day’s queue, so send a WhatsApp to plan your slot.</p></div>
+    <div class="visit">
+      <div class="vcard">
+        <h3>Nyamane Tyres</h3>
+        <p>3255 Taylorpark, Zamdela, Sasolburg 1949<br>Same premises as Pitseng Three Foot</p>
+        <p>Mon–Fri 08:00–17:00 · Sat 08:00–12:00 · Sun closed</p>
+        <div class="actions">
+          <a class="btn btn-copper" href="#" data-demo="true" target="_blank" rel="noopener">WhatsApp 0000000000</a>
+          <a class="btn btn-line" href="#" data-demo="true">Call 0000000000</a>
+        </div>
+      </div>
+      <div class="vcard">
+        <h3>Directions</h3>
+        <p>Open the address in your maps app and we’ll see you there.</p>
+        <div class="actions">
+          <a class="btn btn-dark" href="#" data-demo="true" target="_blank" rel="noopener">Google Maps</a>
+          <a class="btn btn-line" href="#?q=3255%20Taylorpark%2C%20Zamdela%2C%20Sasolburg%201949" target="_blank" rel="noopener">Apple Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <h2 style="margin-bottom:30px">A few practical<br><span>answers.</span></h2>
+    <div class="faq">
+      <details><summary>What should I check on a second-hand tyre?</summary><p>Ask the team to inspect tread, condition, size and suitability for your vehicle before fitting.</p></details>
+      <details><summary>How long does fitment take?</summary><p>Timing depends on the work and the queue. Contact the team to plan your slot.</p></details>
+      <details><summary>Can I walk in or should I book?</summary><p>Contact the team about walk-ins, or send your estimate on WhatsApp and we’ll give you a time.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><div class="foot-logos"><img src="nyamane-2.png" alt="Nyamane Motors"><img src="nyamane-6.png" alt="Nyamane Tyres"><img src="nyamane-4.png" alt="Nyamane Protect"></div><p>The Nyamane group: Motors, Tyres and Protect.</p></div>
+    <div><h4>Tyres</h4><p>3255 Taylorpark, Zamdela<br>Sasolburg 1949</p></div>
+    <div><h4>Group</h4><p><a href="nyamane.html">Nyamane Motors</a><br><a href="nyamane-protect.html">Nyamane Protect</a></p></div>
+  </div>
+  <p class="wrap foot-legal">© 2026 Nyamane Motors. Website concept by <a href="#" data-demo="true">PLG Afrika</a>.</p>
+</footer>
+
+
+
+<script src="nyamane-autoplay.js"></script>
+<script src="nyamane-division.js"></script>
+</body>
+</html>
