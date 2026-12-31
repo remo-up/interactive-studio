@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Portfolio | Phage's Enterprise</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  
+  
+  
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#C4856D",  // Terracotta (consistent)
+            "background-light": "#f8f6f6",
+            "background-dark": "#221610",
+            "forest": "#2D3E33",
+          },
+          fontFamily: {
+            "display": ["Public Sans", "sans-serif"],
+            "serif": ["Playfair Display", "serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    body { font-family: 'Public Sans', sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+  </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<style id="pe-global">
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;padding:0;
+  font-family:'Inter',system-ui,sans-serif;
+  background:#f4f1ea;
+  color:#2d3a28;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,h5,.serif,.font-serif,.font-heading,.heading-serif{
+  font-family:'Playfair Display',serif;
+}
+/* cards that appear white in Tailwind get the cream bg */
+.bg-white, [class*="bg-white"]{background:#f4f1ea !important;}
+.bg-background-light,.bg-slate-100,.bg-f8f6f6,.bg-off-white\/50{background:#f4f1ea !important;}
+@media(prefers-color-scheme:dark){
+  body{background:#f4f1ea!important;color:#2d3a28!important;}
+  .dark\:bg-slate-900,.dark\:bg-background-dark,.dark\:text-slate-100{
+    background:#f4f1ea!important;color:#2d3a28!important;
+  }
+}
+.pe-nav-link{
+  color:rgba(45,40,40,.52);text-decoration:none;
+  font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;
+  transition:color .18s;
+}
+.pe-nav-link:hover,.pe-nav-link.active{color:#C4856D;}
+.pe-cta{
+  background:#2d3a28;color:#f4f1ea;
+  padding:11px 26px;font-size:11px;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;
+  text-decoration:none;transition:opacity .2s;
+}
+.pe-cta:hover{opacity:.86;}
+[data-fade]{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
+[data-fade].visible{opacity:1;transform:none;}
+</style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300"><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+<!-- PE-NAV-START -->
+<header style="position:fixed;inset:0 0 auto;z-index:300;display:flex;align-items:center;
+  justify-content:space-between;padding:16px 48px;
+  background:rgba(244,241,234,.97);backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(45,40,40,.08);">
+  <a href="phages.html" id="pe-logo" style="display:flex;align-items:center;gap:10px;text-decoration:none;outline:none;">
+    <svg width="22" height="22" viewBox="0 0 48 48" fill="#2d3a28" xmlns="http://www.w3.org/2000/svg">
+      <path d="M8.578 8.578C5.528 11.628 3.451 15.515 2.61 19.745c-.842 4.23-.41 8.616 1.24 12.601 1.651 3.985 4.447 7.392 8.033 9.788C15.47 44.53 19.687 45.81 24 45.81s8.53-1.28 12.117-3.676c3.586-2.396 6.382-5.803 8.032-9.788 1.651-3.985 2.083-8.37 1.241-12.601-.842-4.23-2.919-8.117-5.969-11.167L24 24 8.578 8.578Z"/>
+    </svg>
+    <span id="pe-logo-text" style="font-family:'Playfair Display',serif;font-size:15px;
+      letter-spacing:.12em;font-weight:500;text-transform:uppercase;color:#2d3a28;"></span>
+  </a>
+  <nav style="display:flex;gap:28px;"><a class="pe-nav-link" href="phages.html">Home</a><a class="pe-nav-link" href="phages-about.html">About</a><a class="pe-nav-link" href="phages-services.html">Services</a><a class="pe-nav-link" href="phages-program.html">100 Client Program</a><a class="pe-nav-link active" href="phages-portfolio.html">Portfolio</a><a class="pe-nav-link" href="phages-contact.html">Contact</a></nav>
+  <a href="phages-program.html" class="pe-cta">Apply Now</a>
+</header>
+<div style="height:76px;"></div>
+<!-- PE-NAV-END -->
+<script>
+(()=>{
+  const el=document.getElementById('pe-logo-text');
+  if(!el)return;
+  const full="Phage's Enterprise";
+  // unique staggered reveal: letters appear in a scrambled order then settle
+  const order=[...Array(full.length).keys()].sort(()=>Math.random()-.5);
+  const revealed=Array(full.length).fill(' ');
+  let i=0;
+  const tick=setInterval(()=>{
+    if(i>=order.length){clearInterval(tick);el.textContent=full;return;}
+    revealed[order[i]]=full[order[i]];
+    el.textContent=revealed.join('');
+    i++;
+  },38);
+})();
+</script>
+  <!-- Fixed Navbar -->
+  
+
+  <main class="pt-20">
+    <!-- Hero Section -->
+    <section class="relative py-24 px-6 overflow-hidden">
+      <div class="absolute inset-0 z-0 opacity-10 dark:opacity-20 pointer-events-none">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-primary rounded-full blur-[120px]"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-forest rounded-full blur-[120px]"></div>
+      </div>
+      <div class="max-w-4xl mx-auto text-center relative z-10">
+        <span class="inline-block py-1 px-3 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest mb-6">Our Portfolio</span>
+        <h1 class="text-5xl md:text-7xl font-black text-forest dark:text-white mb-6 leading-tight">Our Work</h1>
+        <p class="text-xl md:text-2xl text-slate-600 dark:text-slate-400 font-display italic">
+          "Every project is a chapter in a bigger story."
+        </p>
+      </div>
+    </section>
+
+    <!-- Progress Section -->
+    <section class="max-w-7xl mx-auto px-6 mb-20">
+      <div class="bg-forest dark:bg-slate-900 rounded-3xl p-8 md:p-12 text-white shadow-2xl relative overflow-hidden group">
+        <div class="absolute top-0 right-0 p-8 opacity-10">
+          <span class="material-symbols-outlined text-9xl">analytics</span>
+        </div>
+        <div class="relative z-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+            <div>
+              <h3 class="text-3xl font-bold mb-2">100 Client Program Progress</h3>
+              <p class="text-primary font-medium">Client 2 of 100 — 2 businesses served · 3 products built</p>
+            </div>
+            <div class="text-right">
+              <span class="text-5xl font-black text-primary">2%</span>
+            </div>
+          </div>
+          <div class="w-full h-4 bg-white/10 rounded-full overflow-hidden">
+            <div class="h-full bg-primary w-[2%] rounded-full shadow-[0_0_15px_rgba(196,133,109,0.5)]"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Grid Case Studies -->
+    <section class="max-w-7xl mx-auto px-6 pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Case Study 1: Little Swift -->
+        <div class="lg:col-span-8 bg-white dark:bg-slate-800 rounded-3xl border border-slate-200 dark:border-slate-700 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col">
+          <div class="h-72 w-full bg-slate-100 dark:bg-slate-700 relative">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+            <div class="absolute bottom-6 left-8 text-white">
+              <span class="bg-primary px-3 py-1 rounded text-xs font-bold uppercase mb-2 inline-block">Featured Project</span>
+              <h3 class="text-4xl font-bold">Little Swift Investments</h3>
+            </div>
+            <div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBnlObph54afvSzi_dEMIq5UKSgj7I1DuhVnqVFAecbKEPTG3UESoNPY7YApyC5Pry0ya3cDSXfZrSXInDI9p6WwQo0cP-bspbYcVlhs_2NlZqfs907CABzodcwQkRfkQVznoMcOSxJJE3lv3Ch_x46Xkbyxbk-XaCyRpqNiUY-TsU7cg7GZ4Ie7JU2QvcgRpvnRj7bjYXwtfbf7kuLibGN-uJbnGQt_F2uAnoaeZpHEUkLaBEROcHe1HDaptR7EYVdsEc53Ppuysu_');"></div>
+          </div>
+
+          <div class="p-8 md:p-12 flex-1">
+            <div class="grid md:grid-cols-3 gap-8 mb-10">
+              <div>
+                <h4 class="text-xs font-bold text-primary uppercase tracking-wider mb-2">Industry</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">Procurement · Trade Marketing · Labour Solutions</p>
+              </div>
+              <div>
+                <h4 class="text-xs font-bold text-primary uppercase tracking-wider mb-2">Products</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">Landing Page + WorkflowConnect System</p>
+              </div>
+              <div>
+                <h4 class="text-xs font-bold text-primary uppercase tracking-wider mb-2">Legacy</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400">20-Year Operational History</p>
+              </div>
+            </div>
+
+            <div class="space-y-8">
+              <div>
+                <h4 class="text-xl font-bold text-forest dark:text-white mb-3">The Problem</h4>
+                <p class="text-slate-600 dark:text-slate-300 leading-relaxed">Despite two decades of success in large-scale labor and procurement, Little Swift lacked a unified digital backbone. Operations were fragmented across legacy tools, hindering their ability to scale their sophisticated trade marketing workflows.</p>
+              </div>
+
+              <div>
+                <h4 class="text-xl font-bold text-forest dark:text-white mb-3">What We Built</h4>
+                <p class="text-slate-600 dark:text-slate-300 leading-relaxed">We developed the <strong>WorkflowConnect System</strong>—a custom-engineered platform designed to bridge the gap between back-office management and field operations. Paired with a professional digital identity via a high-conversion landing page.</p>
+              </div>
+
+              <div class="bg-background-light dark:bg-slate-900/50 p-6 rounded-2xl border-l-4 border-primary">
+                <h4 class="text-lg font-bold text-forest dark:text-white mb-2">The Outcome</h4>
+                <p class="text-slate-600 dark:text-slate-300 italic">"Little Swift Investments now has a digital presence that matches their institutional credibility, and an internal operations system that mirrors how real enterprise teams work. A 20-year legacy is now backed by a modern digital foundation."</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case Study 2: TOM -->
+        <div class="lg:col-span-4 bg-forest text-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col">
+          <div class="h-64 bg-primary/20 relative group">
+            <div class="absolute inset-0 bg-cover bg-center mix-blend-overlay opacity-60" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC2Na96XEO2HPod6Kw_7LszPCXYMV0i_eyrv7BVPXn2oDb9i9gp3idevtMbGqUCUJiTPcjUOjvOMjcqkEdSb78G-0BN3b-f5khpYRyUAbbIXU2ywLb8jl66UXmsv6vMI_DKKEUEYSuh8nzfRovPf-z5H6GqwQ_u0YfEwVtFWMakw65KJrxmu6EO7dgHH70VEGehr0Dqjho1m6hhJVhfj_YfXD-3EwTwXWSxY4ILqGQrdjh-e2AWpsMT72R0yknuDnqKLSz_46g_h2Bg');"></div>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <h3 class="text-5xl font-black tracking-tighter opacity-20">TOM</h3>
+            </div>
+          </div>
+
+          <div class="p-8 flex-1 flex flex-col">
+            <span class="text-primary text-xs font-bold uppercase tracking-widest mb-2">Community &amp; Membership</span>
+            <h3 class="text-3xl font-bold mb-6">Tavern Owner Membership</h3>
+
+            <div class="space-y-6 flex-1">
+              <div>
+                <h4 class="text-primary font-bold text-sm mb-2">Problem</h4>
+                <p class="text-sm text-slate-300 leading-relaxed">A fragmented industry of independent tavern owners lacked a collective voice and a digital platform to share resources, resulting in limited bargaining power and industry visibility.</p>
+              </div>
+              <div>
+                <h4 class="text-primary font-bold text-sm mb-2">What We Built</h4>
+                <p class="text-sm text-slate-300 leading-relaxed">A strategic landing page and membership hub designed to centralize industry transformation efforts and unify owners under a single digital banner.</p>
+              </div>
+              <div class="pt-4 border-t border-white/10">
+                <h4 class="text-primary font-bold text-sm mb-2">Outcome</h4>
+                <p class="text-sm text-slate-300">Successfully launched the foundation for a growing collective of business owners, providing the first digital touchpoint for industry-wide transformation.</p>
+              </div>
+            </div>
+
+            <a href="phages-program.html" class="mt-8 w-full py-3 rounded-xl border border-white/20 hover:bg-white/10 transition-colors text-sm font-bold text-center">
+              View Project Details
+            </a>
+          </div>
+        </div>
+
+        <!-- Empty States / Coming Soon -->
+        <div class="lg:col-span-4 bg-slate-100 dark:bg-slate-800/50 rounded-3xl p-8 border border-dashed border-slate-300 dark:border-slate-700 flex flex-col items-center justify-center text-center min-h-[300px]">
+          <div class="w-16 h-16 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center mb-4">
+            <span class="material-symbols-outlined text-slate-400">lock</span>
+          </div>
+          <h4 class="text-lg font-bold text-slate-400">Client 03</h4>
+          <p class="text-slate-400 text-sm mt-1 uppercase tracking-widest font-bold">Coming Soon</p>
+        </div>
+
+        <div class="lg:col-span-4 bg-slate-100 dark:bg-slate-800/50 rounded-3xl p-8 border border-dashed border-slate-300 dark:border-slate-700 flex flex-col items-center justify-center text-center min-h-[300px]">
+          <div class="w-16 h-16 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center mb-4">
+            <span class="material-symbols-outlined text-slate-400">lock</span>
+          </div>
+          <h4 class="text-lg font-bold text-slate-400">Client 04</h4>
+          <p class="text-slate-400 text-sm mt-1 uppercase tracking-widest font-bold">Coming Soon</p>
+        </div>
+
+        <div class="lg:col-span-4 bg-slate-100 dark:bg-slate-800/50 rounded-3xl p-8 border border-dashed border-slate-300 dark:border-slate-700 flex flex-col items-center justify-center text-center min-h-[300px]">
+          <div class="w-16 h-16 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center mb-4">
+            <span class="material-symbols-outlined text-slate-400">lock</span>
+          </div>
+          <h4 class="text-lg font-bold text-slate-400">Client 05</h4>
+          <p class="text-slate-400 text-sm mt-1 uppercase tracking-widest font-bold">Coming Soon</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-primary py-20 px-6">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl md:text-5xl font-black text-white mb-6">Want to be our next chapter?</h2>
+        <p class="text-white/90 text-lg mb-10 max-w-2xl mx-auto">We're on a mission to empower 100 businesses with world-class digital tools. Let's build something remarkable together.</p>
+        <a href="phages-program.html" class="bg-forest text-white px-10 py-4 rounded-full font-black text-lg hover:scale-105 transition-transform shadow-2xl inline-block">
+          Join the 100 Client Program
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  
+<!-- PE-FOOTER-START -->
+<footer style="background:#2d3a28;color:rgba(255,255,255,.58);padding:64px 48px 28px;margin-top:0;">
+  <div style="max-width:1180px;margin:0 auto;">
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px;">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+          <svg width="20" height="20" viewBox="0 0 48 48" fill="#C4856D" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8.578 8.578C5.528 11.628 3.451 15.515 2.61 19.745c-.842 4.23-.41 8.616 1.24 12.601 1.651 3.985 4.447 7.392 8.033 9.788C15.47 44.53 19.687 45.81 24 45.81s8.53-1.28 12.117-3.676c3.586-2.396 6.382-5.803 8.032-9.788 1.651-3.985 2.083-8.37 1.241-12.601-.842-4.23-2.919-8.117-5.969-11.167L24 24 8.578 8.578Z"/>
+          </svg>
+          <span style="font-family:'Playfair Display',serif;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:white;font-weight:500;">Phage's Enterprise</span>
+        </div>
+        <p style="font-size:13px;line-height:1.75;max-width:260px;">Building intelligent systems for businesses that are serious about growth.</p>
+      </div>
+      <div>
+        <p style="color:white;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin-bottom:16px;">Navigation</p>
+        <div style="display:grid;gap:11px;font-size:13px;">
+          <a href="phages.html" style="color:rgba(255,255,255,.6);text-decoration:none;">Home</a>
+          <a href="phages-about.html" style="color:rgba(255,255,255,.6);text-decoration:none;">About</a>
+          <a href="phages-services.html" style="color:rgba(255,255,255,.6);text-decoration:none;">Services</a>
+          <a href="phages-portfolio.html" style="color:rgba(255,255,255,.6);text-decoration:none;">Portfolio</a>
+          <a href="phages-contact.html" style="color:rgba(255,255,255,.6);text-decoration:none;">Contact</a>
+        </div>
+      </div>
+      <div>
+        <p style="color:white;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin-bottom:16px;">Programs</p>
+        <div style="display:grid;gap:11px;font-size:13px;">
+          <a href="phages-program.html" style="color:rgba(255,255,255,.6);text-decoration:none;">100 Client Program</a>
+          <a href="phages-program.html#application" style="color:rgba(255,255,255,.6);text-decoration:none;">Apply Now</a>
+          <a href="phages-services.html" style="color:rgba(255,255,255,.6);text-decoration:none;">What We Build</a>
+        </div>
+      </div>
+      <div>
+        <p style="color:white;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin-bottom:16px;">Contact</p>
+        <div style="display:grid;gap:11px;font-size:13px;">
+          <a href="#" data-demo="true" style="color:rgba(255,255,255,.6);text-decoration:none;">demo@example.org</a>
+          <a href="#" data-demo="true" style="color:rgba(255,255,255,.6);text-decoration:none;">WhatsApp: 0000000000</a>
+          <a href="#" style="color:rgba(255,255,255,.6);text-decoration:none;">LinkedIn</a>
+          <span>Johannesburg, South Africa</span>
+        </div>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,.1);padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:12px;color:rgba(255,255,255,.32);">
+      <span>© 2024 Phage's Enterprise. All rights reserved.</span>
+      <div style="display:flex;gap:18px;">
+        <a href="#" style="color:rgba(255,255,255,.32);text-decoration:none;">Privacy Policy</a>
+        <a href="#" style="color:rgba(255,255,255,.32);text-decoration:none;">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- PE-FOOTER-END -->
+<script>
+(()=>{
+  const io=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});
+  },{threshold:.1});
+  document.querySelectorAll('[data-fade]').forEach(el=>io.observe(el));
+})();
+</script>
+</body>
+</html>

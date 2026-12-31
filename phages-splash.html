@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phage's Enterprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:     #f4f1ea;
+      --forest: #2d3a28;
+      --terra:  #C4856D;
+    }
+
+    html, body {
+      width: 100%; height: 100%;
+      background: var(--forest);
+      overflow: hidden;
+      font-family: 'Inter', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Background texture: faint radial rings ── */
+    .bg-rings {
+      position: fixed; inset: 0; z-index: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 50%, rgba(196,133,109,.07) 0%, transparent 70%),
+        radial-gradient(ellipse 120% 100% at 50% 50%, rgba(255,255,255,.02) 0%, transparent 80%);
+    }
+
+    /* ── Thin horizontal line that slides in ── */
+    .line-top, .line-bottom {
+      position: fixed; left: 48px; right: 48px; height: 1px;
+      background: rgba(244,241,234,.12);
+      transform: scaleX(0); transform-origin: left;
+      transition: transform 1.2s cubic-bezier(.77,0,.18,1);
+      z-index: 1;
+    }
+    .line-top    { top: 72px; }
+    .line-bottom { bottom: 72px; transform-origin: right; }
+    body.lines-in .line-top,
+    body.lines-in .line-bottom { transform: scaleX(1); }
+
+    /* ── Corner labels ── */
+    .corner {
+      position: fixed; z-index: 2;
+      font-size: 10px; letter-spacing: .28em; text-transform: uppercase;
+      color: rgba(244,241,234,.3); font-weight: 500;
+      opacity: 0; transition: opacity 1s ease .8s;
+    }
+    body.lines-in .corner { opacity: 1; }
+    .corner-tl { top: 44px; left: 48px; }
+    .corner-tr { top: 44px; right: 48px; text-align: right; }
+    .corner-bl { bottom: 44px; left: 48px; }
+    .corner-br { bottom: 44px; right: 48px; text-align: right; }
+
+    /* ── Centre stage ── */
+    .stage {
+      position: fixed; inset: 0; z-index: 10;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 0;
+    }
+
+    /* ── SVG logo mark ── */
+    .logo-mark {
+      width: 56px; height: 56px;
+      opacity: 0; transform: scale(.6);
+      transition: opacity .7s ease, transform .7s cubic-bezier(.34,1.56,.64,1);
+    }
+    body.logo-in .logo-mark { opacity: 1; transform: scale(1); }
+
+    /* ── Thin divider that grows out from centre ── */
+    .divider {
+      width: 0; height: 1px;
+      background: var(--terra);
+      margin: 22px auto;
+      transition: width 1s cubic-bezier(.77,0,.18,1) .5s;
+    }
+    body.logo-in .divider { width: 48px; }
+
+    /* ── Brand name letter animation ── */
+    .brand-name {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(22px, 4vw, 38px);
+      font-weight: 500;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--bg);
+      display: flex; gap: 0;
+      min-height: 1.2em;
+      overflow: hidden;
+    }
+
+    .brand-letter {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(20px) rotateX(40deg);
+      transition:
+        opacity .45s ease,
+        transform .45s cubic-bezier(.34,1.4,.64,1);
+    }
+    .brand-letter.space { width: .3em; }
+    .brand-letter.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ── Tagline ── */
+    .tagline {
+      font-size: 11px; letter-spacing: .32em; text-transform: uppercase;
+      color: rgba(244,241,234,.38); font-weight: 400;
+      margin-top: 18px;
+      opacity: 0; transform: translateY(8px);
+      transition: opacity .8s ease 0s, transform .8s ease 0s;
+    }
+    body.tagline-in .tagline { opacity: 1; transform: none; }
+
+    /* ── Enter button ── */
+    .enter-btn {
+      margin-top: 52px;
+      display: inline-flex; align-items: center; gap: 14px;
+      padding: 14px 36px;
+      border: 1px solid rgba(244,241,234,.22);
+      color: var(--bg);
+      font-size: 11px; letter-spacing: .26em; text-transform: uppercase; font-weight: 600;
+      text-decoration: none;
+      opacity: 0; transform: translateY(10px);
+      transition: opacity .7s ease 0s, transform .7s ease 0s, border-color .25s, background .25s;
+      cursor: pointer; background: transparent;
+    }
+    body.enter-in .enter-btn { opacity: 1; transform: none; }
+    .enter-btn:hover {
+      border-color: var(--terra);
+      background: rgba(196,133,109,.1);
+    }
+    .enter-btn svg {
+      opacity: .5; transition: opacity .2s, transform .2s;
+    }
+    .enter-btn:hover svg { opacity: 1; transform: translateX(4px); }
+
+    /* ── Progress bar that fills as page loads ── */
+    .progress-bar {
+      position: fixed; bottom: 0; left: 0;
+      height: 2px; width: 0%;
+      background: var(--terra);
+      z-index: 50;
+      transition: width .04s linear;
+    }
+
+    /* ── Exit animation ── */
+    body.exiting {
+      pointer-events: none;
+    }
+    body.exiting .stage {
+      opacity: 0; transform: scale(.96);
+      transition: opacity .55s ease, transform .55s ease;
+    }
+    body.exiting .bg-rings {
+      opacity: 0; transition: opacity .55s ease;
+    }
+
+    @media (max-width: 600px) {
+      .corner { display: none; }
+      .line-top, .line-bottom { left: 24px; right: 24px; }
+      .enter-btn { padding: 13px 28px; }
+    }
+  </style>
+</head>
+<body><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+
+  <!-- Background -->
+  <div class="bg-rings"></div>
+  <div class="line-top"></div>
+  <div class="line-bottom"></div>
+
+  <!-- Corner labels -->
+  <div class="corner corner-tl">Est. 2022</div>
+  <div class="corner corner-tr">Johannesburg · SA</div>
+  <div class="corner corner-bl">100 Client Program</div>
+  <div class="corner corner-br">Client 2 of 100</div>
+
+  <!-- Progress bar -->
+  <div class="progress-bar" id="progress"></div>
+
+  <!-- Centre content -->
+  <div class="stage">
+
+    <!-- Logo mark -->
+    <svg class="logo-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Outer shell in terracotta -->
+      <path d="M8.578 8.578C5.528 11.628 3.451 15.515 2.61 19.745c-.842 4.23-.41 8.616 1.24 12.601 1.651 3.985 4.447 7.392 8.033 9.788C15.47 44.53 19.687 45.81 24 45.81s8.53-1.28 12.117-3.676c3.586-2.396 6.382-5.803 8.032-9.788 1.651-3.985 2.083-8.37 1.241-12.601-.842-4.23-2.919-8.117-5.969-11.167L24 24 8.578 8.578Z" fill="#C4856D"/>
+      <!-- Inner accent -->
+      <circle cx="24" cy="24" r="4" fill="rgba(244,241,234,.35)"/>
+    </svg>
+
+    <!-- Growing divider -->
+    <div class="divider"></div>
+
+    <!-- Brand name: letters animate in scrambled order -->
+    <div class="brand-name" id="brand-name" aria-label="Phage's Enterprise"></div>
+
+    <!-- Tagline -->
+    <p class="tagline">Intelligent systems · Built with discipline</p>
+
+    <!-- Enter CTA -->
+    <a href="phages.html" class="enter-btn" id="enter-btn">
+      Enter
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12h14M12 5l7 7-7 7"/>
+      </svg>
+    </a>
+
+  </div>
+
+  <script>
+  (() => {
+    const FULL = "Phage's Enterprise";
+    const DELAY_BASE = 280; // ms before letters start
+
+    // ── 1. Progress bar fake-load ──────────────────────────────────────────
+    const bar = document.getElementById('progress');
+    let prog = 0;
+    const progInterval = setInterval(() => {
+      prog = Math.min(prog + Math.random() * 12, 92);
+      bar.style.width = prog + '%';
+    }, 80);
+
+    // ── 2. Animate logo mark in ───────────────────────────────────────────
+    setTimeout(() => {
+      document.body.classList.add('logo-in');
+    }, 120);
+
+    // ── 3. Lines + corners ────────────────────────────────────────────────
+    setTimeout(() => {
+      document.body.classList.add('lines-in');
+    }, 300);
+
+    // ── 4. Build letter spans ──────────────────────────────────────────────
+    const container = document.getElementById('brand-name');
+    const spans = [];
+    [...FULL].forEach((ch, i) => {
+      const span = document.createElement('span');
+      span.className = 'brand-letter' + (ch === ' ' ? ' space' : '');
+      span.textContent = ch === ' ' ? '\u00a0' : ch;
+      container.appendChild(span);
+      spans.push({ el: span, ch });
+    });
+
+    // ── 5. Scrambled reveal order ─────────────────────────────────────────
+    // Strategy: letters come in grouped waves but in non-sequential order
+    // Word 1 indices: 0–6 ("Phage's"), Word 2 indices: 8–17 ("Enterprise")
+    const w1 = [0,1,2,3,4,5,6];
+    const w2 = [8,9,10,11,12,13,14,15,16,17];
+
+    // shuffle within each word, then interleave them
+    const shuffle = arr => [...arr].sort(() => Math.random() - .5);
+    const s1 = shuffle(w1), s2 = shuffle(w2);
+
+    // interleave: pick alternately from word1 then word2
+    const sequence = [];
+    const max = Math.max(s1.length, s2.length);
+    for (let i = 0; i < max; i++) {
+      if (i < s1.length) sequence.push(s1[i]);
+      if (i < s2.length) sequence.push(s2[i]);
+    }
+
+    // reveal each letter with staggered delay
+    sequence.forEach((idx, step) => {
+      setTimeout(() => {
+        spans[idx].el.classList.add('visible');
+      }, DELAY_BASE + step * 52);
+    });
+
+    // ── 6. Tagline appears after all letters ──────────────────────────────
+    const totalLetterTime = DELAY_BASE + sequence.length * 52 + 100;
+    setTimeout(() => {
+      document.body.classList.add('tagline-in');
+    }, totalLetterTime);
+
+    // ── 7. Enter button appears ───────────────────────────────────────────
+    setTimeout(() => {
+      document.body.classList.add('enter-in');
+      clearInterval(progInterval);
+      bar.style.transition = 'width .4s ease';
+      bar.style.width = '100%';
+      setTimeout(() => { bar.style.opacity = '0'; bar.style.transition += ',opacity .4s ease .2s'; }, 400);
+    }, totalLetterTime + 300);
+
+    // ── 8. Exit transition when Enter is clicked ──────────────────────────
+    document.getElementById('enter-btn').addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = this.getAttribute('href');
+      document.body.classList.add('exiting');
+      setTimeout(() => { window.location.href = target; }, 560);
+    });
+
+    // ── 9. Auto-redirect after 8s ─────────────────────────────────────────
+    setTimeout(() => {
+      if (!document.body.classList.contains('exiting')) {
+        document.body.classList.add('exiting');
+        setTimeout(() => { window.location.href = 'phages.html'; }, 560);
+      }
+    }, 8000);
+  })();
+  </script>
+
+</body>
+</html>

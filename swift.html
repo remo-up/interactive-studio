@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Little Swift Investments</title>
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0B1B32",
+              "primary-light": "#152B4D",
+              secondary: "#C9A24D",
+              "teal-accent": "#2C4A70",
+              charcoal: "#141A1F",
+              "slate-gray": "#5C6B73",
+              "mist-white": "#F7F9F8",
+              pearl: "#f9fbfa",
+              "background-light": "#F7F9F8",
+              "background-dark": "#050e1a",
+            },
+            fontFamily: {
+              display: ["Manrope", "sans-serif"],
+              serif: ["Playfair Display", "serif"],
+            },
+            backgroundImage: {
+              "mesh-gradient":
+                "radial-gradient(at 0% 0%, #152B4D 0px, transparent 50%), radial-gradient(at 100% 0%, #2C4A70 0px, transparent 50%), radial-gradient(at 100% 100%, #0B1B32 0px, transparent 50%), radial-gradient(at 0% 100%, #0B1B32 0px, transparent 50%)",
+            },
+            animation: {
+              "mesh-move": "mesh 20s ease infinite alternate",
+            },
+            keyframes: {
+              mesh: {
+                "0%": { backgroundPosition: "0% 50%" },
+                "100%": { backgroundPosition: "100% 50%" },
+              },
+            },
+            boxShadow: {
+              "card-ambient": "0 20px 60px rgba(0,0,0,0.08)",
+              "gold-glow": "0 0 20px rgba(201, 162, 77, 0.4)",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      .glass-nav {
+        background: rgba(11, 27, 50, 0.85);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      .hover-underline-gold {
+        position: relative;
+      }
+      .hover-underline-gold::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: -4px;
+        left: 0;
+        background-color: #c9a24d;
+        transition: width 0.3s ease;
+      }
+      .hover-underline-gold:hover::after {
+        width: 100%;
+      }
+      .image-warm-filter {
+        filter: sepia(10%) contrast(105%) saturate(85%);
+      }
+
+      /* Mobile drawer */
+      .drawer {
+        transform: translateX(100%);
+        transition: transform 0.3s ease;
+      }
+      .drawer.open {
+        transform: translateX(0);
+      }
+    </style>
+  </head>
+
+  <body
+    class="bg-mist-white font-display text-charcoal antialiased overflow-x-hidden selection:bg-secondary selection:text-white"
+  ><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+    <!-- ==============================
+         NAV
+    =============================== -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-nav transition-all duration-300">
+      <div class="max-w-[1280px] mx-auto px-6 lg:px-12">
+        <div class="flex items-center justify-between h-20">
+          <a href="#home" class="flex items-center gap-3 text-white group">
+            <div class="size-8 text-secondary">
+              <span class="material-symbols-outlined text-4xl">flutter_dash</span>
+            </div>
+            <span
+              class="text-xl font-bold tracking-tight text-white group-hover:text-secondary transition-colors duration-300"
+              >Little Swift</span
+            >
+          </a>
+
+          <div class="hidden md:flex items-center gap-10">
+            <a
+              class="text-gray-200 text-sm font-medium hover:text-white hover-underline-gold transition-colors"
+              href="#services"
+              >Services</a
+            >
+            <a
+              class="text-gray-200 text-sm font-medium hover:text-white hover-underline-gold transition-colors"
+              href="#about"
+              >About Us</a
+            >
+            <a
+              class="text-gray-200 text-sm font-medium hover:text-white hover-underline-gold transition-colors"
+              href="#clients"
+              >Clients</a
+            >
+            <a
+              class="text-gray-200 text-sm font-medium hover:text-white hover-underline-gold transition-colors"
+              href="#contact"
+              >Contact</a
+            >
+          </div>
+
+          <div class="hidden md:flex">
+            <button
+              type="button"
+              onclick="openLoginModal()"
+              class="flex items-center justify-center h-10 px-6 rounded border border-secondary/30 bg-transparent text-secondary text-sm font-bold hover:bg-secondary hover:text-primary transition-all duration-300"
+            >
+              Client Login
+            </button>
+          </div>
+
+          <button
+            class="md:hidden text-white"
+            type="button"
+            aria-label="Open menu"
+            onclick="toggleDrawer(true)"
+          >
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div id="drawerBackdrop" class="fixed inset-0 z-[60] bg-black/50 hidden" onclick="toggleDrawer(false)"></div>
+    <aside
+      id="drawer"
+      class="fixed top-0 right-0 h-full w-[85%] max-w-sm z-[70] bg-[#061022] text-white p-6 drawer"
+      aria-hidden="true"
+    >
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-secondary text-3xl">flutter_dash</span>
+          <span class="font-bold text-lg">Little Swift</span>
+        </div>
+        <button type="button" aria-label="Close menu" onclick="toggleDrawer(false)">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <div class="mt-8 flex flex-col gap-4">
+        <a class="py-3 border-b border-white/10" href="#services" onclick="toggleDrawer(false)">Services</a>
+        <a class="py-3 border-b border-white/10" href="#about" onclick="toggleDrawer(false)">About Us</a>
+        <a class="py-3 border-b border-white/10" href="#clients" onclick="toggleDrawer(false)">Clients</a>
+        <a class="py-3 border-b border-white/10" href="#contact" onclick="toggleDrawer(false)">Contact</a>
+
+        <button
+          type="button"
+          onclick="toggleDrawer(false); openLoginModal();"
+          class="mt-4 h-12 rounded bg-secondary text-primary font-bold"
+        >
+          Client Login
+        </button>
+      </div>
+
+      <div class="mt-10 text-sm text-white/60">
+        <p class="font-semibold text-white/80 mb-2">Quick Notes</p>
+        <ul class="list-disc pl-5 space-y-1">
+          <li>B-BBEE Level 1</li>
+          <li>Wholly owned subsidiary of PG Holdings</li>
+          <li>20 years of service excellence</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- ==============================
+         HERO
+    =============================== -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-primary">
+      <div class="absolute inset-0 bg-mesh-gradient opacity-90 animate-mesh-move bg-[length:200%_200%]"></div>
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-secondary/10 rounded-full blur-[100px]"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-64 h-64 bg-teal-accent/20 rounded-full blur-[80px]"></div>
+
+      <div class="relative z-10 w-full max-w-[1280px] mx-auto px-6 lg:px-12 flex flex-col justify-center min-h-[600px] py-20">
+        <div class="max-w-3xl">
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 mb-6 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm"
+          >
+            <span class="w-2 h-2 rounded-full bg-secondary"></span>
+            <span class="text-xs font-medium text-gray-300 tracking-wide uppercase"
+              >General Supplier • Multi-Industry</span
+            >
+          </div>
+
+          <h1 class="text-5xl md:text-7xl font-bold text-white leading-[1.1] tracking-tight mb-6">
+            Supply with Precision. <br />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-[#F0E68C]"
+              >Service with Speed.</span
+            >
+          </h1>
+
+          <p class="text-lg md:text-xl text-gray-300 max-w-2xl font-light leading-relaxed mb-10">
+            Little Swift Investments delivers dependable supply and specialised services across key sectors—built on
+            compliance, quality standards, and long-term client relationships.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a
+              href="#services"
+              class="h-14 px-8 rounded bg-secondary text-primary text-base font-bold tracking-wide hover:bg-white transition-all duration-300 shadow-lg hover:shadow-gold-glow flex items-center justify-center gap-2 group"
+            >
+              Explore Services
+              <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform"
+                >arrow_forward</span
+              >
+            </a>
+            <a
+              href="#about"
+              class="h-14 px-8 rounded bg-transparent border border-white/20 text-white text-base font-bold tracking-wide hover:bg-white/5 hover:border-white/40 transition-all duration-300 flex items-center justify-center"
+            >
+              About Little Swift
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/30 animate-bounce">
+        <span class="material-symbols-outlined text-3xl">keyboard_arrow_down</span>
+      </div>
+    </section>
+
+    <!-- ==============================
+         STATS
+    =============================== -->
+    <section class="bg-mist-white border-b border-gray-200">
+      <div class="max-w-[1280px] mx-auto px-6 lg:px-12 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-gray-200">
+          <div class="flex flex-col items-center md:items-start p-4">
+            <p class="text-slate-gray text-sm font-medium uppercase tracking-wider mb-2">Years in Operation</p>
+            <p class="text-charcoal text-4xl font-bold tracking-tight">20 Years</p>
+          </div>
+          <div class="flex flex-col items-center md:items-start p-4 md:pl-12">
+            <p class="text-slate-gray text-sm font-medium uppercase tracking-wider mb-2">B-BBEE Status</p>
+            <p class="text-charcoal text-4xl font-bold tracking-tight">Level 1</p>
+          </div>
+          <div class="flex flex-col items-center md:items-start p-4 md:pl-12">
+            <p class="text-slate-gray text-sm font-medium uppercase tracking-wider mb-2">Ownership</p>
+            <p class="text-charcoal text-4xl font-bold tracking-tight">PG Holdings</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         ABOUT / PHILOSOPHY (Updated to fit supplier business)
+    =============================== -->
+    <section id="about" class="py-24 bg-gradient-to-br from-mist-white to-[#EAF0F6]">
+      <div class="max-w-[1280px] mx-auto px-6 lg:px-12">
+        <div class="flex flex-col lg:flex-row gap-16 items-center">
+          <div class="w-full lg:w-1/2 relative group">
+            <div
+              class="absolute inset-0 bg-secondary/20 translate-x-4 translate-y-4 rounded-lg -z-10 transition-transform duration-500 group-hover:translate-x-2 group-hover:translate-y-2"
+            ></div>
+            <div class="relative overflow-hidden rounded-lg shadow-card-ambient">
+              <img
+                alt="Calm, premium abstract landscape representing reliability and long-term partnerships."
+                class="w-full h-[600px] object-cover image-warm-filter transition-transform duration-700 group-hover:scale-105"
+                src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+              <div class="absolute bottom-8 left-8 text-white">
+                <p class="font-serif italic text-2xl">"Reliable supply. Strong relationships."</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-full lg:w-1/2 flex flex-col gap-8">
+            <div class="flex flex-col gap-4">
+              <h2 class="text-secondary font-bold text-sm tracking-widest uppercase">About Little Swift</h2>
+              <h3 class="text-4xl md:text-5xl font-bold text-charcoal leading-tight">
+                Built to serve. Designed to adapt. Committed to standards.
+              </h3>
+            </div>
+
+            <div class="prose prose-lg text-slate-gray">
+              <p>
+                Little Swift Investments is a South African general supplier offering a broad range of products and
+                specialised services across multiple sectors. We prioritise quality, compliance, and dependable
+                delivery—because our clients operate in environments where reliability matters.
+              </p>
+
+              <p class="mt-4">
+                <span class="font-semibold text-charcoal">Important update:</span> Little Swift is a wholly owned
+                subsidiary of <span class="font-semibold text-charcoal">PG Holdings</span>. Our governance and leadership
+                structure has been updated accordingly.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
+              <div class="flex gap-4">
+                <div
+                  class="size-12 rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center shrink-0 text-primary"
+                >
+                  <span class="material-symbols-outlined">verified</span>
+                </div>
+                <div>
+                  <h4 class="font-bold text-charcoal">Quality & Compliance</h4>
+                  <p class="text-sm text-slate-gray mt-1">We work with clear standards, documentation, and consistency.</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div
+                  class="size-12 rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center shrink-0 text-primary"
+                >
+                  <span class="material-symbols-outlined">bolt</span>
+                </div>
+                <div>
+                  <h4 class="font-bold text-charcoal">Swift Delivery</h4>
+                  <p class="text-sm text-slate-gray mt-1">Responsive service built for urgent and high-stakes needs.</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div
+                  class="size-12 rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center shrink-0 text-primary"
+                >
+                  <span class="material-symbols-outlined">handshake</span>
+                </div>
+                <div>
+                  <h4 class="font-bold text-charcoal">Long-Term Partnerships</h4>
+                  <p class="text-sm text-slate-gray mt-1">Relationships first—because trust is earned over time.</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div
+                  class="size-12 rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center shrink-0 text-primary"
+                >
+                  <span class="material-symbols-outlined">public</span>
+                </div>
+                <div>
+                  <h4 class="font-bold text-charcoal">Multi-Industry Coverage</h4>
+                  <p class="text-sm text-slate-gray mt-1">From engineering to aviation to staffing support.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a class="inline-flex items-center text-primary font-bold hover:text-secondary transition-colors group" href="#clients">
+                View Clients We’ve Served
+                <span class="material-symbols-outlined ml-2 text-lg group-hover:translate-x-1 transition-transform"
+                  >arrow_right_alt</span
+                >
+              </a>
+            </div>
+
+            <div class="rounded-lg border border-gray-200 bg-white/70 p-6">
+              <h4 class="font-bold text-charcoal mb-2">Director Update</h4>
+              <p class="text-slate-gray text-sm leading-relaxed">
+                Ms. Kholofelo and Ms. Moiponi are no longer directors in the business. Little Swift now operates under
+                updated governance as a wholly owned subsidiary of PG Holdings.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         SERVICES (was Investment Verticals)
+    =============================== -->
+    <section id="services" class="py-24 bg-mist-white">
+      <div class="max-w-[1280px] mx-auto px-6 lg:px-12">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+          <div class="max-w-2xl">
+            <h2 class="text-4xl font-bold text-charcoal mb-4">Services & Supply Categories</h2>
+            <p class="text-slate-gray text-lg">
+              We support clients with essential products and specialised services—tailored to sector requirements and delivered with consistency.
+            </p>
+          </div>
+
+          <a
+            class="hidden md:flex items-center justify-center h-12 px-6 rounded border border-charcoal/10 text-charcoal text-sm font-bold hover:bg-charcoal hover:text-white transition-all duration-300"
+            href="#contact"
+          >
+            Request a Quote
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Aviation -->
+          <article class="group bg-white rounded-lg overflow-hidden shadow-card-ambient hover:-translate-y-2 transition-transform duration-500 border border-gray-100">
+            <div class="relative h-64 overflow-hidden">
+              <img
+                alt="Aviation parts and maintenance environment."
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 image-warm-filter"
+                src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1400&q=80"
+              />
+              <div class="absolute top-4 left-4">
+                <span class="bg-primary/90 backdrop-blur text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">Aviation</span>
+              </div>
+            </div>
+            <div class="p-8 flex flex-col gap-4">
+              <h3 class="text-xl font-bold text-charcoal group-hover:text-primary transition-colors">Aircraft Components & Spares</h3>
+              <p class="text-slate-gray text-sm leading-relaxed">
+                Sourcing and supply of aviation-related components with an emphasis on authenticity, traceability, and reliability.
+              </p>
+              <div class="pt-4 mt-auto border-t border-gray-100 flex items-center justify-between">
+                <span class="text-xs font-medium text-slate-gray">Sector: Aviation</span>
+                <span class="text-secondary text-2xl material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Engineering -->
+          <article class="group bg-white rounded-lg overflow-hidden shadow-card-ambient hover:-translate-y-2 transition-transform duration-500 border border-gray-100">
+            <div class="relative h-64 overflow-hidden">
+              <img
+                alt="Engineering supplies and industrial components."
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 image-warm-filter"
+                src="https://images.unsplash.com/photo-1581092919535-7146f5b4bcd6?auto=format&fit=crop&w=1400&q=80"
+              />
+              <div class="absolute top-4 left-4">
+                <span class="bg-primary/90 backdrop-blur text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">Engineering</span>
+              </div>
+            </div>
+            <div class="p-8 flex flex-col gap-4">
+              <h3 class="text-xl font-bold text-charcoal group-hover:text-primary transition-colors">Engineering Spares & Consumables</h3>
+              <p class="text-slate-gray text-sm leading-relaxed">
+                Specialised bolts & nuts, abrasives, tools, hardware, and additional consumables aligned to project needs.
+              </p>
+              <div class="pt-4 mt-auto border-t border-gray-100 flex items-center justify-between">
+                <span class="text-xs font-medium text-slate-gray">Sector: Industrial</span>
+                <span class="text-secondary text-2xl material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Stationery & Groceries -->
+          <article class="group bg-white rounded-lg overflow-hidden shadow-card-ambient hover:-translate-y-2 transition-transform duration-500 border border-gray-100">
+            <div class="relative h-64 overflow-hidden">
+              <img
+                alt="Office and facility supplies including stationery and groceries."
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 image-warm-filter"
+                src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=1400&q=80"
+              />
+              <div class="absolute top-4 left-4">
+                <span class="bg-primary/90 backdrop-blur text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">Office & Facilities</span>
+              </div>
+            </div>
+            <div class="p-8 flex flex-col gap-4">
+              <h3 class="text-xl font-bold text-charcoal group-hover:text-primary transition-colors">Stationery, Tools & Groceries</h3>
+              <p class="text-slate-gray text-sm leading-relaxed">
+                High-quality stationery, tools, consumables, and essential facility groceries supplied for corporate environments.
+              </p>
+              <div class="pt-4 mt-auto border-t border-gray-100 flex items-center justify-between">
+                <span class="text-xs font-medium text-slate-gray">Sector: Corporate</span>
+                <span class="text-secondary text-2xl material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Personnel Management -->
+          <article class="group bg-white rounded-lg overflow-hidden shadow-card-ambient hover:-translate-y-2 transition-transform duration-500 border border-gray-100">
+            <div class="relative h-64 overflow-hidden">
+              <img
+                alt="Human resources and personnel management consulting."
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 image-warm-filter"
+                src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=80"
+              />
+              <div class="absolute top-4 left-4">
+                <span class="bg-primary/90 backdrop-blur text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">Personnel</span>
+              </div>
+            </div>
+            <div class="p-8 flex flex-col gap-4">
+              <h3 class="text-xl font-bold text-charcoal group-hover:text-primary transition-colors">Labour Relations & HR Support</h3>
+              <p class="text-slate-gray text-sm leading-relaxed">
+                Personnel consulting including recruitment support, job placement, training procedures, and labour relations guidance.
+              </p>
+              <div class="pt-4 mt-auto border-t border-gray-100 flex items-center justify-between">
+                <span class="text-xs font-medium text-slate-gray">Sector: HR Services</span>
+                <span class="text-secondary text-2xl material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Textiles -->
+          <article class="group bg-white rounded-lg overflow-hidden shadow-card-ambient hover:-translate-y-2 transition-transform duration-500 border border-gray-100">
+            <div class="relative h-64 overflow-hidden">
+              <img
+                alt="Textile production and custom manufacturing."
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 image-warm-filter"
+                src="https://images.unsplash.com/photo-1520975661595-6453be3f7070?auto=format&fit=crop&w=1400&q=80"
+              />
+              <div class="absolute top-4 left-4">
+                <span class="bg-primary/90 backdrop-blur text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">Textiles</span>
+              </div>
+            </div>
+            <div class="p-8 flex flex-col gap-4">
+              <h3 class="text-xl font-bold text-charcoal group-hover:text-primary transition-colors">Custom Textile Manufacturing</h3>
+              <p class="text-slate-gray text-sm leading-relaxed">
+                Design and manufacture for bedding sheets, curtains, apparel & fabrics, and table cloths—tailor-made per client requirement.
+              </p>
+              <div class="pt-4 mt-auto border-t border-gray-100 flex items-center justify-between">
+                <span class="text-xs font-medium text-slate-gray">Sector: Manufacturing</span>
+                <span class="text-secondary text-2xl material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property Development -->
+          <article class="group bg-white rounded-lg overflow-hidden shadow-card-ambient hover:-translate-y-2 transition-transform duration-500 border border-gray-100">
+            <div class="relative h-64 overflow-hidden">
+              <img
+                alt="Property development and construction planning."
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 image-warm-filter"
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80"
+              />
+              <div class="absolute top-4 left-4">
+                <span class="bg-primary/90 backdrop-blur text-white text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">Property</span>
+              </div>
+            </div>
+            <div class="p-8 flex flex-col gap-4">
+              <h3 class="text-xl font-bold text-charcoal group-hover:text-primary transition-colors">Property Development Support</h3>
+              <p class="text-slate-gray text-sm leading-relaxed">
+                Experience in commercial, retail, and residential property environments—supporting planning and delivery needs.
+              </p>
+              <div class="pt-4 mt-auto border-t border-gray-100 flex items-center justify-between">
+                <span class="text-xs font-medium text-slate-gray">Sector: Property</span>
+                <span class="text-secondary text-2xl material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="md:hidden mt-8 flex justify-center">
+          <a
+            class="flex items-center justify-center h-12 px-6 rounded border border-charcoal/10 text-charcoal text-sm font-bold hover:bg-charcoal hover:text-white transition-all duration-300 w-full max-w-xs"
+            href="#contact"
+          >
+            Request a Quote
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         CLIENTS
+    =============================== -->
+    <section id="clients" class="py-24 bg-primary relative overflow-hidden">
+      <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 mix-blend-overlay"></div>
+
+      <div class="max-w-[1280px] mx-auto px-6 lg:px-12 relative z-10">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+          <div class="max-w-2xl">
+            <h2 class="font-serif text-4xl md:text-5xl text-white leading-tight mb-4">Clients We’ve Served</h2>
+            <p class="text-gray-300 text-lg">
+              A sample of organisations supported through our supply and service capabilities.
+            </p>
+          </div>
+          <div class="rounded-lg border border-white/10 bg-white/5 px-5 py-4">
+            <p class="text-white font-semibold">B-BBEE Status</p>
+            <p class="text-secondary font-bold text-2xl">Level 1</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="rounded-lg border border-white/10 bg-white/5 p-6">
+            <p class="text-white font-bold">Eskom Roshcon</p>
+            <p class="text-gray-300 text-sm mt-2">
+              Groceries, stationery, bolts & nuts, adhesives, chemicals, and related consumables.
+            </p>
+          </div>
+
+          <div class="rounded-lg border border-white/10 bg-white/5 p-6">
+            <p class="text-white font-bold">Rhodes Food Group</p>
+            <p class="text-gray-300 text-sm mt-2">
+              Warehousing pallets and pallet boards supply.
+            </p>
+          </div>
+
+          <div class="rounded-lg border border-white/10 bg-white/5 p-6">
+            <p class="text-white font-bold">South African Airways Technical</p>
+            <p class="text-gray-300 text-sm mt-2">
+              Aircraft components and spares.
+            </p>
+          </div>
+
+          <div class="rounded-lg border border-white/10 bg-white/5 p-6">
+            <p class="text-white font-bold">Durban University of Technology</p>
+            <p class="text-gray-300 text-sm mt-2">
+              Labour relations services.
+            </p>
+          </div>
+
+          <div class="rounded-lg border border-white/10 bg-white/5 p-6">
+            <p class="text-white font-bold">AB InBev (South African Breweries)</p>
+            <p class="text-gray-300 text-sm mt-2">
+              Trade marketing services (tavern upgrades: paint work and installations).
+            </p>
+          </div>
+
+          <div class="rounded-lg border border-white/10 bg-white/5 p-6">
+            <p class="text-white font-bold">Robot Creative (Events Management)</p>
+            <p class="text-gray-300 text-sm mt-2">
+              Events management delivery (Little Swift owns 51% — now a subsidiary of PG Holdings).
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-12 text-center">
+          <span class="material-symbols-outlined text-6xl text-secondary mb-6 opacity-80">format_quote</span>
+          <h3 class="font-serif text-2xl md:text-4xl text-white leading-tight max-w-4xl mx-auto">
+            “Consistent supply, dependable delivery, and service that adapts quickly to client requirements.”
+          </h3>
+          <p class="text-gray-400 text-sm mt-4">— Little Swift Operations Standard</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         CONTACT
+    =============================== -->
+    <section id="contact" class="py-24 bg-mist-white">
+      <div class="max-w-[1280px] mx-auto px-6 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+          <div>
+            <h2 class="text-4xl font-bold text-charcoal mb-4">Contact</h2>
+            <p class="text-slate-gray text-lg mb-8">
+              Tell us what you need—products, services, or a quote request. Our team will respond promptly.
+            </p>
+
+            <div class="space-y-4">
+              <div class="flex gap-3 items-start">
+                <span class="material-symbols-outlined text-secondary">location_on</span>
+                <p class="text-slate-gray">
+                  <span class="font-semibold text-charcoal">Address:</span><br />
+                  8 Bellingham Street, Infra Office Park, Highveld, Centurion, 0157
+                </p>
+              </div>
+
+              <div class="flex gap-3 items-start">
+                <span class="material-symbols-outlined text-secondary">call</span>
+                <p class="text-slate-gray">
+                  <span class="font-semibold text-charcoal">Phone:</span><br />
+                  0000000000
+                </p>
+              </div>
+
+              <div class="flex gap-3 items-start">
+                <span class="material-symbols-outlined text-secondary">apartment</span>
+                <p class="text-slate-gray">
+                  <span class="font-semibold text-charcoal">Ownership:</span><br />
+                  Wholly owned subsidiary of PG Holdings
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-10 rounded-lg bg-white border border-gray-200 p-6 shadow-sm">
+              <h3 class="font-bold text-charcoal mb-2">What to include in your request</h3>
+              <ul class="text-slate-gray text-sm list-disc pl-5 space-y-1">
+                <li>Service category (Aviation / Engineering / Stationery & Groceries / Personnel / Textiles / Property)</li>
+                <li>Item list (quantities + specs)</li>
+                <li>Delivery location and preferred timeline</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg border border-gray-100 shadow-card-ambient p-8">
+            <h3 class="text-2xl font-bold text-charcoal mb-2">Send a Message</h3>
+            <p class="text-slate-gray text-sm mb-6">This form is ready for your backend later (Netlify Forms / Email / API).</p>
+
+            <form onsubmit="handleContactSubmit(event)" class="grid grid-cols-1 gap-4">
+              <div>
+                <label class="text-sm font-semibold text-charcoal" for="fullName">Full Name</label>
+                <input
+                  id="fullName"
+                  name="fullName"
+                  required
+                  class="mt-1 w-full bg-white border border-gray-200 rounded h-12 px-4 text-charcoal text-sm focus:ring-1 focus:ring-secondary focus:border-secondary outline-none"
+                  placeholder="Your name"
+                  type="text"
+                />
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label class="text-sm font-semibold text-charcoal" for="phone">Phone Number</label>
+                  <input
+                    id="phone"
+                    name="phone"
+                    class="mt-1 w-full bg-white border border-gray-200 rounded h-12 px-4 text-charcoal text-sm focus:ring-1 focus:ring-secondary focus:border-secondary outline-none"
+                    placeholder="Optional"
+                    type="tel"
+                  />
+                </div>
+
+                <div>
+                  <label class="text-sm font-semibold text-charcoal" for="email">Email Address</label>
+                  <input
+                    id="email"
+                    name="email"
+                    required
+                    class="mt-1 w-full bg-white border border-gray-200 rounded h-12 px-4 text-charcoal text-sm focus:ring-1 focus:ring-secondary focus:border-secondary outline-none"
+                    placeholder="demo@example.org"
+                    type="email"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label class="text-sm font-semibold text-charcoal" for="category">Service Category</label>
+                <select
+                  id="category"
+                  name="category"
+                  class="mt-1 w-full bg-white border border-gray-200 rounded h-12 px-4 text-charcoal text-sm focus:ring-1 focus:ring-secondary focus:border-secondary outline-none"
+                >
+                  <option>Engineering</option>
+                  <option>Aviation</option>
+                  <option>Stationery & Groceries</option>
+                  <option>Personnel Management</option>
+                  <option>Textiles</option>
+                  <option>Property Development</option>
+                  <option>Other / General Supply</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="text-sm font-semibold text-charcoal" for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  required
+                  rows="5"
+                  class="mt-1 w-full bg-white border border-gray-200 rounded px-4 py-3 text-charcoal text-sm focus:ring-1 focus:ring-secondary focus:border-secondary outline-none"
+                  placeholder="What do you need supplied or managed?"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="h-12 rounded bg-secondary text-primary font-bold hover:bg-charcoal hover:text-white transition-colors"
+              >
+                Send Message
+              </button>
+
+              <p id="contactStatus" class="text-sm text-slate-gray hidden"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         FOOTER
+    =============================== -->
+    <footer class="bg-[#060e1a] pt-20 pb-10 border-t border-white/5">
+      <div class="max-w-[1280px] mx-auto px-6 lg:px-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+          <div class="flex flex-col gap-6">
+            <div class="flex items-center gap-3 text-white">
+              <div class="size-6 text-secondary">
+                <span class="material-symbols-outlined text-3xl">flutter_dash</span>
+              </div>
+              <span class="text-lg font-bold tracking-tight">Little Swift</span>
+            </div>
+            <p class="text-gray-400 text-sm leading-relaxed max-w-xs">
+              General supply and specialised services across multiple industries—built on quality, compliance, and swift delivery.
+            </p>
+
+            <div class="flex gap-4 mt-2">
+              <a class="text-gray-400 hover:text-secondary transition-colors" href="#contact" aria-label="Contact">
+                <span class="material-symbols-outlined">alternate_email</span>
+              </a>
+              <a class="text-gray-400 hover:text-secondary transition-colors" href="#about" aria-label="About">
+                <span class="material-symbols-outlined">public</span>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-white font-bold mb-6">Company</h4>
+            <ul class="flex flex-col gap-4 text-sm text-gray-400">
+              <li><a class="hover:text-secondary transition-colors" href="#about">About Us</a></li>
+              <li><a class="hover:text-secondary transition-colors" href="#clients">Clients</a></li>
+              <li><a class="hover:text-secondary transition-colors" href="#services">Services</a></li>
+              <li><a class="hover:text-secondary transition-colors" href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-white font-bold mb-6">Services</h4>
+            <ul class="flex flex-col gap-4 text-sm text-gray-400">
+              <li><a class="hover:text-secondary transition-colors" href="#services">Aviation</a></li>
+              <li><a class="hover:text-secondary transition-colors" href="#services">Engineering</a></li>
+              <li><a class="hover:text-secondary transition-colors" href="#services">Stationery & Groceries</a></li>
+              <li><a class="hover:text-secondary transition-colors" href="#services">Personnel Management</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-white font-bold mb-6">Quick Note</h4>
+            <p class="text-gray-400 text-sm mb-4">
+              Little Swift is a wholly owned subsidiary of PG Holdings and a B-BBEE Level 1 company.
+            </p>
+            <button
+              type="button"
+              onclick="openLoginModal()"
+              class="bg-secondary text-primary font-bold h-12 rounded hover:bg-white transition-colors w-full"
+            >
+              Client Login
+            </button>
+          </div>
+        </div>
+
+        <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+          <p class="text-gray-500 text-xs">© 2026 Little Swift Investments. All rights reserved.</p>
+          <div class="flex gap-6">
+            <a class="text-gray-500 text-xs hover:text-white transition-colors" href="#contact">Privacy Policy</a>
+            <a class="text-gray-500 text-xs hover:text-white transition-colors" href="#contact">Terms of Use</a>
+            <a class="text-gray-500 text-xs hover:text-white transition-colors" href="#contact">Disclaimer</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==============================
+         CLIENT LOGIN MODAL (Demo)
+    =============================== -->
+    <div id="loginModal" class="fixed inset-0 z-[80] hidden">
+      <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="closeLoginModal()"></div>
+      <div class="relative min-h-screen flex items-center justify-center px-6">
+        <div class="w-full max-w-md bg-white rounded-lg shadow-2xl border border-gray-100 overflow-hidden">
+          <div class="p-6 bg-primary text-white flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-secondary">lock</span>
+              <p class="font-bold">Client Login</p>
+            </div>
+            <button type="button" onclick="closeLoginModal()" aria-label="Close">
+              <span class="material-symbols-outlined">close</span>
+            </button>
+          </div>
+
+          <div class="p-6">
+            <p class="text-sm text-slate-gray mb-4">
+              Demo login modal. When your portal is ready, we’ll connect this to your backend.
+            </p>
+
+            <form onsubmit="handleLogin(event)" class="grid gap-4">
+              <div>
+                <label class="text-sm font-semibold text-charcoal" for="loginEmail">Email</label>
+                <input
+                  disabled id="loginEmail"
+                  required
+                  type="email"
+                  class="mt-1 w-full border border-gray-200 rounded h-12 px-4 text-sm outline-none focus:ring-1 focus:ring-secondary focus:border-secondary"
+                  placeholder="demo@example.org"
+                />
+              </div>
+
+              <div>
+                <label class="text-sm font-semibold text-charcoal" for="loginPassword">Demo · Login unavailable</label>
+                <input
+                  disabled id="loginPassword"
+                  required
+                  type="text"
+                  class="mt-1 w-full border border-gray-200 rounded h-12 px-4 text-sm outline-none focus:ring-1 focus:ring-secondary focus:border-secondary"
+                  placeholder="••••••••"
+                />
+              </div>
+
+              <button disabled type="button" class="h-12 rounded bg-secondary text-primary font-bold hover:bg-charcoal hover:text-white transition-colors">
+                Sign In
+              </button>
+
+              <p id="loginStatus" class="text-xs text-slate-gray"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==============================
+         JS
+    =============================== -->
+    <script>
+      function toggleDrawer(open) {
+        const drawer = document.getElementById("drawer");
+        const backdrop = document.getElementById("drawerBackdrop");
+        if (!drawer || !backdrop) return;
+
+        if (open) {
+          backdrop.classList.remove("hidden");
+          drawer.classList.add("open");
+          drawer.setAttribute("aria-hidden", "false");
+          document.body.style.overflow = "hidden";
+        } else {
+          backdrop.classList.add("hidden");
+          drawer.classList.remove("open");
+          drawer.setAttribute("aria-hidden", "true");
+          document.body.style.overflow = "";
+        }
+      }
+
+      function openLoginModal() {
+        const m = document.getElementById("loginModal");
+        if (!m) return;
+        m.classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+        setTimeout(() => {
+          const email = document.getElementById("loginEmail");
+          if (email) email.focus();
+        }, 50);
+      }
+
+      function closeLoginModal() {
+        const m = document.getElementById("loginModal");
+        if (!m) return;
+        m.classList.add("hidden");
+        document.body.style.overflow = "";
+        const s = document.getElementById("loginStatus");
+        if (s) s.textContent = "";
+      }
+
+      function handleLogin(e) {
+        e.preventDefault();
+        const status = document.getElementById("loginStatus");
+        if (status) status.textContent = "Portal not connected yet. We’ll wire this to your backend when ready.";
+      }
+
+      function handleContactSubmit(e) {
+        e.preventDefault();
+        const status = document.getElementById("contactStatus");
+        if (!status) return;
+        status.classList.remove("hidden");
+        status.textContent = "Message captured (demo). Connect this form to email/Netlify/API when you’re ready.";
+        e.target.reset();
+      }
+
+      // Close modal on Escape
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeLoginModal();
+          toggleDrawer(false);
+        }
+      });
+    </script>
+  </body>
+</html>

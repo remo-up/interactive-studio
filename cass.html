@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cass IT Consulting | Precision Enterprise IT Strategy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0a182e",
+                        "accent": "#00d4ff",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#121820",
+                        "slate-custom": "#1c2430",
+                        "border-custom": "#283243",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            background-color: rgba(10, 24, 46, 0.8);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(0, 212, 255, 0.15), transparent 50%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-200"><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+<!-- Header / Navigation -->
+<header class="fixed top-0 w-full z-50 border-b border-border-custom glass-nav">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-accent flex items-center justify-center rounded-lg shadow-lg shadow-accent/20">
+<span class="material-symbols-outlined text-primary font-bold">account_tree</span>
+</div>
+<h1 class="text-xl font-extrabold tracking-tight text-white uppercase italic">Cass <span class="text-accent not-italic">IT</span></h1>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold text-slate-300 hover:text-accent transition-colors" href="#services">Services</a>
+<a class="text-sm font-semibold text-slate-300 hover:text-accent transition-colors" href="#methodology">Methodology</a>
+<a class="text-sm font-semibold text-slate-300 hover:text-accent transition-colors" href="#case-studies">Case Studies</a>
+<a class="text-sm font-semibold text-slate-300 hover:text-accent transition-colors" href="#about">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden lg:block bg-accent hover:bg-cyan-400 text-primary font-bold py-2.5 px-6 rounded-lg transition-all transform hover:scale-[1.02] active:scale-95 text-sm">
+                    Book a Consultation
+                </button>
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center overflow-hidden bg-primary hero-gradient">
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center w-full">
+<div class="z-10 space-y-8 py-20">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-bold tracking-widest uppercase">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
+</span>
+                        Enterprise Grade Solutions
+                    </div>
+<h1 class="text-5xl lg:text-7xl font-black text-white leading-[1.1] tracking-tight">
+                        Precision IT Strategy for the <span class="text-accent">Modern Enterprise</span>
+</h1>
+<p class="text-lg text-slate-400 max-w-xl leading-relaxed">
+                        We bridge the gap between complex infrastructure and business-critical outcomes. High-performance consulting for global scale and digital resilience.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-accent text-primary px-8 py-4 rounded-lg font-bold hover:bg-cyan-400 transition-all flex items-center gap-2 group">
+                            Book a Consultation
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="bg-slate-custom text-white border border-border-custom px-8 py-4 rounded-lg font-bold hover:bg-slate-700 transition-all">
+                            View Services
+                        </button>
+</div>
+</div>
+<div class="relative hidden lg:block">
+<div class="absolute -inset-4 bg-accent/20 blur-3xl rounded-full opacity-30"></div>
+<div class="relative rounded-2xl overflow-hidden border border-border-custom bg-slate-custom/50 aspect-square shadow-2xl shadow-black/50">
+<img alt="Abstract digital network visualization" class="w-full h-full object-cover opacity-80" data-alt="Abstract glowing blue digital network connectivity lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYboHYnph19RXSqZVjsxJfNl3CWkJUq6azJytzo_g2CWNJxKSJkBkGu-nXL1H-OYNqUv1DB2RpfyvYzTRcL9skbhxqAA1YDfszYYG7ubX4ko8eHEbZcW4AU3pxsxjVz8u-Ogf2X0eNi7kTgp0tlxdY6Sn8F5qNiFoz2VmfPGtGZd7fwbSHykcOS732tekFBMq2kf-4wk-N2qwyV6G7_DJcA0WD4wbRHd0uGwz9AdvtNQt53lcox5MG_S04d2BtgjqwwzNwT-7Q-bo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-24 bg-white dark:bg-background-light" id="services">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center max-w-3xl mx-auto mb-20">
+<h2 class="text-primary text-4xl font-extrabold mb-6 tracking-tight">Enterprise Core Competencies</h2>
+<div class="h-1.5 w-20 bg-accent mx-auto rounded-full mb-8"></div>
+<p class="text-slate-600 text-lg">Delivering robust technical leadership and strategic implementation across critical IT domains.</p>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<!-- Card 1 -->
+<div class="group bg-white p-10 rounded-xl border border-slate-200 shadow-sm hover:shadow-xl hover:border-accent/30 transition-all duration-300">
+<div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-accent text-3xl">query_stats</span>
+</div>
+<h3 class="text-2xl font-bold text-primary mb-4">IT Strategy</h3>
+<p class="text-slate-600 leading-relaxed mb-6">Aligning technology investments with long-term business goals. We provide the roadmap for sustainable digital growth.</p>
+<ul class="space-y-3 text-sm text-slate-500 font-medium">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> Governance &amp; Risk Compliance</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> Technical Debt Assessment</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> Budget Optimization (OpEx/CapEx)</li>
+</ul>
+</div>
+<!-- Card 2 -->
+<div class="group bg-white p-10 rounded-xl border border-slate-200 shadow-sm hover:shadow-xl hover:border-accent/30 transition-all duration-300">
+<div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-accent text-3xl">cloud_done</span>
+</div>
+<h3 class="text-2xl font-bold text-primary mb-4">Cloud Infrastructure</h3>
+<p class="text-slate-600 leading-relaxed mb-6">Scalable, resilient architecture for global operations. Migrating legacy systems to cloud-native environments.</p>
+<ul class="space-y-3 text-sm text-slate-500 font-medium">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> Multi-Cloud &amp; Hybrid Deployment</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> Serverless &amp; Microservices</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> Automated CI/CD Pipelines</li>
+</ul>
+</div>
+<!-- Card 3 -->
+<div class="group bg-white p-10 rounded-xl border border-slate-200 shadow-sm hover:shadow-xl hover:border-accent/30 transition-all duration-300">
+<div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-accent text-3xl">admin_panel_settings</span>
+</div>
+<h3 class="text-2xl font-bold text-primary mb-4">Cybersecurity</h3>
+<p class="text-slate-600 leading-relaxed mb-6">Proactive threat mitigation and data integrity. We defend your digital assets against evolving global threats.</p>
+<ul class="space-y-3 text-sm text-slate-500 font-medium">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> Zero-Trust Architecture</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> Vulnerability Management</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> Incident Response Planning</li>
+</ul>
+</div>
+<!-- Card 4 -->
+<div class="group bg-white p-10 rounded-xl border border-slate-200 shadow-sm hover:shadow-xl hover:border-accent/30 transition-all duration-300">
+<div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-accent text-3xl">rebase_edit</span>
+</div>
+<h3 class="text-2xl font-bold text-primary mb-4">Digital Transformation</h3>
+<p class="text-slate-600 leading-relaxed mb-6">Modernizing legacy systems for the digital age. Automating workflows to enhance productivity and CX.</p>
+<ul class="space-y-3 text-sm text-slate-500 font-medium">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> Legacy System Refactoring</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> AI &amp; Machine Learning Integration</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-lg">check_circle</span> Data Warehousing &amp; Analytics</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Methodology Section -->
+<section class="py-24 bg-background-dark text-white border-y border-border-custom" id="methodology">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
+<div class="max-w-xl">
+<h2 class="text-4xl font-extrabold mb-4 tracking-tight">Our Methodology</h2>
+<p class="text-slate-400">A structured approach to technical excellence, ensuring every project delivers measurable business impact.</p>
+</div>
+<div class="hidden md:block h-px flex-1 bg-border-custom mx-12 mb-6"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 relative">
+<!-- Steps -->
+<div class="relative z-10 space-y-4">
+<div class="text-6xl font-black text-accent/20 mb-2">01</div>
+<h4 class="text-xl font-bold">Discovery</h4>
+<p class="text-sm text-slate-400 leading-relaxed">In-depth auditing of current systems, culture, and business requirements.</p>
+</div>
+<div class="relative z-10 space-y-4">
+<div class="text-6xl font-black text-accent/20 mb-2">02</div>
+<h4 class="text-xl font-bold">Strategy</h4>
+<p class="text-sm text-slate-400 leading-relaxed">Designing a customized roadmap with clear KPIs and risk mitigation strategies.</p>
+</div>
+<div class="relative z-10 space-y-4">
+<div class="text-6xl font-black text-accent/20 mb-2">03</div>
+<h4 class="text-xl font-bold">Implementation</h4>
+<p class="text-sm text-slate-400 leading-relaxed">Agile execution with continuous feedback loops and rigorous quality assurance.</p>
+</div>
+<div class="relative z-10 space-y-4">
+<div class="text-6xl font-black text-accent/20 mb-2">04</div>
+<h4 class="text-xl font-bold">Optimization</h4>
+<p class="text-sm text-slate-400 leading-relaxed">Post-launch monitoring, performance tuning, and scaling as requirements evolve.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Case Studies Section -->
+<section class="py-24 bg-primary" id="case-studies">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-16">
+<h2 class="text-3xl font-bold text-white mb-2">Proven Outcomes</h2>
+<p class="text-slate-400">Deep dives into recent enterprise partner transformations.</p>
+</div>
+<div class="grid lg:grid-cols-2 gap-10">
+<!-- Project 1 -->
+<div class="group bg-slate-custom rounded-xl p-8 border border-border-custom hover:border-accent/40 transition-all flex flex-col md:flex-row gap-8 items-start shadow-2xl">
+<div class="w-full md:w-48 h-48 bg-background-dark rounded-lg flex-shrink-0 overflow-hidden">
+<img alt="Global Logistics Case Study" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Digital dashboard showing global shipping routes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXKIP07fErfoP49hnJlMErHV79N_0rn-50ge9ylOOmwjsmvgJTjGwAP6BQ7tc2CAN9rdJilYW7B1Ox4h0A4K0EcA5rCjzoi8C8Q-Ne0qXT8hfkoIWI53L8fEgPpbVyUnIc6s6wBAWmLNAk_svEKBds4oF6SDIryIbyHeGVhdp_AvXq-unqRgcFcAJB_AbkUZlb5rwtFUAs072x12MtNOckbk0Kps3bsOsRugUmDfT203G0d2nKdiGFBz1EppsH-mFztYGiVBgZJv8"/>
+</div>
+<div class="space-y-4">
+<span class="text-accent text-xs font-bold uppercase tracking-widest">Global Logistics Hub</span>
+<h3 class="text-xl font-bold text-white">Cloud Migration &amp; Automation</h3>
+<div class="space-y-2 text-sm">
+<p class="text-slate-400"><strong class="text-slate-200">Problem:</strong> Legacy systems causing 15% downtime during peak hours.</p>
+<p class="text-slate-400"><strong class="text-slate-200">Solution:</strong> AWS serverless migration with automated load balancing.</p>
+<p class="text-slate-300 font-semibold italic">Outcome: 99.99% uptime and 30% reduction in OpEx.</p>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group bg-slate-custom rounded-xl p-8 border border-border-custom hover:border-accent/40 transition-all flex flex-col md:flex-row gap-8 items-start shadow-2xl">
+<div class="w-full md:w-48 h-48 bg-background-dark rounded-lg flex-shrink-0 overflow-hidden">
+<img alt="FinTech Infrastructure" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Modern financial data analytics screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA09Bi-NEDmy9YgjgEZh2U0oPwdFhCV3c4SpwAGVUuRNxvacNiDlmqB-nOahgZXNVqdj4yiHC6Mt5QaR8wu3ql8_YiQo3QjOLhNTQuQiCVim93gSV7s6YL2S449X7i14Bw06_dcjH_QmmRLnsD7qbDrCgy3mcRWC741C3t_nkQSHa9yMgfmsbSbgxYH0LLoBW_VVGlyX5iZTKnU-D099Dtsz3_Jw29UlJhOfFKD14E6sPvtv2w5gfdUnViXNLkq4KZSk0xRq3QQOes"/>
+</div>
+<div class="space-y-4">
+<span class="text-accent text-xs font-bold uppercase tracking-widest">FinTech Disruptor</span>
+<h3 class="text-xl font-bold text-white">Security Hardening</h3>
+<div class="space-y-2 text-sm">
+<p class="text-slate-400"><strong class="text-slate-200">Problem:</strong> Frequent SQL injection attempts and credential stuffing.</p>
+<p class="text-slate-400"><strong class="text-slate-200">Solution:</strong> Zero-Trust IAM and WAF orchestration implementation.</p>
+<p class="text-slate-300 font-semibold italic">Outcome: Zero successful breaches in 24 months post-deployment.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-3 gap-8">
+<div class="p-8 rounded-xl border border-slate-100 bg-slate-50/50 flex flex-col justify-between">
+<p class="text-slate-600 italic leading-relaxed mb-8">"Cass IT didn't just give us a report; they stayed until our infrastructure was actually stable. Their strategic insight is unmatched."</p>
+<div class="flex items-center gap-4">
+<div class="size-10 bg-primary text-white flex items-center justify-center rounded-full font-bold">RK</div>
+<div>
+<h5 class="text-sm font-bold text-primary">Robert K.</h5>
+<p class="text-xs text-slate-400 uppercase">CTO, Vertex Solutions</p>
+</div>
+</div>
+</div>
+<div class="p-8 rounded-xl border border-slate-100 bg-slate-50/50 flex flex-col justify-between">
+<p class="text-slate-600 italic leading-relaxed mb-8">"The transition to microservices was terrifying until Cass IT took over the architecture design. The results speak for themselves."</p>
+<div class="flex items-center gap-4">
+<div class="size-10 bg-accent text-primary flex items-center justify-center rounded-full font-bold">SM</div>
+<div>
+<h5 class="text-sm font-bold text-primary">Sarah M.</h5>
+<p class="text-xs text-slate-400 uppercase">Director of IT, NexGen</p>
+</div>
+</div>
+</div>
+<div class="p-8 rounded-xl border border-slate-100 bg-slate-50/50 flex flex-col justify-between">
+<p class="text-slate-600 italic leading-relaxed mb-8">"They are the partner you want when stakes are high. Precise, professional, and exceptionally knowledgeable about cloud security."</p>
+<div class="flex items-center gap-4">
+<div class="size-10 bg-slate-200 text-primary flex items-center justify-center rounded-full font-bold">JA</div>
+<div>
+<h5 class="text-sm font-bold text-primary">James A.</h5>
+<p class="text-xs text-slate-400 uppercase">VP Engineering, Solari</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="relative py-20 px-6 overflow-hidden">
+<div class="max-w-7xl mx-auto rounded-3xl overflow-hidden bg-gradient-to-r from-accent to-primary p-12 md:p-20 relative">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 100 100">
+<path d="M0 100 L100 0 L100 100 Z" fill="white"></path>
+</svg>
+</div>
+<div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="text-center md:text-left max-w-2xl">
+<h2 class="text-4xl md:text-5xl font-black text-white mb-6 leading-tight">Let’s Talk About Your Technology Challenges</h2>
+<p class="text-lg text-white/80 font-medium">Ready to stabilize, secure, and scale your infrastructure? Our senior consultants are ready to assist.</p>
+</div>
+<div class="flex-shrink-0">
+<button class="bg-white text-primary px-10 py-5 rounded-xl font-black text-lg shadow-2xl hover:bg-slate-50 hover:-translate-y-1 transition-all active:scale-95">
+                            Schedule Your Audit
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary pt-20 pb-10 border-t border-border-custom">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-12 mb-20">
+<div class="col-span-2 space-y-6">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 bg-accent flex items-center justify-center rounded-md">
+<span class="material-symbols-outlined text-primary text-sm font-bold">account_tree</span>
+</div>
+<h2 class="text-lg font-extrabold text-white tracking-tight uppercase italic">Cass <span class="text-accent not-italic">IT</span></h2>
+</div>
+<p class="text-slate-400 max-w-xs text-sm leading-relaxed">
+                    Elevating enterprise standards through precise technical strategy and architectural excellence.
+                </p>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Expertise</h4>
+<ul class="space-y-4 text-sm text-slate-400">
+<li><a class="hover:text-accent transition-colors" href="#">Infrastructure</a></li>
+<li><a class="hover:text-accent transition-colors" href="#">Governance</a></li>
+<li><a class="hover:text-accent transition-colors" href="#">Cybersecurity</a></li>
+<li><a class="hover:text-accent transition-colors" href="#">Transformation</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Company</h4>
+<ul class="space-y-4 text-sm text-slate-400">
+<li><a class="hover:text-accent transition-colors" href="#">Our Story</a></li>
+<li><a class="hover:text-accent transition-colors" href="#">Methodology</a></li>
+<li><a class="hover:text-accent transition-colors" href="#">Case Studies</a></li>
+<li><a class="hover:text-accent transition-colors" href="#">Careers</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between pt-10 border-t border-border-custom gap-6">
+<p class="text-xs text-slate-500">© 2024 Cass IT Consulting Group. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="text-xs text-slate-500 hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="text-xs text-slate-500 hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="text-xs text-slate-500 hover:text-white transition-colors" href="#">Cookie Settings</a>
+</div>
+</div>
+</footer>
+</body></html>

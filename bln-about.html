@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html class="dark no-js" lang="en">
+<head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+<meta charset="utf-8"/>
+<script>document.documentElement.classList.remove('no-js');</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About BLN Infrastructure Group — Founded on Resilience</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link rel="icon" href="bln-1.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="bln-3.png"/>
+<link rel="apple-touch-icon" href="bln-1.png"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "surface-void": "#08090A",
+        "surface": "#111317",
+        "surface-graphite": "#1B1D21",
+        "surface-container": "#1e2024",
+        "surface-container-low": "#1a1c20",
+        "surface-border": "#282B30",
+        "warm-off-white": "#F4F2ED",
+        "on-surface": "#e2e2e8",
+        "on-surface-variant": "#d2c5b0",
+        "outline": "#9b8f7d",
+        "secondary": "#c3c7cd",
+        "primary": "#f2bf56",
+        "primary-container": "#c99a35",
+        "gold-light": "#E0B75D",
+        "gold-dim": "#8A6820"
+      },
+      borderRadius: { DEFAULT: "0px", lg: "0px", xl: "0px", full: "9999px" },
+      spacing: {
+        "margin-mobile": "1.25rem",
+        "margin-tablet": "2.5rem",
+        "margin-desktop": "4rem",
+        "section-sm": "5rem",
+        "section-md": "8rem",
+        "section-lg": "11rem"
+      },
+      fontFamily: {
+        "display": ["Manrope"],
+        "headline": ["Manrope"],
+        "body": ["Inter"],
+        "label": ["Space Grotesk"]
+      }
+    }
+  }
+};
+</script>
+<style>
+  html,body{margin:0;padding:0;scroll-behavior:smooth;}
+  body{background:#111317;overscroll-behavior:none;}
+  ::-webkit-scrollbar{width:0;height:0;display:none;}
+  .reveal{opacity:1;transform:none;}
+  .js-anim .reveal{opacity:0;transform:translateY(28px);transition:opacity 0.9s cubic-bezier(.16,.8,.24,1),transform 0.9s cubic-bezier(.16,.8,.24,1);}
+  .js-anim .reveal.in{opacity:1;transform:translateY(0);}
+  .reveal-delay-1{transition-delay:0.08s;}
+  .reveal-delay-2{transition-delay:0.16s;}
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased"><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+
+<header class="fixed top-0 left-0 w-full z-50 bg-surface-void/85 backdrop-blur-md border-b border-surface-border">
+  <div class="h-20 max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between">
+    <a class="flex items-center group" href="bln.html">
+      <img src="bln-2.png" alt="BLN Infrastructure Group" class="h-10 w-auto object-contain transition-opacity group-hover:opacity-80"/>
+    </a>
+    <nav class="hidden lg:flex items-center gap-10 h-full">
+      <a class="font-label text-xs uppercase tracking-[0.18em] py-2 text-on-surface-variant hover:text-warm-off-white transition-colors" href="bln.html">Home</a>
+      <a class="font-label text-xs uppercase tracking-[0.18em] py-2 text-primary border-b border-primary" href="bln-about.html">About</a>
+      <a class="font-label text-xs uppercase tracking-[0.18em] py-2 text-on-surface-variant hover:text-warm-off-white transition-colors" href="bln-projects.html">Projects</a>
+    </nav>
+    <button aria-expanded="false" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 border border-surface-border text-warm-off-white hover:border-primary-container transition-colors" id="mobile-menu-btn"><span class="material-symbols-outlined text-[22px]" id="mobile-menu-icon">menu</span></button>
+    <a class="hidden sm:inline-flex items-center justify-center bg-primary-container hover:bg-gold-light text-surface-void font-label text-xs font-medium uppercase tracking-[0.16em] px-6 h-10 transition-colors duration-150" href="#contact">Enquire</a>
+  </div>
+</header>
+<div class="hidden lg:hidden fixed top-20 left-0 w-full z-40 bg-surface-void border-b border-surface-border max-h-[calc(100vh-5rem)] overflow-y-auto" id="mobile-menu">
+  <nav class="flex flex-col px-margin-mobile pt-4 pb-10">
+    <a class="flex items-baseline gap-4 py-4 border-b border-surface-border group" href="bln.html"><span class="font-label text-xs text-primary">01</span><span class="font-headline text-2xl font-semibold tracking-tight text-warm-off-white group-hover:text-primary transition-colors">Home</span></a>
+    <a class="flex items-baseline gap-4 py-4 border-b border-surface-border group" href="bln-about.html"><span class="font-label text-xs text-primary">02</span><span class="font-headline text-2xl font-semibold tracking-tight text-primary transition-colors">About</span></a>
+    <a class="flex items-baseline gap-4 py-4 border-b border-surface-border group" href="bln-projects.html"><span class="font-label text-xs text-primary">03</span><span class="font-headline text-2xl font-semibold tracking-tight text-warm-off-white group-hover:text-primary transition-colors">Projects</span></a>
+    <a class="mt-8 inline-flex items-center justify-center bg-primary-container hover:bg-gold-light text-surface-void font-label text-xs font-medium uppercase tracking-[0.16em] px-8 h-12 w-full transition-colors duration-150" href="#contact">Enquire</a>
+  </nav>
+</div>
+
+<main class="w-full pt-20">
+
+<!-- ============================== 01 HERO ============================== -->
+<section class="w-full bg-surface relative overflow-hidden py-section-sm border-b border-surface-border">
+  <div class="absolute inset-0 opacity-[0.03] pointer-events-none select-none flex items-center justify-center overflow-hidden">
+    <span class="font-display text-[16vw] font-bold tracking-tighter text-warm-off-white whitespace-nowrap">MONUMENTAL</span>
+  </div>
+  <div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin-desktop relative z-10">
+    <div class="max-w-4xl space-y-8 reveal in">
+      <div class="inline-flex items-center gap-3 px-3.5 py-1.5 bg-surface-graphite border border-surface-border w-fit">
+        <span class="w-1.5 h-1.5 bg-primary"></span>
+        <span class="font-label text-xs text-primary uppercase tracking-[0.18em]">01 // Enterprise Profile &amp; Pedigree</span>
+      </div>
+      <h1 class="font-display text-[2.5rem] sm:text-[3.75rem] lg:text-[4.5rem] font-semibold text-warm-off-white tracking-tight leading-[1.02]">
+        Founded on resilience.<br/><span class="text-primary">Driven by precision.</span>
+      </h1>
+      <p class="font-body text-lg text-on-surface-variant max-w-2xl leading-relaxed">
+        BLN Infrastructure Group (Pty) Ltd operates as a unified Pan-African sovereign infrastructure consortium — consolidating civil megastructures, structural engineering, turnkey procurement, and bulk material logistics into one integrated lifecycle.
+      </p>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-8 pt-8 border-t border-surface-border">
+        <div>
+          <span class="font-label text-[0.7rem] text-outline uppercase block mb-1">Incorporation</span>
+          <span class="font-headline text-2xl font-semibold text-warm-off-white block">2014</span>
+        </div>
+        <div>
+          <span class="font-label text-[0.7rem] text-outline uppercase block mb-1">CIDB Classification</span>
+          <span class="font-headline text-2xl font-semibold text-primary block">9CE / 9GB</span>
+        </div>
+        <div>
+          <span class="font-label text-[0.7rem] text-outline uppercase block mb-1">Transformation</span>
+          <span class="font-headline text-2xl font-semibold text-warm-off-white block">Level 1</span>
+        </div>
+        <div>
+          <span class="font-label text-[0.7rem] text-outline uppercase block mb-1">Safety Record</span>
+          <span class="font-headline text-2xl font-semibold text-primary block">0.00 LTIFR</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 02 SOVEREIGN INTEGRATION ============================== -->
+<section class="w-full bg-surface-void py-section-md border-b border-surface-border">
+  <div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin-desktop">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+      <div class="lg:col-span-7 reveal">
+        <div class="relative group overflow-hidden border border-surface-border bg-surface-graphite">
+          <img class="w-full h-[420px] md:h-[560px] object-cover filter grayscale contrast-125 transition-transform duration-[1400ms] ease-out group-hover:scale-[1.04]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5wPfZT3VR_G_wBnSDRCkg72mO7I9gCvI4f84W6rimlNwoNVMtNtR1NG7g9qrRtjrw3uG6HyVIBKU3nSZ_pSV_qH75Apa6CSiG_PmYIFqn_a8B275u2_Czt9bQWaUwkgeKq2urqGbj7hrf0ceXSfuliJc8WROyn3AAqbnKk5ROUd55k0CjmUjIZdRWzMB2pVSKA0gtkJ_8zC3cqIIcjBH2yrZQKLxvC4GNi8sIFW187VRCVHDjXZCSbg" alt="Engineers reviewing structural blueprints on an active viaduct bridge site at dusk"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-surface-void via-surface-void/30 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6 flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-t border-surface-border/80 pt-4 bg-surface-void/90 p-4">
+            <div>
+              <span class="font-label text-[0.7rem] text-outline uppercase block">Field Leadership</span>
+              <span class="font-headline text-lg text-warm-off-white font-medium block">Executive Engineering Oversight</span>
+            </div>
+            <span class="font-label text-[0.7rem] text-primary font-medium">100% Spec Conformance</span>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-5 space-y-8 reveal reveal-delay-1">
+        <div class="space-y-4">
+          <span class="font-label text-xs text-primary uppercase tracking-[0.18em] block">[ 02 // Sovereign Integration ]</span>
+          <h2 class="font-display text-[2rem] md:text-[2.5rem] text-warm-off-white font-semibold leading-[1.1]">One Group. End-to-End Built Environment Sovereignty.</h2>
+        </div>
+        <div class="space-y-5 font-body text-[1.0625rem] text-on-surface-variant leading-relaxed">
+          <p>Fragmented infrastructure execution compromises timeline predictability, structural integrity, and public trust. BLN was conceived to eliminate friction between architectural ambition, civil engineering realities, and material supply chains.</p>
+        </div>
+        <p class="text-warm-off-white font-medium pl-5 border-l-2 border-primary font-body leading-relaxed">
+          "We do not merely assemble steel and pour reinforced concrete; we curate the physical backbone of commercial commerce and communal mobility for centuries."
+        </p>
+        <div class="pt-4 flex items-center gap-10">
+          <div>
+            <span class="font-label text-[0.7rem] text-outline uppercase block mb-1">Structural Warranty</span>
+            <span class="font-headline text-xl text-warm-off-white font-semibold block">50+ Yrs</span>
+          </div>
+          <div class="w-px h-10 bg-surface-border"></div>
+          <div>
+            <span class="font-label text-[0.7rem] text-outline uppercase block mb-1">Local Content</span>
+            <span class="font-headline text-xl text-primary font-semibold block">78.4%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 03 VISION & OBJECTIVES ============================== -->
+<section class="w-full bg-surface relative py-section-md border-b border-surface-border overflow-hidden">
+  <div class="absolute inset-0 flex flex-col justify-center items-center opacity-[0.03] pointer-events-none select-none z-0">
+    <span class="font-display text-[10vw] font-bold text-warm-off-white leading-none whitespace-nowrap tracking-tighter">Purpose. Solidity. Expansion.</span>
+  </div>
+  <div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin-desktop relative z-10">
+    <div class="mb-16 pb-6 border-b border-surface-border space-y-4 reveal">
+      <span class="font-label text-xs text-primary uppercase tracking-[0.18em] block">[ 03 // Strategic Horizon ]</span>
+      <h2 class="font-display text-[2.25rem] md:text-[2.75rem] text-warm-off-white font-semibold tracking-tight">Institutional Vision &amp; Objectives</h2>
+    </div>
+    <div class="bg-surface-graphite border border-surface-border p-8 md:p-14 mb-16 relative reveal reveal-delay-1">
+      <div class="absolute top-0 left-0 w-1.5 h-full bg-primary"></div>
+      <div class="max-w-4xl space-y-6">
+        <span class="font-label text-xs text-primary uppercase tracking-widest block">Formal Corporate Mandate // Verbatim Objective</span>
+        <blockquote class="font-display text-[1.5rem] md:text-[2rem] text-warm-off-white font-medium leading-snug">
+          "BLN's long-term objective is to establish itself as a respected and competitive construction and infrastructure company in South Africa with the capacity to participate across the broader African market."
+        </blockquote>
+        <span class="font-label text-xs text-primary uppercase font-bold block">BLN Board of Directors // Strategic Charter &amp; Governance Resolution</span>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-surface-border border-t border-surface-border reveal reveal-delay-2">
+      <div class="pt-8 pb-8 md:pr-10 space-y-4">
+        <span class="font-label text-xs text-primary block">OBJ // 01</span>
+        <h3 class="font-headline text-xl text-warm-off-white font-medium">Domestic Market Primacy</h3>
+        <p class="font-body text-on-surface-variant leading-relaxed">Consolidation of grade 9CE/GB civil frameworks throughout South Africa's provincial road, stormwater, bulk water, and high-density transport nodes.</p>
+      </div>
+      <div class="pt-8 pb-8 md:px-10 space-y-4">
+        <span class="font-label text-xs text-primary block">OBJ // 02</span>
+        <h3 class="font-headline text-xl text-warm-off-white font-medium">Pan-African Capacity</h3>
+        <p class="font-body text-on-surface-variant leading-relaxed">Exporting heavy structural engineering and modular fabrication capabilities across SADC growth corridors and regional energy grids.</p>
+      </div>
+      <div class="pt-8 pb-8 md:pl-10 space-y-4">
+        <span class="font-label text-xs text-primary block">OBJ // 03</span>
+        <h3 class="font-headline text-xl text-warm-off-white font-medium">Autonomous Supply Chain</h3>
+        <p class="font-body text-on-surface-variant leading-relaxed">Vertical self-sufficiency in aggregates, precision steel milling, and internal earthmoving logistics to eliminate contractor delays.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 04 CORE VALUES ============================== -->
+<section class="w-full bg-surface-void py-section-md border-b border-surface-border">
+  <div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin-desktop">
+    <div class="mb-16 pb-6 border-b border-surface-border flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+      <div class="space-y-4">
+        <span class="font-label text-xs text-primary uppercase tracking-[0.18em] block">[ 04 // Operational Constitution ]</span>
+        <h2 class="font-display text-[2.25rem] md:text-[2.75rem] text-warm-off-white font-semibold tracking-tight">Core Values &amp; Structural Manifesto</h2>
+      </div>
+      <span class="font-label text-[0.7rem] text-outline uppercase max-w-xs md:text-right">The uncompromising tenets governing all BLN civils &amp; fabrication sites</span>
+    </div>
+    <div class="border-t border-surface-border divide-y divide-surface-border reveal reveal-delay-1">
+      <div class="py-8 md:py-9 grid grid-cols-1 md:grid-cols-12 gap-y-3 md:gap-x-12 items-baseline group hover:bg-surface-graphite/30 transition-colors px-2">
+        <div class="md:col-span-3 flex items-center gap-4">
+          <span class="font-label text-xs text-primary font-medium tracking-wider">01</span>
+          <span class="font-headline text-lg text-warm-off-white font-semibold group-hover:text-primary transition-colors">Integrity</span>
+        </div>
+        <div class="md:col-span-9">
+          <p class="font-body text-on-surface-variant leading-relaxed">Transparent fiduciary governance, unyielding contractual compliance, and uncompromising bill-of-quantities honesty on every institutional and municipal work.</p>
+        </div>
+      </div>
+      <div class="py-8 md:py-9 grid grid-cols-1 md:grid-cols-12 gap-y-3 md:gap-x-12 items-baseline group hover:bg-surface-graphite/30 transition-colors px-2">
+        <div class="md:col-span-3 flex items-center gap-4">
+          <span class="font-label text-xs text-primary font-medium tracking-wider">02</span>
+          <span class="font-headline text-lg text-warm-off-white font-semibold group-hover:text-primary transition-colors">Quality</span>
+        </div>
+        <div class="md:col-span-9">
+          <p class="font-body text-on-surface-variant leading-relaxed">Adherence to SABS, SANS 1200, and ISO 9001:2015 specifications — continuous concrete slump sampling and ultrasonic steel weld inspection on every active site.</p>
+        </div>
+      </div>
+      <div class="py-8 md:py-9 grid grid-cols-1 md:grid-cols-12 gap-y-3 md:gap-x-12 items-baseline group hover:bg-surface-graphite/30 transition-colors px-2">
+        <div class="md:col-span-3 flex items-center gap-4">
+          <span class="font-label text-xs text-primary font-medium tracking-wider">03</span>
+          <span class="font-headline text-lg text-warm-off-white font-semibold group-hover:text-primary transition-colors">Reliability</span>
+        </div>
+        <div class="md:col-span-9">
+          <p class="font-body text-on-surface-variant leading-relaxed">Critical-path project management driven by empirical resource forecasting, mitigating wet-weather downshifts through proactive fleet staging.</p>
+        </div>
+      </div>
+      <div class="py-8 md:py-9 grid grid-cols-1 md:grid-cols-12 gap-y-3 md:gap-x-12 items-baseline group hover:bg-surface-graphite/30 transition-colors px-2">
+        <div class="md:col-span-3 flex items-center gap-4">
+          <span class="font-label text-xs text-primary font-medium tracking-wider">04</span>
+          <span class="font-headline text-lg text-warm-off-white font-semibold group-hover:text-primary transition-colors">Innovation</span>
+        </div>
+        <div class="md:col-span-9">
+          <p class="font-body text-on-surface-variant leading-relaxed">Integration of Building Information Modeling (BIM 5D) and drone photogrammetric telemetry that optimize lifecycle maintenance for public infrastructure.</p>
+        </div>
+      </div>
+      <div class="py-8 md:py-9 grid grid-cols-1 md:grid-cols-12 gap-y-3 md:gap-x-12 items-baseline group hover:bg-surface-graphite/30 transition-colors px-2">
+        <div class="md:col-span-3 flex items-center gap-4">
+          <span class="font-label text-xs text-primary font-medium tracking-wider">05</span>
+          <span class="font-headline text-lg text-warm-off-white font-semibold group-hover:text-primary transition-colors">Excellence</span>
+        </div>
+        <div class="md:col-span-9">
+          <p class="font-body text-on-surface-variant leading-relaxed">Crafting infrastructure that commands civic respect — bold brutalist geometries and unblemished architectural steel, treated as civic monuments.</p>
+        </div>
+      </div>
+      <div class="py-8 md:py-9 grid grid-cols-1 md:grid-cols-12 gap-y-3 md:gap-x-12 items-baseline group hover:bg-surface-graphite/30 transition-colors px-2">
+        <div class="md:col-span-3 flex items-center gap-4">
+          <span class="font-label text-xs text-primary font-medium tracking-wider">06</span>
+          <span class="font-headline text-lg text-warm-off-white font-semibold group-hover:text-primary transition-colors">Safety</span>
+        </div>
+        <div class="md:col-span-9">
+          <p class="font-body text-on-surface-variant leading-relaxed">Zero Harm mandate. Full enforcement of the OHSA (85 of 1993) and Construction Regulations 2014, backed by certified ISO 45001 safety managers.</p>
+        </div>
+      </div>
+      <div class="py-8 md:py-9 grid grid-cols-1 md:grid-cols-12 gap-y-3 md:gap-x-12 items-baseline group hover:bg-surface-graphite/30 transition-colors px-2">
+        <div class="md:col-span-3 flex items-center gap-4">
+          <span class="font-label text-xs text-primary font-medium tracking-wider">07</span>
+          <span class="font-headline text-lg text-warm-off-white font-semibold group-hover:text-primary transition-colors">Sustainability</span>
+        </div>
+        <div class="md:col-span-9">
+          <p class="font-body text-on-surface-variant leading-relaxed">Ecological remediation, low-carbon geopolymer mixes, and storm water run-off attenuation — leaving the geological surrounding stable and fortified.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 05 GOVERNANCE & COMPLIANCE ============================== -->
+<section class="w-full bg-surface py-section-md border-b border-surface-border">
+  <div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin-desktop">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+      <div class="lg:col-span-6 space-y-8 reveal">
+        <div class="space-y-4">
+          <span class="font-label text-xs text-primary uppercase tracking-[0.18em] block">[ 05 // Compliance &amp; Statutory Fiduciary ]</span>
+          <h2 class="font-display text-[2rem] md:text-[2.5rem] text-warm-off-white font-semibold leading-tight">South African Statutory Framework</h2>
+          <p class="font-body text-on-surface-variant leading-relaxed">BLN operates in strict accord with the regulatory structures that anchor South African infrastructure development, safeguarding public funds through independent audit protocols.</p>
+        </div>
+        <ul class="space-y-5 border-t border-surface-border pt-8">
+          <li class="flex items-start gap-4">
+            <span class="w-1.5 h-1.5 bg-primary mt-2.5 shrink-0"></span>
+            <div>
+              <span class="font-label text-[0.7rem] text-warm-off-white block font-medium tracking-wider">Construction Industry Development Board (CIDB)</span>
+              <p class="font-body text-sm text-secondary mt-1">Certified Grade 9CE (Civil Engineering) and Grade 9GB (General Building), enabling unconstrained public and private tender thresholds.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <span class="w-1.5 h-1.5 bg-primary mt-2.5 shrink-0"></span>
+            <div>
+              <span class="font-label text-[0.7rem] text-warm-off-white block font-medium tracking-wider">B-BBEE Level 1 Sovereign Participation</span>
+              <p class="font-body text-sm text-secondary mt-1">135% procurement recognition factor, championing black economic transformation and community supplier development.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <span class="w-1.5 h-1.5 bg-primary mt-2.5 shrink-0"></span>
+            <div>
+              <span class="font-label text-[0.7rem] text-warm-off-white block font-medium tracking-wider">Occupational Health &amp; Safety (OHSA 85 of 1993)</span>
+              <p class="font-body text-sm text-secondary mt-1">Adherence to the national statutory baseline and ISO 45001 occupational safety certification.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <span class="w-1.5 h-1.5 bg-primary mt-2.5 shrink-0"></span>
+            <div>
+              <span class="font-label text-[0.7rem] text-warm-off-white block font-medium tracking-wider">National Environmental Management Act (NEMA)</span>
+              <p class="font-body text-sm text-secondary mt-1">Rigorous environmental impact mitigation and comprehensive rehabilitation planning for all earthworks.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="lg:col-span-6 flex flex-col justify-between space-y-8 reveal reveal-delay-1">
+        <div class="bg-surface-graphite border border-surface-border p-8 md:p-10 space-y-6">
+          <div class="flex items-center justify-between pb-4 border-b border-surface-border">
+            <span class="font-label text-xs text-primary uppercase">Governance &amp; Executive Oversight</span>
+            <span class="font-label text-[0.7rem] text-outline">King IV Aligned</span>
+          </div>
+          <h3 class="font-headline text-xl text-warm-off-white font-semibold">Transparent Leadership Architecture</h3>
+          <p class="font-body text-on-surface-variant leading-relaxed">The BLN Executive Committee balances registered Professional Engineers (PrEng — ECSA), certified Project Managers (PrCPM), chartered quantity surveyors, and legal procurement specialists.</p>
+          <div class="pt-4 border-t border-surface-border grid grid-cols-2 gap-y-3 font-label text-[0.7rem] uppercase text-on-surface-variant">
+            <span>Civil &amp; Geotech Ops</span><span class="text-right text-warm-off-white">ECSA / SACPCMP</span>
+            <span>Tender &amp; PPP Governance</span><span class="text-right text-warm-off-white">King IV / SAICA</span>
+            <span>SHEQ Administration</span><span class="text-right text-warm-off-white">ISO 45001 / 14001</span>
+            <span>Asset Supply Chain</span><span class="text-right text-warm-off-white">100% Owned Plant</span>
+          </div>
+        </div>
+        <div class="p-6 border-t border-surface-border flex items-center justify-between">
+          <div>
+            <span class="font-label text-[0.7rem] text-outline uppercase block">Active Delivery Capacity</span>
+            <span class="font-headline text-xl text-warm-off-white font-semibold block">R2.5B+</span>
+          </div>
+          <div class="text-right">
+            <span class="font-label text-[0.7rem] text-primary uppercase block">Concurrent Footprint</span>
+            <span class="font-label text-[0.7rem] text-warm-off-white block font-medium">9 Multi-Tier Sites</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 06 CLOSING CTA / FOOTER ============================== -->
+<section class="w-full bg-surface-graphite py-section-md" id="contact">
+  <div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin-desktop">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end pb-16 reveal">
+      <div class="lg:col-span-8 space-y-5">
+        <span class="font-label text-xs text-primary tracking-[0.2em] uppercase block">[ 06 // Engagement ]</span>
+        <h2 class="font-display text-[2.25rem] md:text-[3rem] text-warm-off-white font-semibold tracking-tight leading-tight">Consult with BLN on your next tier-1 megastructure.</h2>
+        <p class="font-body text-lg text-on-surface-variant max-w-xl leading-relaxed">Review our engineering capabilities or initiate an institutional tender discussion directly with our procurement board.</p>
+      </div>
+      <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-4 lg:items-end">
+        <a class="inline-flex items-center justify-center bg-primary-container hover:bg-gold-light text-surface-void font-label text-xs font-medium uppercase tracking-[0.15em] px-8 h-12 transition-colors duration-150 w-full sm:w-auto text-center" href="/#disciplines">Explore Disciplines</a>
+        <a class="inline-flex items-center justify-center border border-surface-border hover:border-primary-container text-warm-off-white font-label text-xs font-medium uppercase tracking-[0.15em] px-8 h-12 transition-colors duration-150 w-full sm:w-auto text-center" href="#" data-demo="true">Direct Procurement Desk</a>
+      </div>
+    </div>
+    <div class="pt-10 border-t border-surface-border flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div class="flex items-center gap-3.5">
+        <div class="w-9 h-9 border border-surface-border flex items-center justify-center bg-surface-void">
+          <span class="font-label text-[0.7rem] text-primary tracking-widest">BLN</span>
+        </div>
+        <span class="font-label text-[0.7rem] text-outline uppercase tracking-wider">BLN Infrastructure Group (Pty) Ltd</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-8 gap-y-2 font-label text-[0.7rem] text-outline uppercase tracking-wider">
+        <span>Reg 2014/192837/07</span>
+        <span>CIDB 9CE / 9GB</span>
+        <span>B-BBEE Level 1</span>
+        <span>Sandton, Johannesburg</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+  document.documentElement.classList.add('js-anim');
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+  // Safety net: never leave content permanently hidden if IO stalls (throttled/occluded tabs).
+  setTimeout(() => revealEls.forEach(el => el.classList.add('in')), 4000);
+
+  // Mobile menu
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const menuPanel = document.getElementById('mobile-menu');
+  const menuIcon = document.getElementById('mobile-menu-icon');
+  function closeMenu() {
+    menuPanel.classList.add('hidden');
+    menuIcon.textContent = 'menu';
+    menuBtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+  menuBtn.addEventListener('click', () => {
+    const isOpen = !menuPanel.classList.contains('hidden');
+    if (isOpen) { closeMenu(); return; }
+    menuPanel.classList.remove('hidden');
+    menuIcon.textContent = 'close';
+    menuBtn.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  });
+  menuPanel.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+</script>
+</body>
+</html>

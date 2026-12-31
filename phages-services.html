@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'; frame-src 'none'">
+<script>
+/* Portfolio mode. Keep submissions local. */
+document.addEventListener('submit',event=>event.preventDefault(),true);
+document.addEventListener('click',event=>{
+ if(event.target.closest('a[data-demo]')){event.preventDefault();alert('Portfolio demo. Contact links are disabled.')}
+},true);
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | Phage's Enterprise</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+
+
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#C4856D',
+                        'forest': '#2C3E33',
+                        'sand': '#F2F0E9',
+                        'off-white': '#FAF9F6',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F2F0E9;
+        }
+        h1, h2, h3, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<style id="pe-global">
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;padding:0;
+  font-family:'Inter',system-ui,sans-serif;
+  background:#f4f1ea;
+  color:#2d3a28;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,h5,.serif,.font-serif,.font-heading,.heading-serif{
+  font-family:'Playfair Display',serif;
+}
+/* cards that appear white in Tailwind get the cream bg */
+.bg-white, [class*="bg-white"]{background:#f4f1ea !important;}
+.bg-background-light,.bg-slate-100,.bg-f8f6f6,.bg-off-white\/50{background:#f4f1ea !important;}
+@media(prefers-color-scheme:dark){
+  body{background:#f4f1ea!important;color:#2d3a28!important;}
+  .dark\:bg-slate-900,.dark\:bg-background-dark,.dark\:text-slate-100{
+    background:#f4f1ea!important;color:#2d3a28!important;
+  }
+}
+.pe-nav-link{
+  color:rgba(45,40,40,.52);text-decoration:none;
+  font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;
+  transition:color .18s;
+}
+.pe-nav-link:hover,.pe-nav-link.active{color:#C4856D;}
+.pe-cta{
+  background:#2d3a28;color:#f4f1ea;
+  padding:11px 26px;font-size:11px;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;
+  text-decoration:none;transition:opacity .2s;
+}
+.pe-cta:hover{opacity:.86;}
+[data-fade]{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
+[data-fade].visible{opacity:1;transform:none;}
+</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100"><aside style="position:fixed;bottom:9px;left:10px;z-index:2147483600;padding:8px 13px;background:#121619;color:white;border-radius:18px;font:12px/1.3 system-ui;pointer-events:none">Portfolio demo · Sample details only</aside>
+<!-- PE-NAV-START -->
+<header style="position:fixed;inset:0 0 auto;z-index:300;display:flex;align-items:center;
+  justify-content:space-between;padding:16px 48px;
+  background:rgba(244,241,234,.97);backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(45,40,40,.08);">
+  <a href="phages.html" id="pe-logo" style="display:flex;align-items:center;gap:10px;text-decoration:none;outline:none;">
+    <svg width="22" height="22" viewBox="0 0 48 48" fill="#2d3a28" xmlns="http://www.w3.org/2000/svg">
+      <path d="M8.578 8.578C5.528 11.628 3.451 15.515 2.61 19.745c-.842 4.23-.41 8.616 1.24 12.601 1.651 3.985 4.447 7.392 8.033 9.788C15.47 44.53 19.687 45.81 24 45.81s8.53-1.28 12.117-3.676c3.586-2.396 6.382-5.803 8.032-9.788 1.651-3.985 2.083-8.37 1.241-12.601-.842-4.23-2.919-8.117-5.969-11.167L24 24 8.578 8.578Z"/>
+    </svg>
+    <span id="pe-logo-text" style="font-family:'Playfair Display',serif;font-size:15px;
+      letter-spacing:.12em;font-weight:500;text-transform:uppercase;color:#2d3a28;"></span>
+  </a>
+  <nav style="display:flex;gap:28px;"><a class="pe-nav-link" href="phages.html">Home</a><a class="pe-nav-link" href="phages-about.html">About</a><a class="pe-nav-link active" href="phages-services.html">Services</a><a class="pe-nav-link" href="phages-program.html">100 Client Program</a><a class="pe-nav-link" href="phages-portfolio.html">Portfolio</a><a class="pe-nav-link" href="phages-contact.html">Contact</a></nav>
+  <a href="phages-program.html" class="pe-cta">Apply Now</a>
+</header>
+<div style="height:76px;"></div>
+<!-- PE-NAV-END -->
+<script>
+(()=>{
+  const el=document.getElementById('pe-logo-text');
+  if(!el)return;
+  const full="Phage's Enterprise";
+  // unique staggered reveal: letters appear in a scrambled order then settle
+  const order=[...Array(full.length).keys()].sort(()=>Math.random()-.5);
+  const revealed=Array(full.length).fill(' ');
+  let i=0;
+  const tick=setInterval(()=>{
+    if(i>=order.length){clearInterval(tick);el.textContent=full;return;}
+    revealed[order[i]]=full[order[i]];
+    el.textContent=revealed.join('');
+    i++;
+  },38);
+})();
+</script>
+<div class="relative flex min-h-screen flex-col">
+<!-- Navbar -->
+
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative py-20 px-4">
+<div class="max-w-4xl mx-auto text-center">
+<div class="inline-block px-4 py-1 mb-8 border-b border-forest/20 text-forest text-[10px] font-bold uppercase tracking-[0.3em]">
+        Our Expertise
+    </div>
+<h1 class="text-5xl md:text-7xl font-medium mb-8 text-forest leading-tight">
+        What We <i class="font-serif italic text-primary">Build</i>
+</h1>
+<p class="text-lg text-forest/70 mb-12 max-w-2xl mx-auto leading-relaxed">
+        Every service is designed around one goal — technology that works the way your business actually works.
+    </p>
+<button class="px-10 py-4 bg-primary text-off-white font-bold uppercase text-[10px] tracking-widest hover:bg-forest transition-all shadow-xl shadow-primary/20">
+        View Our Services
+    </button>
+</div>
+</section>
+<!-- 100 Client Program Banner -->
+<div class="max-w-7xl mx-auto px-4 mb-16">
+<div class="bg-forest/5 border border-forest/10 rounded-none p-6 flex items-center justify-center gap-4 text-center max-w-4xl mx-auto"><span class="material-symbols-outlined text-primary">verified</span><p class="text-[11px] font-bold uppercase tracking-widest text-forest"><span class="text-primary">100 Client Program:</span> All services available at a discounted rate for accepted program businesses.</p></div>
+</div>
+<!-- Services List -->
+<div class="max-w-7xl mx-auto px-4 space-y-24 pb-24">
+<!-- SERVICE 1 -->
+<section class="space-y-8" id="websites">
+<div class="flex items-center gap-4">
+
+<h2 class="text-3xl font-serif text-forest mb-2">SERVICE 1 — Website &amp; Landing Pages</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-0 border border-forest/10">
+<!-- Starter -->
+<div class="bg-off-white/50 p-10 flex flex-col border-r border-forest/10 last:border-r-0 hover:bg-off-white transition-all">
+<div class="mb-6">
+<h3 class="text-xl font-serif text-forest mb-4">Starter</h3>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-black text-primary">R3,000</span>
+<span class="text-slate-500 text-sm font-medium">once-off</span>
+</div>
+</div>
+<ul class="space-y-3 mb-8 flex-1">
+<li class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Single page landing site
+                                </li>
+<li class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Mobile responsive design
+                                </li>
+<li class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Contact form integration
+                                </li>
+</ul>
+<div class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Maintenance from R800/mo</div>
+<button class="w-full py-4 border border-forest text-forest text-[10px] font-bold uppercase tracking-widest hover:bg-forest hover:text-off-white transition-all">Start a Project</button>
+</div>
+<!-- Standard -->
+<div class="bg-off-white/50 p-10 flex flex-col border-r border-forest/10 last:border-r-0 hover:bg-off-white transition-all">
+<div class="w-full py-4 bg-primary text-off-white text-[10px] font-bold uppercase tracking-widest hover:bg-forest transition-all">Popular</div>
+<div class="mb-6">
+<h3 class="text-xl font-serif text-forest mb-4">Standard</h3>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-black text-primary">R5,000</span>
+<span class="text-slate-500 text-sm font-medium">once-off</span>
+</div>
+</div>
+<ul class="space-y-3 mb-8 flex-1">
+<li class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Up to 5 custom pages
+                                </li>
+<li class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Basic SEO optimization
+                                </li>
+<li class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> CMS for easy updates
+                                </li>
+</ul>
+<div class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Maintenance from R800/mo</div>
+<button class="w-full py-4 border border-forest text-forest text-[10px] font-bold uppercase tracking-widest hover:bg-forest hover:text-off-white transition-all">Start a Project</button>
+</div>
+<!-- Full Site -->
+<div class="bg-off-white/50 p-10 flex flex-col border-r border-forest/10 last:border-r-0 hover:bg-off-white transition-all">
+<div class="mb-6">
+<h3 class="text-xl font-serif text-forest mb-4">Full Site</h3>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-black text-primary">R8,000</span>
+<span class="text-slate-500 text-sm font-medium">once-off</span>
+</div>
+</div>
+<ul class="space-y-3 mb-8 flex-1">
+<li class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Unlimited pages
+                                </li>
+<li class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Advanced SEO &amp; Analytics
+                                </li>
+<li class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Custom features (e.g. Blog)
+                                </li>
+</ul>
+<div class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Maintenance from R800/mo</div>
+<button class="w-full py-4 border border-forest text-forest text-[10px] font-bold uppercase tracking-widest hover:bg-forest hover:text-off-white transition-all">Start a Project</button>
+</div>
+</div>
+</section>
+<!-- SERVICE 2 & 3 Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<!-- SERVICE 2 -->
+<section class="space-y-6" id="web-apps">
+<div class="bg-off-white/50 border border-forest/10 p-12 space-y-8">
+<div class="size-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">apps</span>
+</div>
+<h2 class="text-3xl font-serif text-forest mb-2">SERVICE 2 — Web Applications</h2>
+</div>
+<div class="bg-off-white/50 border border-forest/10 p-12 space-y-8">
+<p class="text-slate-600 dark:text-slate-400">Custom portals, dashboards, and internal tools built with robust modern frameworks to scale with your user base.</p>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 py-4 border-y border-slate-100 dark:border-slate-800">
+<div>
+<div class="text-xs font-bold text-slate-400 uppercase tracking-widest">Starting Price</div>
+<div class="text-2xl font-black text-primary">R15,000</div>
+</div>
+<div class="text-right">
+<div class="text-xs font-bold text-slate-400 uppercase tracking-widest">Monthly Support</div>
+<div class="text-lg font-bold">From R1,500/mo</div>
+</div>
+</div>
+<button class="w-full py-4 bg-forest text-off-white text-[10px] font-bold uppercase tracking-widest hover:bg-primary transition-all">Book a Discovery Call</button>
+</div>
+</section>
+<!-- SERVICE 3 -->
+<section class="space-y-6" id="mobile-apps">
+<div class="bg-off-white/50 border border-forest/10 p-12 space-y-8">
+<div class="size-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">smartphone</span>
+</div>
+<h2 class="text-3xl font-serif text-forest mb-2">SERVICE 3 — Mobile Applications</h2>
+</div>
+<div class="bg-off-white/50 border border-forest/10 p-12 space-y-8">
+<p class="text-slate-600 dark:text-slate-400">Native-feel iOS and Android applications that engage customers and provide value directly in their pockets.</p>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 py-4 border-y border-slate-100 dark:border-slate-800">
+<div>
+<div class="text-xs font-bold text-slate-400 uppercase tracking-widest">Starting Price</div>
+<div class="text-2xl font-black text-primary">R20,000</div>
+</div>
+<div class="text-right">
+<div class="text-xs font-bold text-slate-400 uppercase tracking-widest">Maintenance</div>
+<div class="text-lg font-bold">From R1,500/mo</div>
+</div>
+</div>
+<button class="w-full py-4 bg-forest text-off-white text-[10px] font-bold uppercase tracking-widest hover:bg-primary transition-all">Book a Discovery Call</button>
+</div>
+</section>
+</div>
+<!-- SERVICE 4 -->
+<section class="space-y-8" id="ai">
+<div class="flex items-center gap-4">
+
+<h2 class="text-3xl font-serif text-forest mb-2">SERVICE 4 — AI Integration</h2>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse bg-off-white/50 border border-forest/10 rounded-none overflow-hidden">
+<thead class="bg-forest text-off-white">
+<tr>
+<th class="px-8 py-4 text-[10px] font-bold uppercase tracking-[0.2em] text-off-white/70">Plan</th>
+<th class="px-8 py-4 text-[10px] font-bold uppercase tracking-[0.2em] text-off-white/70">Ideal For</th>
+<th class="px-8 py-4 text-[10px] font-bold uppercase tracking-[0.2em] text-off-white/70">Monthly Retainer</th>
+<th class="px-8 py-4 text-[10px] font-bold uppercase tracking-[0.2em] text-off-white/70"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80">Essential</td>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80">Chatbots, auto-responses, and simple workflow automation</td>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80">R500/mo</td>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80"><button class="text-primary font-bold text-sm">Select</button></td>
+</tr>
+<tr>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80">Advanced</td>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80">Intelligent workflows, data processing, and decision support tools</td>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80">R1,200/mo</td>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80"><button class="text-primary font-bold text-sm">Select</button></td>
+</tr>
+<tr>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80">Enterprise</td>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80">Complex AI systems, multi-model integration, and custom-trained solutions</td>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80">R20,000/mo</td>
+<td class="px-8 py-6 border-b border-forest/5 text-forest/80"><button class="text-primary font-bold text-sm">Select</button></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex justify-center">
+<button class="px-10 py-4 bg-primary text-off-white font-bold uppercase text-[10px] tracking-widest hover:bg-forest transition-all shadow-xl shadow-primary/20">Discuss AI for My Business</button>
+</div>
+</section>
+<!-- SERVICE 5 -->
+<section class="space-y-8" id="automation">
+<div class="flex items-center gap-4">
+
+<h2 class="text-3xl font-serif text-forest mb-2">SERVICE 5 — Business Systems &amp; Automation</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<div class="space-y-4">
+<h3 class="text-sm font-black text-slate-400 uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">build</span> Once-off Build
+                            </h3>
+<div class="bg-off-white/50 border border-forest/10 rounded-none divide-y divide-forest/5">
+<div class="p-4 flex justify-between items-center">
+<span class="font-bold">Basic</span>
+<span class="text-primary font-black">R8,000</span>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="font-bold">Standard</span>
+<span class="text-primary font-black">R15,000</span>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="font-bold">Enterprise</span>
+<span class="text-primary font-black">R25,000+</span>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<h3 class="text-sm font-black text-slate-400 uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">sync_saved_locally</span> Monthly Retainer
+                            </h3>
+<div class="bg-off-white/50 border border-forest/10 rounded-none divide-y divide-forest/5">
+<div class="p-4 flex justify-between items-center">
+<span class="font-bold">Maintenance</span>
+<span class="text-primary font-black">R1,500/mo</span>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="font-bold">Growth</span>
+<span class="text-primary font-black">R3,000/mo</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex justify-center">
+<button class="px-12 py-5 bg-primary text-off-white font-bold uppercase text-[10px] tracking-widest hover:bg-forest transition-all flex items-center gap-3">
+<span class="material-symbols-outlined">bolt</span> Build My System
+                        </button>
+</div>
+</section>
+</div>
+<!-- Bottom CTA -->
+<section class="bg-forest text-off-white py-24 px-4 text-center">
+<div class="max-w-3xl mx-auto">
+<h2 class="text-4xl font-serif mb-6">Not sure what you need?</h2>
+<p class="text-slate-400 mb-10">Sometimes the best solution isn't on a menu. Let's talk about your business challenges and design a custom technology roadmap.</p>
+<a class="inline-flex items-center justify-center h-14 px-10 bg-off-white text-forest text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-off-white transition-all" href="phages-contact.html">
+                        Contact Us Today
+                    </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+
+</div>
+<!-- PE-FOOTER-START -->
+<footer style="background:#2d3a28;color:rgba(255,255,255,.58);padding:64px 48px 28px;margin-top:0;">
+  <div style="max-width:1180px;margin:0 auto;">
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px;">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+          <svg width="20" height="20" viewBox="0 0 48 48" fill="#C4856D" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8.578 8.578C5.528 11.628 3.451 15.515 2.61 19.745c-.842 4.23-.41 8.616 1.24 12.601 1.651 3.985 4.447 7.392 8.033 9.788C15.47 44.53 19.687 45.81 24 45.81s8.53-1.28 12.117-3.676c3.586-2.396 6.382-5.803 8.032-9.788 1.651-3.985 2.083-8.37 1.241-12.601-.842-4.23-2.919-8.117-5.969-11.167L24 24 8.578 8.578Z"/>
+          </svg>
+          <span style="font-family:'Playfair Display',serif;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:white;font-weight:500;">Phage's Enterprise</span>
+        </div>
+        <p style="font-size:13px;line-height:1.75;max-width:260px;">Building intelligent systems for businesses that are serious about growth.</p>
+      </div>
+      <div>
+        <p style="color:white;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin-bottom:16px;">Navigation</p>
+        <div style="display:grid;gap:11px;font-size:13px;">
+          <a href="phages.html" style="color:rgba(255,255,255,.6);text-decoration:none;">Home</a>
+          <a href="phages-about.html" style="color:rgba(255,255,255,.6);text-decoration:none;">About</a>
+          <a href="phages-services.html" style="color:rgba(255,255,255,.6);text-decoration:none;">Services</a>
+          <a href="phages-portfolio.html" style="color:rgba(255,255,255,.6);text-decoration:none;">Portfolio</a>
+          <a href="phages-contact.html" style="color:rgba(255,255,255,.6);text-decoration:none;">Contact</a>
+        </div>
+      </div>
+      <div>
+        <p style="color:white;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin-bottom:16px;">Programs</p>
+        <div style="display:grid;gap:11px;font-size:13px;">
+          <a href="phages-program.html" style="color:rgba(255,255,255,.6);text-decoration:none;">100 Client Program</a>
+          <a href="phages-program.html#application" style="color:rgba(255,255,255,.6);text-decoration:none;">Apply Now</a>
+          <a href="phages-services.html" style="color:rgba(255,255,255,.6);text-decoration:none;">What We Build</a>
+        </div>
+      </div>
+      <div>
+        <p style="color:white;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin-bottom:16px;">Contact</p>
+        <div style="display:grid;gap:11px;font-size:13px;">
+          <a href="#" data-demo="true" style="color:rgba(255,255,255,.6);text-decoration:none;">demo@example.org</a>
+          <a href="#" data-demo="true" style="color:rgba(255,255,255,.6);text-decoration:none;">WhatsApp: 0000000000</a>
+          <a href="#" style="color:rgba(255,255,255,.6);text-decoration:none;">LinkedIn</a>
+          <span>Johannesburg, South Africa</span>
+        </div>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,.1);padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:12px;color:rgba(255,255,255,.32);">
+      <span>© 2024 Phage's Enterprise. All rights reserved.</span>
+      <div style="display:flex;gap:18px;">
+        <a href="#" style="color:rgba(255,255,255,.32);text-decoration:none;">Privacy Policy</a>
+        <a href="#" style="color:rgba(255,255,255,.32);text-decoration:none;">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- PE-FOOTER-END -->
+<script>
+(()=>{
+  const io=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});
+  },{threshold:.1});
+  document.querySelectorAll('[data-fade]').forEach(el=>io.observe(el));
+})();
+</script>
+</body></html>
