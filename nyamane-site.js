@@ -5,7 +5,7 @@
   const CARS = window.CARS.map((c, i) => ({ ...c, i }));
   const WA = '0000000000';
   const R = n => 'R' + Math.round(n).toLocaleString('en-ZA').replace(/[\s ]/g, ',');
-  const img = (c, n = 1) => window.photos[c.slug+"-"+n];
+  const img = (c, n = 1) => `nyamane-photos/${c.slug}-${n}.jpg`;
   const wa = t => '#'; // ${WA}?text=${encodeURIComponent(t)}`;
   const RATE = 13.5;                                   // example annual rate for estimates
   const monthly = (price, dep = .1, n = 72, rate = RATE) => {
